@@ -8,12 +8,16 @@
     .library-header .library-heading-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .library-header .library-home-icon { margin-left: auto; }
     .library-home-icon { display: grid; place-items: center; min-width: 44px; min-height: 44px; margin-right: -8px; }
+    .library-header .wrapper.has-search { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .5rem; }
+    .library-header .wrapper.has-search > :last-child { justify-self: end; }
+    .library-header-search { justify-self: center; }
     .library-home-icon img { display: block; width: 28px; height: 28px; object-fit: contain; }
   </style>
   <body>
     <header class="site-header library-header">
-      <div class="wrapper">
+      <div class="wrapper{% if page.search_section %} has-search{% endif %}">
         <h1 id="library-title"{% if page.url == '/library/' %} class="library-heading-visually-hidden"{% endif %}>{{ page.section_title | default: page.title | escape }}</h1>
+        {%- if page.search_section %}<div class="library-header-search">{% include hub-search.html part="bar" %}</div>{% endif %}
         {%- if page.url == '/library/' or page.url == '/reflections/' or page.collection == 'reflections' %}
         <a class="library-home-icon" href="{{ '/' | relative_url }}" aria-label="성자의 옛길 대문" title="대문으로"><img src="{{ '/assets/bahula-leaf.png' | relative_url }}" width="28" height="28" alt=""></a>
         {%- else %}
@@ -24,6 +28,7 @@
     <main class="page-content" aria-labelledby="library-title">
       <div class="wrapper">
         {% include theme-mode.html %}
+        {%- if page.search_section %}{% include hub-search.html part="results" sections=page.search_section hide="[data-hub-list]" %}{% endif %}
         <article class="post">
           <div class="post-content">
             {{ content }}

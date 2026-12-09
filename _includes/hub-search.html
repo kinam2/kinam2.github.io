@@ -1,0 +1,21 @@
+{%- if include.part == 'bar' -%}
+<span class="hub-search-bar"><button class="hub-search-toggle" type="button" aria-expanded="false" aria-label="검색 열기" title="검색"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button><input class="hub-search-input" type="search" hidden aria-label="제목·본문 검색" placeholder="제목·본문 검색" autocomplete="off"></span>
+{%- else -%}
+<style>
+  .hub-search-bar { display: inline-flex; align-items: center; vertical-align: middle; }
+  .hub-search-toggle { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 5px; color: inherit; background: transparent; cursor: pointer; }
+  .hub-search-toggle:hover { background: rgba(128,128,128,.15); }
+  .hub-search-toggle:focus-visible { outline: 2px solid currentColor; }
+  .hub-search-input { box-sizing: border-box; width: 11rem; min-height: 36px; padding: 0 .4rem; border: 0; border-bottom: 1px solid rgba(128,128,128,.5); border-radius: 0; outline: 0; background: transparent; color: inherit; font: inherit; font-size: 16px; font-weight: 400; }
+  .hub-search-input[hidden] { display: none; }
+  .hub-search-out { margin-bottom: 1rem; }
+  .hub-search-status { margin: 0 0 .6rem; font-size: 14px; opacity: .8; }
+  .hub-search-status:empty { display: none; }
+  .hub-search-results { padding-left: 1.2rem; }
+  .hub-search-results li { margin-bottom: .7rem; }
+  .hub-search-where { font-size: 13px; opacity: .75; }
+  .hub-search-snippet { margin: .15rem 0 0; font-size: .875rem; overflow-wrap: anywhere; }
+</style>
+<div class="hub-search-out" hidden data-base="{{ '/search/' | relative_url }}" data-sections="{{ include.sections }}" data-hide="{{ include.hide }}"><p class="hub-search-status" role="status"></p><ol class="hub-search-results" aria-label="검색 결과"></ol></div>
+<script src="{{ '/assets/hub-search.js' | relative_url }}" defer></script>
+{%- endif -%}

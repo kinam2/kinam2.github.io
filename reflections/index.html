@@ -2,10 +2,11 @@
 layout: library
 title: 비유
 permalink: /reflections/
+search_section: reflections
 ---
 {% assign reflections = site.reflections | sort: 'date' | reverse %}
 {% if reflections.size > 0 %}
-<ul>
+<ul data-hub-list>
   {% for entry in reflections %}
   <li><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%Y-%m-%d' }}</time> · <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>
   {% endfor %}
