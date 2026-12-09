@@ -11,6 +11,7 @@ PD 탐구 자료를 공유하는 허브입니다.
   .hub-sections ul { margin-top: .3rem; }
   .hub-sections .library-topics summary { font-size: 16px; font-weight: 500; padding: .4rem .25rem; cursor: pointer; }
   .hub-pending { font-size: 13px; opacity: .65; }
+  .hub-sections li > details > summary { cursor: pointer; }
 </style>
 
 <div class="hub-sections">
@@ -20,14 +21,19 @@ PD 탐구 자료를 공유하는 허브입니다.
   </details>
   <details name="hub-section">
     <summary>와하라까 테로 법문</summary>
-    <ul>
-      {% for cd in site.data.hub.waharaka %}<li>{{ cd }} <span class="hub-pending">준비 중</span></li>{% endfor %}
-    </ul>
+    <div class="library-topics">
+      {% for cd in site.data.hub.waharaka %}
+      <details name="hub-waharaka">
+        <summary>{{ cd.code }} <span class="hub-pending">({{ cd.items.size }})</span></summary>
+        <ul>{% for item in cd.items %}<li><a href="{{ item.url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul>
+      </details>
+      {% endfor %}
+    </div>
   </details>
   <details name="hub-section">
     <summary>퓨어담마</summary>
     <ul>
-      {% for part in site.data.hub.pd_parts %}<li>{{ part.code }}({{ part.name }}) <span class="hub-pending">준비 중</span></li>{% endfor %}
+      {% for part in site.data.hub.pd_parts %}{% if part.items %}<li><details name="hub-pd"><summary>{{ part.code }}({{ part.name }}) <span class="hub-pending">({{ part.items.size }})</span></summary><ul>{% for item in part.items %}<li><a href="{{ item.url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul></details></li>{% else %}<li>{{ part.code }}({{ part.name }}) <span class="hub-pending">준비 중</span></li>{% endif %}{% endfor %}
     </ul>
   </details>
   <details name="hub-section">
