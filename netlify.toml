@@ -9,3 +9,15 @@
   to = "https://publish.obsidian.md/serve?url=cloudshand.netlify.app/pd/:splat"
   status = 200
   force = true
+
+[[redirects]]
+  from = "/library/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/library"
+  to = "/"
+  status = 301
+  force = true

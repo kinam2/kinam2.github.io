@@ -22,7 +22,7 @@
         const seen = new Set();
         data = all.flat().filter(e => !seen.has(e.u) && seen.add(e.u)).map(e => {
           const blocks = e.p.map(text => ({ text, key: normalize(text) }));
-          return { url: e.u, title: e.t, section: e.s, tkey: normalize(e.t), blocks, bkey: blocks.map(b => b.key).join(' ') };
+          return { url: e.u, title: e.t, section: e.s, tkey: normalize(e.t + ' ' + (e.k || '')), blocks, bkey: blocks.map(b => b.key).join(' ') };
         });
       })
       .catch(() => { failed = true; task = undefined; })
