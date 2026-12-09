@@ -20,6 +20,7 @@
 - **대문**: 메뉴 앞 `›`(또는 이름 오른쪽 빈 곳)를 누르면 그 자리에서 펼치고 접습니다. 메뉴 **이름**을 누르면 같은 창에서 메뉴 페이지로 갑니다.
 - **메뉴 페이지**: 목록이 모두 펼친 트리로 보이고, 첫 줄은 `제목 · 🔍 · 성자의 옛길`입니다. 오른쪽 **성자의 옛길**이 대문으로 가는 링크입니다.
 - **글 페이지**: 첫 줄에 위치(예: `와하라까 테로 법문 › CD001`), 끝에 **‹ 이전 글 / 다음 글 ›**이 붙습니다. 순서는 같은 CD·같은 부문·같은 주제 안의 목록 순서이고, 비유는 날짜순입니다.
+- **구독·검색엔진**: RSS(`/feed.xml`)에 다섯 메뉴의 새 글이 모두 실리고, `/sitemap.xml`·`/robots.txt`가 자동으로 만들어집니다. 글의 `summary`가 검색엔진 설명으로 쓰입니다.
 - **옛 주소**: `/library/`(옛 자료실)는 대문으로 영구 이동(301)합니다. `/pd/`는 Obsidian Publish로 연결되지만 대문에서는 더 이상 쓰지 않습니다.
 
 ## 검색
@@ -32,7 +33,7 @@
 
 ```
 _config.yml               사이트 제목·설명(탭 제목), 컬렉션(texts, reflections) 설정
-_data/hub.yml             와하라까 CD 목록과 퓨어담마 부문 목록 (대문·메뉴 공통)
+_data/hub.yml             와하라까 CD·퓨어담마 부문 정의(코드·이름). 글 목록은 자동 생성
 _data/library.yml         탐구 메뉴의 독립 HTML 목록 (Pages CMS로 편집)
 _posts/                   빠알리 문법·탐구 Markdown 글
 _texts/waharaka/CD00x/    와하라까 테로 법문 본문
@@ -50,6 +51,10 @@ _layouts/landing.html     대문 틀        _layouts/library.html  메뉴·본�
 _layouts/text.html        와하라까·퓨어담마 본문 틀
 _layouts/post.html        _posts 글 틀    _layouts/reflection.html  비유 틀
 _plugins/site_search.rb   검색 자료 생성
+_plugins/hub_items.rb     _texts 글로 대문·메뉴 목록 자동 생성, summary → 검색엔진 설명
+feed.xml                  RSS(Atom): 다섯 메뉴의 새 글 40편 (요약 포함)
+404.html                  없는 주소 안내 페이지
+(sitemap.xml·robots.txt는 jekyll-sitemap이 자동 생성)
 assets/hub-search.js      검색 동작
 netlify.toml              주소 이동(/library/ → /, /pd/ → Obsidian Publish)
 .pages.yml                Pages CMS 편집 화면 설정
@@ -76,33 +81,32 @@ Publish 한 번에 크레딧 15가 듭니다. 여러 변경을 모아 커밋한 
 
 ### 와하라까 법문·퓨어담마 본문 (`_texts/`)
 
+**파일 하나만 올리면 됩니다.** 대문·메뉴 목록, 이전/다음 글 순서, 검색, RSS, 사이트맵이 빌드할 때 자동으로 채워집니다(`_plugins/hub_items.rb`).
+
 1. 본문 파일을 `_texts/waharaka/CD00x/CD00x-n.md` 또는 `_texts/puredhamma/<부문>/<부문>-번호.md`로 올립니다. 맨 위 YAML 예:
 
    ```yaml
    ---
-   title: "집에 살며 Nibbāna를 보는 바른 길은?"
-   file_id: CD001-1
-   section: waharaka          # 또는 puredhamma
-   group: CD001               # CD 번호 또는 퓨어담마 부문 코드(DE 등)
-   summary: "한두 문장 요약"
+   title: "집에 살며 Nibbāna를 보는 바른 길은?"   # 글 페이지 제목
+   list_title: "집에 살며 Nibbāna를 보는 바른 길"  # 목록에 보일 짧은 제목(선택, 없으면 title)
+   date: 2026-12-09                              # 올린 날짜. RSS 순서에 쓰임
+   file_id: CD001-1                              # 목록 순서와 목록 제목 앞 번호
+   section: waharaka                             # waharaka 또는 puredhamma
+   group: CD001                                  # CD 번호 또는 퓨어담마 부문 코드(DE 등)
+   summary: "한두 문장 요약"                      # 검색엔진 설명·RSS 요약으로 쓰임
    keywords:
      - "Sotāpanna"
    permalink: /waharaka/CD001-1/
-   source_url: https://...    # 선택. 퓨어담마 원문 주소를 글 맨 위에 표시
+   source_url: https://...                       # 선택. 퓨어담마 원문 주소를 글 맨 위에 표시
    render_with_liquid: false
    ---
    ```
 
-2. `_data/hub.yml`의 해당 CD(또는 부문) `items`에 한 줄을 넣습니다. 목록 순서가 곧 이전/다음 글 순서입니다.
-
-   ```yaml
-   - { title: "CD001-1 집에 살며 Nibbāna를 보는 바른 길", url: "/waharaka/CD001-1/" }
-   ```
-
-3. 퓨어담마 부문에 `items`가 없으면 대문에 **준비 중**으로 표시됩니다. 첫 글을 넣으면 펼칠 수 있는 묶음으로 바뀝니다.
+2. 목록 순서는 `file_id`의 번호 순서입니다(CD005-2 다음에 CD005-10). 목록에서만 빼려면 `hub: false`를 넣습니다.
+3. 새 CD 번호(예: CD006)는 `group`만 맞게 적으면 와하라까 메뉴에 자동으로 생깁니다. 퓨어담마 부문 이름은 `_data/hub.yml`의 `pd_parts`에 있습니다. 글이 없는 부문은 대문에 **준비 중 N개 부문** 한 줄로 묶여 보입니다.
 4. Obsidian 노트에서 옮길 때는 `%% … %%` 주석, `[[위키링크]]`, `file://` 같은 내 컴퓨터 경로, HackMD 동기화 속성을 지우고 올립니다. **Obsidian에서 고쳐도 사이트에는 자동 반영되지 않습니다.** 다시 변환해 커밋해야 합니다.
 
-### HackMD에서 고친 글 다시 올리기 (`_posts/`)
+### HackMD로 글 고치기 (Push/Pull)
 
 HackMD 노트가 GitHub 파일과 연결되어 있으면, 노트를 고친 뒤 Push 한 번으로 저장소 파일이 바뀝니다. 같은 파일을 덮어쓰므로 글 주소는 그대로입니다.
 
@@ -116,7 +120,7 @@ HackMD 노트가 GitHub 파일과 연결되어 있으면, 노트를 고친 뒤 P
 
 - Repository: `kinam2/kinam2.github.io`
 - Branch: `master`
-- File: `_posts/날짜-영문이름.md` (이미 올린 글이면 기존 파일 경로를 그대로 입력)
+- File: `_posts/날짜-영문이름.md` 또는 `_texts/…/파일.md` (이미 올린 글이면 기존 파일 경로를 그대로 입력)
 
 주의할 점
 
@@ -124,6 +128,13 @@ HackMD 노트가 GitHub 파일과 연결되어 있으면, 노트를 고친 뒤 P
 - 노트 맨 위 YAML(`---`로 감싼 부분)을 지우지 않습니다. 지우면 대문 목록에서 빠집니다.
 - 창 아래쪽 **+ Add badge**는 누르지 않습니다. 사이트 글 맨 위에 배지 그림이 생깁니다.
 - 날짜는 오늘이나 그 이전으로 둡니다. 한국 시간 자정 직후처럼 UTC로 아직 전날일 때 그날 날짜로 올리면, 빌드 시각이 그 날짜에 이를 때까지 글이 숨겨집니다.
+- 노트와 파일은 **하나씩 짝지어** 연결됩니다. 저장소 전체를 한꺼번에 연결하는 기능은 없습니다.
+- HackMD 무료 플랜은 GitHub Push가 **한 달 20회**까지입니다(Prime 이상 무제한). 여러 번 고친 뒤 한 번에 Push합니다.
+- 다른 경로(GitHub 업로드, Pages CMS 등)로 파일이 바뀌었을 수 있으면 **고치기 전에 Pull**부터 합니다. HackMD가 합치기 전 버전을 자동 저장합니다.
+- 처음 Push할 때 줄바꿈 규칙을 바꾸라는 안내가 나오면, 한 번 Enter는 줄바꿈으로 치지 않는 쪽을 고릅니다(사이트 렌더링과 같게).
+- HackMD 전용 문법(`:::info` 상자, `{%youtube …%}` 등)은 사이트에서 그대로 글자로 보입니다. 특히 `{% … %}`는 `_posts` 글의 빌드를 깨뜨릴 수 있으니 쓰지 않습니다.
+- Push는 GitHub에 바로 공개되지만 사이트 반영은 [배포](#배포)의 **Publish deploy**를 눌러야 합니다.
+- 와하라까·퓨어담마 본문은 Obsidian(PD1)에서 변환해 올린 것입니다. HackMD에서 고치기 시작하면 Obsidian 원고와 갈라지므로, 글마다 **원본을 어느 쪽에 둘지** 하나로 정합니다.
 
 ### Pages CMS 사용법
 

@@ -1,0 +1,29 @@
+---
+layout: null
+permalink: /feed.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
+  <title>{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ '/' | absolute_url }}</id>
+  <author><name>{{ site.author | xml_escape }}</name></author>
+  {%- assign feed_docs = site.posts | concat: site.texts | concat: site.reflections | sort: 'date' | reverse %}
+  {%- for d in feed_docs limit: 40 %}
+  {%- if d.published == false %}{% continue %}{% endif %}
+  {%- if d.collection == 'texts' %}{% if d.section == 'waharaka' %}{% assign feed_cat = '와하라까 테로 법문' %}{% else %}{% assign feed_cat = '퓨어담마' %}{% endif %}{% elsif d.collection == 'reflections' %}{% assign feed_cat = '비유' %}{% elsif d.topic == '빠알리 문법' %}{% assign feed_cat = '빠알리 문법' %}{% else %}{% assign feed_cat = '탐구' %}{% endif %}
+  <entry>
+    <title type="html">{% if d.collection == 'texts' %}{{ d.file_id | append: ' ' | xml_escape }}{% endif %}{{ d.title | xml_escape }}</title>
+    <link href="{{ d.url | absolute_url }}" rel="alternate" type="text/html"/>
+    <id>{{ d.url | absolute_url }}</id>
+    <published>{{ d.date | date_to_xmlschema }}</published>
+    <updated>{{ d.date | date_to_xmlschema }}</updated>
+    <category term="{{ feed_cat | xml_escape }}"/>
+    <summary type="html">{{ d.summary | default: d.description | default: d.excerpt | strip_html | normalize_whitespace | truncate: 400 | xml_escape }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>
