@@ -1,0 +1,27 @@
+waharaka:
+  - CD001
+  - CD002
+  - CD003
+  - CD004
+  - CD005
+pd_parts:
+  - { code: AD,  name: "Abhidhamma" }
+  - { code: BC,  name: "불교 찬팅" }
+  - { code: BD,  name: "Buddha Dhamma" }
+  - { code: BDA, name: "Buddha Dhamma – 심화" }
+  - { code: BDS, name: "Buddha Dhamma – 체계적" }
+  - { code: BM,  name: "Bhāvanā – 명상" }
+  - { code: DE,  name: "Dhamma 핵심" }
+  - { code: DHP, name: "Dhammapada" }
+  - { code: DP,  name: "Dhamma와 철학" }
+  - { code: DS,  name: "Dhamma와 과학" }
+  - { code: ER,  name: "방 안의 코끼리들" }
+  - { code: HB,  name: "역사적 배경" }
+  - { code: ITS, name: "'자아'가 있는가?" }
+  - { code: LD,  name: "Dhamma를 살아가기" }
+  - { code: MR,  name: "신화인가 현실인가?" }
+  - { code: PS,  name: "Paṭicca Samuppāda" }
+  - { code: QD,  name: "양자역학과 Dhamma" }
+  - { code: SI,  name: "Sutta 해석" }
+  - { code: TLP, name: "수행의 세 가지 수준" }
+  - { code: TS,  name: "표와 요약" }

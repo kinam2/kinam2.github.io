@@ -8,6 +8,8 @@
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}
+{%- assign only_topics = include.only | default: '' | split: '|' -%}
+{%- assign skip_topics = include.skip | default: '' | split: '|' -%}
 {%- assign topics = '' | split: ',' -%}
 {%- for entry in entries -%}
   {%- assign topic = entry.topic | default: entry['주제'] | default: '미분류' -%}
@@ -19,6 +21,9 @@
 {%- assign entries = entries | sort: 'library_order', 'last' -%}
 <div class="library-topics">
 {%- for topic in topics %}
+  {%- assign show_topic = true -%}
+  {%- if only_topics.size > 0 -%}{%- unless only_topics contains topic -%}{%- assign show_topic = false -%}{%- endunless -%}{%- endif -%}
+  {%- if skip_topics contains topic -%}{%- assign show_topic = false -%}{%- endif -%}
   {%- assign count = 0 -%}
   {%- capture rows -%}
     {%- for entry in entries -%}
@@ -29,11 +34,15 @@
       {%- endif -%}
     {%- endfor -%}
   {%- endcapture -%}
-  {%- if count > 0 %}
+  {%- if count > 0 and show_topic %}
+    {%- if include.flat %}
+    <ul>{{ rows }}</ul>
+    {%- else %}
     <details name="library-topic" data-library-topic="{{ topic | escape }}">
       <summary>{{ topic | escape }} <span class="library-topic-count">({{ count }})</span></summary>
       <ul>{{ rows }}</ul>
     </details>
+    {%- endif %}
   {%- endif -%}
 {%- endfor %}
 </div>

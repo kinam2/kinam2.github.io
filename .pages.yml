@@ -35,7 +35,7 @@ content:
         label: PDF 주소 [선택]
         type: string
   - name: reflections
-    label: 단상 글
+    label: 비유 글
     type: collection
     path: _reflections
     format: yaml-frontmatter
