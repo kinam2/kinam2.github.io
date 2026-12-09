@@ -4,7 +4,24 @@
   <body>
     <main class="page-content" aria-label="대문">
       <div class="wrapper">
-        <h1 style="display: flex; align-items: center; gap: .5rem"><img src="{{ '/assets/bahula-leaf.png' | relative_url }}" width="28" height="28" alt="" style="flex: none; width: 28px; height: 28px; object-fit: contain"><span>{{ page.title | escape }}</span></h1>
+        <style>
+          .landing-title-row { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+          .landing-title-row h1 { margin-bottom: 0; }
+          .landing-title-row .hub-search-toggle { flex: none; margin-right: -8px; }
+          .landing-subtitle { margin: .15rem 0 1.4rem calc(28px + .5rem); font-size: 15px; opacity: .65; }
+          .landing-search .hub-search-input { display: block; width: 100%; margin: -.6rem 0 1.2rem; }
+          .landing-search .hub-search-input[hidden] { display: none; }
+        </style>
+        <div class="landing-title-row">
+          <h1 style="display: flex; align-items: center; gap: .5rem"><img src="{{ '/assets/bahula-leaf.png' | relative_url }}" width="28" height="28" alt="" style="flex: none; width: 28px; height: 28px; object-fit: contain"><span>{{ page.title | escape }}</span></h1>
+          {%- if page.search_sections %}{% include hub-search.html part="button" %}{% endif %}
+        </div>
+        {%- if page.subtitle %}
+        <p class="landing-subtitle">{{ page.subtitle | escape }}</p>
+        {%- endif %}
+        {%- if page.search_sections %}
+        <div class="landing-search">{% include hub-search.html part="input" %}</div>
+        {%- endif %}
         {{ content }}
       </div>
     </main>
