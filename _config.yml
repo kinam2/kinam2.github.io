@@ -18,6 +18,10 @@ include:
 defaults:
   - scope:
       path: ""
+    values:
+      image: /assets/og-bodhi-leaf.jpg  # 공유 미리보기 대표 그림
+  - scope:
+      path: ""
       type: posts
     values:
       layout: post
