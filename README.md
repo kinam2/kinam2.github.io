@@ -1,23 +1,116 @@
 # kinam2.github.io
 
-개인 연구 · Pure Dhamma(PD) 프로젝트 허브용 GitHub Pages 리포지터리.
+**성자의 옛길** · 붓다 담마 지혜로운 탐구 여정. Pure Dhamma(PD) 탐구 자료를 모아 공개하는 Jekyll 사이트의 저장소입니다.
 
-### 목록 등록
+- 공개 사이트: https://cloudshand.netlify.app/
+- 배포: Netlify 프로젝트 `cloudshand` (https://app.netlify.com/projects/cloudshand/deploys)
+- 브랜치: `master` — **이 저장소의 모든 커밋은 공개됩니다.** 공개하지 않을 초고는 Obsidian 등 개인 공간에 둡니다.
 
-- `_posts/`에 공개 Markdown 글을 올리면 대문 목록(빠알리 문법·탐구)에 자동 등록됩니다. 글 맨 위의 YAML에서 `title`, `topic`(또는 `주제`), `tags`와 `keywords`를 읽습니다. 주제가 없으면 `미분류`에 표시합니다.
-- `library_title`로 목록 제목만 바꿀 수 있습니다. 목록에서만 숨기려면 `library: false`를 사용합니다. 이 설정은 글 자체를 비공개로 만들지 않습니다.
-- 독립 HTML은 `_data/library.yml`에 등록합니다. Markdown 글을 이 파일에 중복 등록하지 않습니다.
+## 사이트 구조
 
-### HackMD에서 고친 글 다시 올리기
+```
+대문 (/)  성자의 옛길 · 붓다 담마 탐구 자료 모음 · 🔍
+├─ 빠알리 문법        /pali/          ← _posts/ 중 topic: 빠알리 문법
+├─ 와하라까 테로 법문  /waharaka/      ← _texts/waharaka/CD00x/
+├─ 퓨어담마           /puredhamma/    ← _texts/puredhamma/<부문>/
+├─ 탐구              /inquiry/       ← _posts/ 나머지 주제 + _data/library.yml(독립 HTML)
+└─ 비유              /reflections/   ← _reflections/
+```
 
-[공개 대문](https://cloudshand.netlify.app/)
+- **대문**: 메뉴 앞 `›`(또는 이름 오른쪽 빈 곳)를 누르면 그 자리에서 펼치고 접습니다. 메뉴 **이름**을 누르면 같은 창에서 메뉴 페이지로 갑니다.
+- **메뉴 페이지**: 목록이 모두 펼친 트리로 보이고, 첫 줄은 `제목 · 🔍 · 성자의 옛길`입니다. 오른쪽 **성자의 옛길**이 대문으로 가는 링크입니다.
+- **글 페이지**: 첫 줄에 위치(예: `와하라까 테로 법문 › CD001`), 끝에 **‹ 이전 글 / 다음 글 ›**이 붙습니다. 순서는 같은 CD·같은 부문·같은 주제 안의 목록 순서이고, 비유는 날짜순입니다.
+- **옛 주소**: `/library/`(옛 자료실)는 대문으로 영구 이동(301)합니다. `/pd/`는 Obsidian Publish로 연결되지만 대문에서는 더 이상 쓰지 않습니다.
 
-HackMD 노트가 GitHub 파일과 연결되어 있으면, 노트를 고친 뒤 Push 한 번으로 사이트 글이 바뀝니다. 같은 파일을 덮어쓰므로 글 주소는 그대로입니다.
+## 검색
+
+- 대문의 돋보기는 다섯 메뉴 전체를, 메뉴 페이지의 돋보기는 그 메뉴 안만 찾습니다. 누른 자리에서 바로 검색되고, 결과는 메뉴별로 묶여 찾은 낱말이 강조됩니다.
+- **제목·본문·검색 태그·keywords**를 찾습니다. 부호가 없어도 찾습니다(예: `sotapanna` → Sotāpanna).
+- 검색 자료는 빌드할 때 `_plugins/site_search.rb`가 메뉴 페이지에 실린 글만 모아 `/search/<메뉴>.json`으로 만듭니다. 목록에 없는 글은 검색되지 않습니다.
+
+## 파일 지도
+
+```
+_config.yml               사이트 제목·설명(탭 제목), 컬렉션(texts, reflections) 설정
+_data/hub.yml             와하라까 CD 목록과 퓨어담마 부문 목록 (대문·메뉴 공통)
+_data/library.yml         탐구 메뉴의 독립 HTML 목록 (Pages CMS로 편집)
+_posts/                   빠알리 문법·탐구 Markdown 글
+_texts/waharaka/CD00x/    와하라까 테로 법문 본문
+_texts/puredhamma/<부문>/  퓨어담마 번역 본문
+_reflections/             비유(단상)
+html/, pdf/               독립 HTML·PDF 자료
+index.md                  대문 (서브타이틀·검색 범위는 맨 위 YAML)
+pali/ waharaka/ puredhamma/ inquiry/ reflections/   메뉴 페이지 (index.html)
+_includes/hub-section.html   메뉴별 목록 (대문과 메뉴 페이지가 함께 씀)
+_includes/hub-style.html     트리 모양(›, 세로선) 스타일
+_includes/hub-search.html    돋보기·검색창·결과 틀
+_includes/page-nav.html      글 위치 표시와 이전/다음 글
+_includes/library-catalog.html, library-row.html   _posts·library.yml 목록 생성
+_layouts/landing.html     대문 틀        _layouts/library.html  메뉴·본문 페이지 틀
+_layouts/text.html        와하라까·퓨어담마 본문 틀
+_layouts/post.html        _posts 글 틀    _layouts/reflection.html  비유 틀
+_plugins/site_search.rb   검색 자료 생성
+assets/hub-search.js      검색 동작
+netlify.toml              주소 이동(/library/ → /, /pd/ → Obsidian Publish)
+.pages.yml                Pages CMS 편집 화면 설정
+```
+
+## 배포
+
+커밋하면 Netlify가 자동으로 빌드하지만 **공개 사이트에는 바로 반영되지 않습니다**(자동 공개 잠금).
+
+1. [Deploys](https://app.netlify.com/projects/cloudshand/deploys)에서 맨 위 `master@<커밋>` 항목이 **completed**가 될 때까지 기다립니다.
+2. 항목을 열고 **Open deploy preview**(`https://<배포ID>--cloudshand.netlify.app/`)로 미리 확인합니다.
+3. 괜찮으면 **Publish deploy**를 누릅니다.
+
+Publish 한 번에 크레딧 15가 듭니다. 여러 변경을 모아 커밋한 뒤 한 번만 Publish하는 것이 좋습니다.
+
+## 글 추가와 목록 관리
+
+### 빠알리 문법·탐구 글 (`_posts/`)
+
+- `_posts/날짜-영문이름.md`에 공개 Markdown 글을 올리면 목록에 자동 등록됩니다. 글 맨 위 YAML에서 `title`, `topic`(또는 `주제`), `tags`, `keywords`, `library_order`(표시 순서)를 읽습니다.
+- `topic: 빠알리 문법`이면 **빠알리 문법** 메뉴에, 그 밖의 주제는 **탐구** 메뉴의 주제별 묶음에 들어갑니다. 주제가 없으면 `미분류`에 표시합니다.
+- `library_title`로 목록 제목만 바꿀 수 있습니다. 목록에서만 숨기려면 `library: false`를 씁니다. 이 설정은 글 자체를 비공개로 만들지 않습니다.
+- 독립 HTML은 `_data/library.yml`에 등록합니다(아래 Pages CMS). Markdown 글을 이 파일에 중복 등록하지 않습니다.
+
+### 와하라까 법문·퓨어담마 본문 (`_texts/`)
+
+1. 본문 파일을 `_texts/waharaka/CD00x/CD00x-n.md` 또는 `_texts/puredhamma/<부문>/<부문>-번호.md`로 올립니다. 맨 위 YAML 예:
+
+   ```yaml
+   ---
+   title: "집에 살며 Nibbāna를 보는 바른 길은?"
+   file_id: CD001-1
+   section: waharaka          # 또는 puredhamma
+   group: CD001               # CD 번호 또는 퓨어담마 부문 코드(DE 등)
+   summary: "한두 문장 요약"
+   keywords:
+     - "Sotāpanna"
+   permalink: /waharaka/CD001-1/
+   source_url: https://...    # 선택. 퓨어담마 원문 주소를 글 맨 위에 표시
+   render_with_liquid: false
+   ---
+   ```
+
+2. `_data/hub.yml`의 해당 CD(또는 부문) `items`에 한 줄을 넣습니다. 목록 순서가 곧 이전/다음 글 순서입니다.
+
+   ```yaml
+   - { title: "CD001-1 집에 살며 Nibbāna를 보는 바른 길", url: "/waharaka/CD001-1/" }
+   ```
+
+3. 퓨어담마 부문에 `items`가 없으면 대문에 **준비 중**으로 표시됩니다. 첫 글을 넣으면 펼칠 수 있는 묶음으로 바뀝니다.
+4. Obsidian 노트에서 옮길 때는 `%% … %%` 주석, `[[위키링크]]`, `file://` 같은 내 컴퓨터 경로, HackMD 동기화 속성을 지우고 올립니다. **Obsidian에서 고쳐도 사이트에는 자동 반영되지 않습니다.** 다시 변환해 커밋해야 합니다.
+
+### HackMD에서 고친 글 다시 올리기 (`_posts/`)
+
+HackMD 노트가 GitHub 파일과 연결되어 있으면, 노트를 고친 뒤 Push 한 번으로 저장소 파일이 바뀝니다. 같은 파일을 덮어쓰므로 글 주소는 그대로입니다.
 
 1. HackMD에서 노트를 고칩니다. 저장은 자동입니다.
 2. 오른쪽 위 **시계 아이콘**(Share 왼쪽)을 눌러 **Versions and GitHub Sync** 창을 엽니다.
-3. 창 아래쪽 **↑ Push**를 누릅니다. 커밋은 곧바로 공개됩니다.
-4. 1~2분 뒤 글 주소를 열고 새로고침해 바뀐 내용을 확인합니다. 그대로 보이면 `Cmd+Shift+R`로 강력 새로고침합니다.
+3. 창 아래쪽 **↑ Push**를 누릅니다. 커밋은 GitHub에서 곧바로 공개됩니다.
+4. 아래 [배포](#배포)대로 미리보기를 확인하고 **Publish deploy**를 누릅니다.
+5. 글 주소를 열고 새로고침해 바뀐 내용을 확인합니다. 그대로 보이면 `Cmd+Shift+R`로 강력 새로고침합니다.
 
 창 아래쪽에 "This note is not linked with GitHub"가 보이면 아직 연결되지 않은 노트입니다. 처음 한 번만 **↑ Push to GitHub**를 눌러 아래처럼 지정합니다.
 
@@ -36,7 +129,7 @@ HackMD 노트가 GitHub 파일과 연결되어 있으면, 노트를 고친 뒤 P
 
 [HTML 자료실 목록 편집 열기](https://app.pagescms.org/kinam2/kinam2.github.io/master/file/library) · [공개 대문](https://cloudshand.netlify.app/)
 
-Pages CMS는 독립 HTML의 **제목·주제·검색 태그·주소**를 편집합니다. HTML 본문을 바꾸는 도구는 아닙니다. 저장하면 `_data/library.yml`에 변경이 기록되고, Netlify 배포 후 공개 사이트에 반영됩니다.
+Pages CMS는 독립 HTML의 **제목·주제·검색 태그·주소**를 편집합니다. HTML 본문을 바꾸는 도구는 아닙니다. 저장하면 `_data/library.yml`에 변경이 기록되고, [배포](#배포) 후 공개 사이트에 반영됩니다.
 
 #### 기존 자료 수정
 
@@ -60,23 +153,13 @@ Pages CMS는 독립 HTML의 **제목·주제·검색 태그·주소**를 편집�
 1. Pages CMS 왼쪽 메뉴에서 **비유 글**을 열고 오른쪽 위 **Add an entry**를 누릅니다. 위의 **새 비유(단상) 바로 쓰기** 링크로 들어가면 이 단계를 건너뛸 수 있습니다.
 2. **제목**, **날짜**, **본문**을 입력합니다. 본문은 **Editor**에서 쓰거나 **Source**에서 Markdown으로 입력할 수 있습니다. 주제나 태그는 필요 없습니다.
 3. 오른쪽 위 **Save**를 누릅니다. 글은 공개 GitHub 저장소의 `_reflections/`에 저장됩니다. 나중에 수정하려면 **비유 글** 목록에서 기존 글을 열어 고친 뒤 다시 **Save**를 누릅니다.
-4. Netlify 배포가 끝나면 **대문 → 비유**에서 날짜와 제목이 최신순으로 표시되는지, 제목을 눌렀을 때 본문이 열리는지 확인합니다.
+4. [배포](#배포)가 끝나면 **대문 → 비유**에서 제목이 최신순으로 표시되는지, 제목을 눌렀을 때 본문이 열리는지 확인합니다.
 
 비유(단상)는 대문의 비유 메뉴와 검색에 포함됩니다. **Save**는 비공개 임시 저장이 아니므로, 공개하지 않을 초고는 Obsidian 등 개인 공간에 보관하세요.
 
-### 대문 링크 숨기기 / 되살리기
+### 대문 문구와 메뉴 바꾸기
 
-[index.md 편집 열기](https://github.com/kinam2/kinam2.github.io/edit/master/index.md) · [공개 대문](https://cloudshand.netlify.app/)
-
-대문(`index.md`)의 링크를 삭제하지 않고 잠시 숨기려면 해당 줄을 HTML 주석으로 감쌉니다. 예: `게시글 →` 링크 숨기기
-
-```
-<!-- [게시글 →](https://pd-post-garden.netlify.app/) -->
-```
-
-1. 위의 **index.md 편집 열기**로 들어가 숨길 줄 앞에 `<!-- `, 뒤에 ` -->`를 붙입니다.
-2. **Commit changes**를 누릅니다. 커밋은 곧바로 공개됩니다.
-3. Netlify 배포가 끝나면 공개 대문에서 링크가 사라졌는지 확인합니다.
-4. 되살리려면 같은 줄에서 `<!-- `와 ` -->`만 지우고 다시 커밋합니다.
-
-대문에서만 보이지 않게 될 뿐, 링크가 가리키는 사이트(예: `pd-post-garden.netlify.app`)는 그대로 공개되어 있습니다.
+- 탭 제목·검색엔진 설명: `_config.yml`의 `description` (탭에는 `성자의 옛길 | <description>`으로 보임)
+- 대문 서브타이틀: `index.md` 맨 위 YAML의 `subtitle`
+- 메뉴 순서·이름: `index.md`의 `<details>` 다섯 묶음. 메뉴를 더하면 메뉴 페이지(`<이름>/index.html`), `_includes/hub-section.html`의 `when` 갈래, `_plugins/site_search.rb`의 `SECTIONS`, `assets/hub-search.js`의 `names`를 함께 고칩니다.
+- 대문 맨 아래 아이콘(RSS·Netlify 등): `_layouts/landing.html`의 `<footer>`
