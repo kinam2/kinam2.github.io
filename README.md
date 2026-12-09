@@ -9,7 +9,7 @@
 ## 사이트 구조
 
 ```
-대문 (/)  성자의 옛길 · 붓다 담마 탐구 자료 모음 · 🔍
+대문 (/)  성자의 옛길 · 붓다 담마 지혜로운 탐구 여정 · 🔍
 ├─ 빠알리 문법        /pali/          ← _posts/ 중 topic: 빠알리 문법
 ├─ 와하라까 테로 법문  /waharaka/      ← _texts/waharaka/CD00x/
 ├─ 퓨어담마           /puredhamma/    ← _texts/puredhamma/<부문>/

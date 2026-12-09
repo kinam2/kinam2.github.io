@@ -1,7 +1,7 @@
 ---
 layout: landing
 title: 성자의 옛길
-subtitle: 붓다 담마 탐구 자료 모음
+subtitle: 붓다 담마 지혜로운 탐구 여정
 search_sections: pali,waharaka,puredhamma,inquiry,reflections
 ---
 
