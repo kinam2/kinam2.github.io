@@ -17,7 +17,7 @@
   {%- if nav_topic == '빠알리 문법' -%}
     {%- capture nav_crumbs -%}<a href="{{ '/pali/' | relative_url }}">빠알리 문법</a>{%- endcapture -%}
   {%- elsif nav_topic -%}
-    {%- capture nav_crumbs -%}<a href="{{ '/inquiry/' | relative_url }}">탐구</a> › {{ nav_topic | escape }}{%- endcapture -%}
+    {%- capture nav_crumbs -%}<a href="{{ '/inquiry/' | relative_url }}">탐구</a> › <a href="{{ '/inquiry/' | relative_url }}#topic-{{ nav_topic | slugify }}">{{ nav_topic | escape }}</a>{%- endcapture -%}
   {%- endif -%}
 {%- endif -%}
 {%- if include.part == 'crumbs' -%}

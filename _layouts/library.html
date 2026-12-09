@@ -10,7 +10,11 @@
     .library-header .wrapper.has-search { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .5rem; }
     .library-header .wrapper.has-search > :last-child { justify-self: end; }
     .library-header-search { justify-self: center; }
+    .library-header .title-short { display: none; }
+    .post-content sup[role="doc-noteref"] + sup[role="doc-noteref"]::before { content: ","; }
     @media (max-width: 600px) {
+      .library-header .title-full { display: none; }
+      .library-header .title-short { display: inline; }
       .library-header h1 { padding: .85rem 0; font-size: 1rem; line-height: 1.35; }
       .library-header .wrapper.has-search { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); row-gap: 0; }
       .library-header .wrapper.has-search h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -23,7 +27,8 @@
   <body>
     <header class="site-header library-header">
       <div class="wrapper{% if page.search_section %} has-search{% endif %}">
-        <h1 id="library-title">{{ page.section_title | default: page.title | escape }}</h1>
+        {%- assign lib_title = page.section_title | default: page.title -%}
+        <h1 id="library-title">{% if page.short_title %}<span class="title-full">{{ lib_title | escape }}</span><span class="title-short">{{ page.short_title | escape }}</span>{% else %}{{ lib_title | escape }}{% endif %}</h1>
         {%- if page.search_section %}<div class="library-header-search">{% include hub-search.html part="bar" %}</div>{% endif %}
         {%- if page.url == '/reflections/' or page.collection == 'reflections' %}
         <a class="library-home-icon" href="{{ '/' | relative_url }}" aria-label="성자의 옛길 대문" title="대문으로"><img src="{{ '/assets/bahula-leaf.png' | relative_url }}" width="28" height="28" alt=""></a>

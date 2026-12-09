@@ -4,6 +4,8 @@ description: "붓다 담마 지혜로운 탐구 여정"
 url: "https://cloudshand.netlify.app"
 baseurl: ""  # 반드시 빈 문자열
 lang: ko
+minima:
+  date_format: "%Y-%m-%d"
 theme: minima
 
 plugins:
