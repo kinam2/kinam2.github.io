@@ -31,7 +31,7 @@
         <h1 id="library-title">{% if page.short_title %}<span class="title-full">{{ lib_title | escape }}</span><span class="title-short">{{ page.short_title | escape }}</span>{% else %}{{ lib_title | escape }}{% endif %}</h1>
         {%- if page.search_section %}<div class="library-header-search">{% include hub-search.html part="bar" %}</div>{% endif %}
         {%- if page.url == '/reflections/' or page.collection == 'reflections' %}
-        <a class="library-home-icon" href="{{ '/' | relative_url }}" aria-label="성자의 옛길 대문" title="대문으로"><img src="{{ '/assets/bahula-leaf.png' | relative_url }}" width="28" height="28" alt=""></a>
+        <a class="library-home-icon" href="{{ '/' | relative_url }}" aria-label="성자의 옛길 대문" title="대문으로"><img src="{{ '/assets/bahula-leaf-96.png' | relative_url }}" width="28" height="28" alt=""></a>
         {%- else %}
         <a href="{{ '/' | relative_url }}" aria-label="성자의 옛길 대문">{{ site.title | escape }}</a>
         {%- endif %}
