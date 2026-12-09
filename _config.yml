@@ -29,6 +29,12 @@ defaults:
       layout: reflection
       author: "bahula"
       section_title: 비유
+  - scope:
+      path: ""
+      type: texts
+    values:
+      layout: text
+      author: "bahula"
 
 
 
@@ -40,3 +46,5 @@ collections:
   reflections:
     output: true
     permalink: /reflections/:name/
+  texts:
+    output: true

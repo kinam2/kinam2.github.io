@@ -1,62 +1,62 @@
 waharaka:
   - code: CD001
     items:
-      - { title: "CD001-1 집에 살며 Nibbāna를 보는 바른 길", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-1_%EC%A7%91%EC%97%90+%EC%82%B4%EB%A9%B0+Nibb%C4%81na%EB%A5%BC+%EB%B3%B4%EB%8A%94+%EB%B0%94%EB%A5%B8+%EA%B8%B8" }
-      - { title: "CD001-2 vipariṇāma dukkha·anicca·ānāpāna", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-2_vipari%E1%B9%87%C4%81ma+dukkha%C2%B7anicca%C2%B7%C4%81n%C4%81p%C4%81na" }
-      - { title: "CD001-3 죽은 뒤 다음 몸으로 가도 cuti·paṭisandhi 사이엔 틈이 없다", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-3_%EC%A3%BD%EC%9D%80+%EB%92%A4+%EB%8B%A4%EC%9D%8C+%EB%AA%B8%EC%9C%BC%EB%A1%9C+%EA%B0%80%EB%8F%84+cuti%C2%B7pa%E1%B9%ADisandhi+%EC%82%AC%EC%9D%B4%EC%97%94+%ED%8B%88%EC%9D%B4+%EC%97%86%EB%8B%A4" }
-      - { title: "CD001-4 āpo dhātu, tejo dhātu와 Karaṇīyametta Sutta", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-4_%C4%81po+dh%C4%81tu,+tejo+dh%C4%81tu%EC%99%80+Kara%E1%B9%87%C4%AByametta+Sutta" }
-      - { title: "CD001-5 들숨의 dhamma, 날숨의 dhamma", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-5_%EB%93%A4%EC%88%A8%EC%9D%98+dhamma,+%EB%82%A0%EC%88%A8%EC%9D%98+dhamma" }
-      - { title: "CD001-6 Nibbāna의 nirodha, ariyakanta sīla, ariya jhāna", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-6_Nibb%C4%81na%EC%9D%98+nirodha,+ariyakanta+s%C4%ABla,+ariya+jh%C4%81na" }
-      - { title: "CD001-7 saṅkhāra 따라 나는 jāti, jhāna와 ariya magga", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-7_sa%E1%B9%85kh%C4%81ra+%EB%94%B0%EB%9D%BC+%EB%82%98%EB%8A%94+j%C4%81ti,+jh%C4%81na%EC%99%80+ariya+magga" }
-      - { title: "CD001-8 Nibbāna로 이끄는 ariya aṭṭhaṅgika magga는 무엇이며 어떻게 자라는가", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD001/CD001-8_Nibb%C4%81na%EB%A1%9C+%EC%9D%B4%EB%81%84%EB%8A%94+ariya+a%E1%B9%AD%E1%B9%ADha%E1%B9%85gika+magga%EB%8A%94+%EB%AC%B4%EC%97%87%EC%9D%B4%EB%A9%B0+%EC%96%B4%EB%96%BB%EA%B2%8C+%EC%9E%90%EB%9D%BC%EB%8A%94%EA%B0%80" }
+      - { title: "CD001-1 집에 살며 Nibbāna를 보는 바른 길", url: "/waharaka/CD001-1/" }
+      - { title: "CD001-2 vipariṇāma dukkha·anicca·ānāpāna", url: "/waharaka/CD001-2/" }
+      - { title: "CD001-3 죽은 뒤 다음 몸으로 가도 cuti·paṭisandhi 사이엔 틈이 없다", url: "/waharaka/CD001-3/" }
+      - { title: "CD001-4 āpo dhātu, tejo dhātu와 Karaṇīyametta Sutta", url: "/waharaka/CD001-4/" }
+      - { title: "CD001-5 들숨의 dhamma, 날숨의 dhamma", url: "/waharaka/CD001-5/" }
+      - { title: "CD001-6 Nibbāna의 nirodha, ariyakanta sīla, ariya jhāna", url: "/waharaka/CD001-6/" }
+      - { title: "CD001-7 saṅkhāra 따라 나는 jāti, jhāna와 ariya magga", url: "/waharaka/CD001-7/" }
+      - { title: "CD001-8 Nibbāna로 이끄는 ariya aṭṭhaṅgika magga는 무엇이며 어떻게 자라는가", url: "/waharaka/CD001-8/" }
   - code: CD002
     items:
-      - { title: "CD002-1 속아서 saṁsāra가 생기는 길 1 - 이뤄지지 않는 바람", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-1_%EC%86%8D%EC%95%84%EC%84%9C+sa%E1%B9%81s%C4%81ra%EA%B0%80+%EC%83%9D%EA%B8%B0%EB%8A%94+%EA%B8%B8+1+-+%EC%9D%B4%EB%A4%84%EC%A7%80%EC%A7%80+%EC%95%8A%EB%8A%94+%EB%B0%94%EB%9E%8C" }
-      - { title: "CD002-2 미혹으로 생기는 saṁsāra 2 - Sotāpanna와 ariya jhāna", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-2_%EB%AF%B8%ED%98%B9%EC%9C%BC%EB%A1%9C+%EC%83%9D%EA%B8%B0%EB%8A%94+sa%E1%B9%81s%C4%81ra+2+-+Sot%C4%81panna%EC%99%80+ariya+jh%C4%81na" }
-      - { title: "CD002-3 Buddha 가르침의 hetu-phala 보기 1부", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-3_Buddha+%EA%B0%80%EB%A5%B4%EC%B9%A8%EC%9D%98+hetu-phala+%EB%B3%B4%EA%B8%B0+1%EB%B6%80" }
-      - { title: "CD002-4 Buddha 가르침의 hetu-phala 보기 2부", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-4_Buddha+%EA%B0%80%EB%A5%B4%EC%B9%A8%EC%9D%98+hetu-phala+%EB%B3%B4%EA%B8%B0+2%EB%B6%80" }
-      - { title: "CD002-5 ariya sacca를 보고 satta visuddhi에 이르기", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-5_ariya+sacca%EB%A5%BC+%EB%B3%B4%EA%B3%A0+satta+visuddhi%EC%97%90+%EC%9D%B4%EB%A5%B4%EA%B8%B0" }
-      - { title: "CD002-6 saṅkhāra가 생기는 길과 알맹이 없음으로 보는 dhamma", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-6_sa%E1%B9%85kh%C4%81ra%EA%B0%80+%EC%83%9D%EA%B8%B0%EB%8A%94+%EA%B8%B8%EA%B3%BC+%EC%95%8C%EB%A7%B9%EC%9D%B4+%EC%97%86%EC%9D%8C%EC%9C%BC%EB%A1%9C+%EB%B3%B4%EB%8A%94+dhamma" }
-      - { title: "CD002-7 네 가지 apāya", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-7_%EB%84%A4+%EA%B0%80%EC%A7%80+ap%C4%81ya" }
-      - { title: "CD002-8 kamma의 갈래와 요인, āvaraṇa·bandhana", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD002/CD002-8_kamma%EC%9D%98+%EA%B0%88%EB%9E%98%EC%99%80+%EC%9A%94%EC%9D%B8,+%C4%81vara%E1%B9%87a%C2%B7bandhana" }
+      - { title: "CD002-1 속아서 saṁsāra가 생기는 길 1 - 이뤄지지 않는 바람", url: "/waharaka/CD002-1/" }
+      - { title: "CD002-2 미혹으로 생기는 saṁsāra 2 - Sotāpanna와 ariya jhāna", url: "/waharaka/CD002-2/" }
+      - { title: "CD002-3 Buddha 가르침의 hetu-phala 보기 1부", url: "/waharaka/CD002-3/" }
+      - { title: "CD002-4 Buddha 가르침의 hetu-phala 보기 2부", url: "/waharaka/CD002-4/" }
+      - { title: "CD002-5 ariya sacca를 보고 satta visuddhi에 이르기", url: "/waharaka/CD002-5/" }
+      - { title: "CD002-6 saṅkhāra가 생기는 길과 알맹이 없음으로 보는 dhamma", url: "/waharaka/CD002-6/" }
+      - { title: "CD002-7 네 가지 apāya", url: "/waharaka/CD002-7/" }
+      - { title: "CD002-8 kamma의 갈래와 요인, āvaraṇa·bandhana", url: "/waharaka/CD002-8/" }
   - code: CD003
     items:
-      - { title: "CD003-1 CD 첫머리의 스님 소개", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-1_CD+%EC%B2%AB%EB%A8%B8%EB%A6%AC%EC%9D%98+%EC%8A%A4%EB%8B%98+%EC%86%8C%EA%B0%9C" }
-      - { title: "CD003-2 스물네 큰 guṇa로 Nibbāna를 보자", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-2_%EC%8A%A4%EB%AC%BC%EB%84%A4+%ED%81%B0+gu%E1%B9%87a%EB%A1%9C+Nibb%C4%81na%EB%A5%BC+%EB%B3%B4%EC%9E%90" }
-      - { title: "CD003-3 saṁsāra의 불을 끄고 누리는 Nibbāna의 안락", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-3_sa%E1%B9%81s%C4%81ra%EC%9D%98+%EB%B6%88%EC%9D%84+%EB%81%84%EA%B3%A0+%EB%88%84%EB%A6%AC%EB%8A%94+Nibb%C4%81na%EC%9D%98+%EC%95%88%EB%9D%BD" }
-      - { title: "CD003-4 한량없는 부처님 덕, 구덕을 바르게 닦는 법", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-4_%ED%95%9C%EB%9F%89%EC%97%86%EB%8A%94+%EB%B6%80%EC%B2%98%EB%8B%98+%EB%8D%95,+%EA%B5%AC%EB%8D%95%EC%9D%84+%EB%B0%94%EB%A5%B4%EA%B2%8C+%EB%8B%A6%EB%8A%94+%EB%B2%95" }
-      - { title: "CD003-5 ariyakanta sīla에서 빛의 kammaṭṭhāna까지", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-5_ariyakanta+s%C4%ABla%EC%97%90%EC%84%9C+%EB%B9%9B%EC%9D%98+kamma%E1%B9%AD%E1%B9%ADh%C4%81na%EA%B9%8C%EC%A7%80" }
-      - { title: "CD003-6 satta visuddhi로 닦는 길 – dukkha ariya sacca 바로 보기 1", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-6_satta+visuddhi%EB%A1%9C+%EB%8B%A6%EB%8A%94+%EA%B8%B8+%E2%80%93+dukkha+ariya+sacca+%EB%B0%94%EB%A1%9C+%EB%B3%B4%EA%B8%B0+1" }
-      - { title: "CD003-7 satta visuddhi와 dukkha ariya sacca 바로 보기 2", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-7_satta+visuddhi%EC%99%80+dukkha+ariya+sacca+%EB%B0%94%EB%A1%9C+%EB%B3%B4%EA%B8%B0+2" }
-      - { title: "CD003-8 일곱 visuddhi를 닦는 바른 dukkha ariya sacca 보기 (3)", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD003/CD003-8_%EC%9D%BC%EA%B3%B1+visuddhi%EB%A5%BC+%EB%8B%A6%EB%8A%94+%EB%B0%94%EB%A5%B8+dukkha+ariya+sacca+%EB%B3%B4%EA%B8%B0+(3)" }
+      - { title: "CD003-1 CD 첫머리의 스님 소개", url: "/waharaka/CD003-1/" }
+      - { title: "CD003-2 스물네 큰 guṇa로 Nibbāna를 보자", url: "/waharaka/CD003-2/" }
+      - { title: "CD003-3 saṁsāra의 불을 끄고 누리는 Nibbāna의 안락", url: "/waharaka/CD003-3/" }
+      - { title: "CD003-4 한량없는 부처님 덕, 구덕을 바르게 닦는 법", url: "/waharaka/CD003-4/" }
+      - { title: "CD003-5 ariyakanta sīla에서 빛의 kammaṭṭhāna까지", url: "/waharaka/CD003-5/" }
+      - { title: "CD003-6 satta visuddhi로 닦는 길 – dukkha ariya sacca 바로 보기 1", url: "/waharaka/CD003-6/" }
+      - { title: "CD003-7 satta visuddhi와 dukkha ariya sacca 바로 보기 2", url: "/waharaka/CD003-7/" }
+      - { title: "CD003-8 일곱 visuddhi를 닦는 바른 dukkha ariya sacca 보기 (3)", url: "/waharaka/CD003-8/" }
   - code: CD004
     items:
-      - { title: "CD004-1 시작 – 넷째 CD에 담긴 것 짧은 소개", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-1_%EC%8B%9C%EC%9E%91+%E2%80%93+%EB%84%B7%EC%A7%B8+CD%EC%97%90+%EB%8B%B4%EA%B8%B4+%EA%B2%83+%EC%A7%A7%EC%9D%80+%EC%86%8C%EA%B0%9C" }
-      - { title: "CD004-2 asama sama guṇa와 Buddha 빛살, saraṇa", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-2_asama+sama+gu%E1%B9%87a%EC%99%80+Buddha+%EB%B9%9B%EC%82%B4,+sara%E1%B9%87a" }
-      - { title: "CD004-3 jhāna 요소와 samādhi, magga-phala 얻기", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-3_jh%C4%81na+%EC%9A%94%EC%86%8C%EC%99%80+sam%C4%81dhi,+magga-phala+%EC%96%BB%EA%B8%B0" }
-      - { title: "CD004-4 kesā·lomā 풀이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-4_kes%C4%81%C2%B7lom%C4%81+%ED%92%80%EC%9D%B4" }
-      - { title: "CD004-5 kusala mūla paṭicca samuppāda의 드문 풀이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-5_kusala+m%C5%ABla+pa%E1%B9%ADicca+samupp%C4%81da%EC%9D%98+%EB%93%9C%EB%AC%B8+%ED%92%80%EC%9D%B4" }
-      - { title: "CD004-6 Karaṇīyametta sutta로 본 ariya mettā", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-6_Kara%E1%B9%87%C4%AByametta+sutta%EB%A1%9C+%EB%B3%B8+ariya+mett%C4%81" }
-      - { title: "CD004-7 sīla samādāna: sīla를 받아 지니기", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-7_s%C4%ABla+sam%C4%81d%C4%81na:+s%C4%ABla%EB%A5%BC+%EB%B0%9B%EC%95%84+%EC%A7%80%EB%8B%88%EA%B8%B0" }
-      - { title: "CD004-8 kesā lomā bhāvanā", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD004/CD004-8_kes%C4%81+lom%C4%81+bh%C4%81van%C4%81" }
+      - { title: "CD004-1 시작 – 넷째 CD에 담긴 것 짧은 소개", url: "/waharaka/CD004-1/" }
+      - { title: "CD004-2 asama sama guṇa와 Buddha 빛살, saraṇa", url: "/waharaka/CD004-2/" }
+      - { title: "CD004-3 jhāna 요소와 samādhi, magga-phala 얻기", url: "/waharaka/CD004-3/" }
+      - { title: "CD004-4 kesā·lomā 풀이", url: "/waharaka/CD004-4/" }
+      - { title: "CD004-5 kusala mūla paṭicca samuppāda의 드문 풀이", url: "/waharaka/CD004-5/" }
+      - { title: "CD004-6 Karaṇīyametta sutta로 본 ariya mettā", url: "/waharaka/CD004-6/" }
+      - { title: "CD004-7 sīla samādāna: sīla를 받아 지니기", url: "/waharaka/CD004-7/" }
+      - { title: "CD004-8 kesā lomā bhāvanā", url: "/waharaka/CD004-8/" }
   - code: CD005
     items:
-      - { title: "CD005-1 첫머리", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-1_%EC%B2%AB%EB%A8%B8%EB%A6%AC" }
-      - { title: "CD005-2.1 Ye brāhmaṇā vedagū sabbadhamme gāthā의 뜻", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-2.1_Ye+br%C4%81hma%E1%B9%87%C4%81+vedag%C5%AB+sabbadhamme+g%C4%81th%C4%81%EC%9D%98+%EB%9C%BB" }
-      - { title: "CD005-2.2 눈을 반쯤 감는다는 것은 무엇인가", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-2.2_%EB%88%88%EC%9D%84+%EB%B0%98%EC%AF%A4+%EA%B0%90%EB%8A%94%EB%8B%A4%EB%8A%94+%EA%B2%83%EC%9D%80+%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80" }
-      - { title: "CD005-2.3 Buddha의 śrī deha와 다른 몸을 보는 방법", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-2.3_Buddha%EC%9D%98+%C5%9Br%C4%AB+deha%EC%99%80+%EB%8B%A4%EB%A5%B8+%EB%AA%B8%EC%9D%84+%EB%B3%B4%EB%8A%94+%EB%B0%A9%EB%B2%95" }
-      - { title: "CD005-2.4 samādhi, jhāna, samāpatti와 magga-phala의 차이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-2.4_sam%C4%81dhi,+jh%C4%81na,+sam%C4%81patti%EC%99%80+magga-phala%EC%9D%98+%EC%B0%A8%EC%9D%B4" }
-      - { title: "CD005-3 kamma와 vipāka", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-3_kamma%EC%99%80+vip%C4%81ka" }
-      - { title: "CD005-4 dukkha의 까닭", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-4_dukkha%EC%9D%98+%EA%B9%8C%EB%8B%AD" }
-      - { title: "CD005-5 pañcasīla 풀이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-5_pa%C3%B1cas%C4%ABla+%ED%92%80%EC%9D%B4" }
-      - { title: "CD005-6 dhamma 가려내기", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-6_dhamma+%EA%B0%80%EB%A0%A4%EB%82%B4%EA%B8%B0" }
-      - { title: "CD005-7 vera에 대한 풀이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-7_vera%EC%97%90+%EB%8C%80%ED%95%9C+%ED%92%80%EC%9D%B4" }
-      - { title: "CD005-8 kāyānupassanā", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-8_k%C4%81y%C4%81nupassan%C4%81" }
-      - { title: "CD005-9 satta의 이어짐", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-9_satta%EC%9D%98+%EC%9D%B4%EC%96%B4%EC%A7%90" }
-      - { title: "CD005-10 Buddha의 빛살(budu ræs) 풀이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-10_Buddha%EC%9D%98+%EB%B9%9B%EC%82%B4(budu+r%C3%A6s)+%ED%92%80%EC%9D%B4" }
-      - { title: "CD005-11 Maṅgala Sutta 풀이", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-11_Ma%E1%B9%85gala+Sutta+%ED%92%80%EC%9D%B4" }
-      - { title: "CD005-12 pūjā: dhamma desanā", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-12_p%C5%ABj%C4%81:+dhamma+desan%C4%81" }
-      - { title: "CD005-13 bhāvanā", url: "/pd/Sources/%EB%B2%95%EB%AC%B8/CD005/CD005-13_bh%C4%81van%C4%81" }
+      - { title: "CD005-1 첫머리", url: "/waharaka/CD005-1/" }
+      - { title: "CD005-2.1 Ye brāhmaṇā vedagū sabbadhamme gāthā의 뜻", url: "/waharaka/CD005-2.1/" }
+      - { title: "CD005-2.2 눈을 반쯤 감는다는 것은 무엇인가", url: "/waharaka/CD005-2.2/" }
+      - { title: "CD005-2.3 Buddha의 śrī deha와 다른 몸을 보는 방법", url: "/waharaka/CD005-2.3/" }
+      - { title: "CD005-2.4 samādhi, jhāna, samāpatti와 magga-phala의 차이", url: "/waharaka/CD005-2.4/" }
+      - { title: "CD005-3 kamma와 vipāka", url: "/waharaka/CD005-3/" }
+      - { title: "CD005-4 dukkha의 까닭", url: "/waharaka/CD005-4/" }
+      - { title: "CD005-5 pañcasīla 풀이", url: "/waharaka/CD005-5/" }
+      - { title: "CD005-6 dhamma 가려내기", url: "/waharaka/CD005-6/" }
+      - { title: "CD005-7 vera에 대한 풀이", url: "/waharaka/CD005-7/" }
+      - { title: "CD005-8 kāyānupassanā", url: "/waharaka/CD005-8/" }
+      - { title: "CD005-9 satta의 이어짐", url: "/waharaka/CD005-9/" }
+      - { title: "CD005-10 Buddha의 빛살(budu ræs) 풀이", url: "/waharaka/CD005-10/" }
+      - { title: "CD005-11 Maṅgala Sutta 풀이", url: "/waharaka/CD005-11/" }
+      - { title: "CD005-12 pūjā: dhamma desanā", url: "/waharaka/CD005-12/" }
+      - { title: "CD005-13 bhāvanā", url: "/waharaka/CD005-13/" }
 pd_parts:
   - { code: AD,  name: "Abhidhamma" }
   - { code: BC,  name: "불교 찬팅" }
@@ -67,10 +67,10 @@ pd_parts:
   - code: DE
     name: "Dhamma 핵심"
     items:
-      - { title: "DE-109 Dhamma 핵심 – 서론", url: "/pd/Sources/2/DE/DE-109_Dhamma+%ED%95%B5%EC%8B%AC+%E2%80%93+%EC%84%9C%EB%A1%A0" }
-      - { title: "DE-110 Kāma Loka, Rūpa Loka와 Arūpa Loka", url: "/pd/Sources/2/DE/DE-110_K%C4%81ma+Loka,+R%C5%ABpa+Loka%EC%99%80+Ar%C5%ABpa+Loka" }
-      - { title: "DE-111 Kāma Rāga, Rūpa Rāga와 Arūpa Rāga", url: "/pd/Sources/2/DE/DE-111_K%C4%81ma+R%C4%81ga,+R%C5%ABpa+R%C4%81ga%EC%99%80+Ar%C5%ABpa+R%C4%81ga" }
-      - { title: "DE-112 Bahudhātuka Sutta – Dhātu 또는 어떤 존재물의 초기 상태", url: "/pd/Sources/2/DE/DE-112_Bahudh%C4%81tuka+Sutta+%E2%80%93+Dh%C4%81tu+%EB%98%90%EB%8A%94+%EC%96%B4%EB%96%A4+%EC%A1%B4%EC%9E%AC%EB%AC%BC%EC%9D%98+%EC%B4%88%EA%B8%B0+%EC%83%81%ED%83%9C" }
+      - { title: "DE-109 Dhamma 핵심 – 서론", url: "/puredhamma/DE-109/" }
+      - { title: "DE-110 Kāma Loka, Rūpa Loka와 Arūpa Loka", url: "/puredhamma/DE-110/" }
+      - { title: "DE-111 Kāma Rāga, Rūpa Rāga와 Arūpa Rāga", url: "/puredhamma/DE-111/" }
+      - { title: "DE-112 Bahudhātuka Sutta – Dhātu 또는 어떤 존재물의 초기 상태", url: "/puredhamma/DE-112/" }
   - { code: DHP, name: "Dhammapada" }
   - { code: DP,  name: "Dhamma와 철학" }
   - { code: DS,  name: "Dhamma와 과학" }
