@@ -38,7 +38,7 @@
     {%- if include.flat %}
     <ul>{{ rows }}</ul>
     {%- else %}
-    <details name="library-topic" data-library-topic="{{ topic | escape }}">
+    <details{% if include.open %} open{% else %} name="library-topic"{% endif %} data-library-topic="{{ topic | escape }}">
       <summary>{{ topic | escape }} <span class="library-topic-count">({{ count }})</span></summary>
       <ul>{{ rows }}</ul>
     </details>

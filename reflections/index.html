@@ -4,13 +4,7 @@ title: 비유
 permalink: /reflections/
 search_section: reflections
 ---
-{% assign reflections = site.reflections | sort: 'date' | reverse %}
-{% if reflections.size > 0 %}
-<ul data-hub-list>
-  {% for entry in reflections %}
-  <li><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%Y-%m-%d' }}</time> · <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>
-  {% endfor %}
-</ul>
-{% else %}
-<p>아직 올라온 비유가 없습니다.</p>
-{% endif %}
+{% include hub-style.html %}
+<div class="hub-page hub-tree" data-hub-list>
+{% include hub-section.html name="reflections" open=true %}
+</div>

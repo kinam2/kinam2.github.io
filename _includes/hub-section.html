@@ -4,7 +4,7 @@
 {%- when 'waharaka' -%}
 <div class="library-topics">
   {% for cd in site.data.hub.waharaka %}
-  <details name="hub-waharaka">
+  <details id="{{ cd.code }}"{% if include.open %} open{% else %} name="hub-waharaka"{% endif %}>
     <summary>{{ cd.code }} <span class="hub-pending">({{ cd.items.size }})</span></summary>
     <ul>{% for item in cd.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul>
   </details>
@@ -12,10 +12,10 @@
 </div>
 {%- when 'puredhamma' -%}
 <ul>
-  {% for part in site.data.hub.pd_parts %}{% if part.items %}<li><details name="hub-pd"><summary>{{ part.code }}({{ part.name }}) <span class="hub-pending">({{ part.items.size }})</span></summary><ul>{% for item in part.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul></details></li>{% else %}<li>{{ part.code }}({{ part.name }}) <span class="hub-pending">준비 중</span></li>{% endif %}{% endfor %}
+  {% for part in site.data.hub.pd_parts %}{% if part.items %}<li><details id="{{ part.code }}"{% if include.open %} open{% else %} name="hub-pd"{% endif %}><summary>{{ part.code }}({{ part.name }}) <span class="hub-pending">({{ part.items.size }})</span></summary><ul>{% for item in part.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul></details></li>{% else %}<li>{{ part.code }}({{ part.name }}) <span class="hub-pending">준비 중</span></li>{% endif %}{% endfor %}
 </ul>
 {%- when 'inquiry' -%}
-{% include library-catalog.html skip="빠알리 문법" %}
+{% include library-catalog.html skip="빠알리 문법" open=include.open %}
 {%- when 'reflections' -%}
 <ul>
   {% assign hub_refl = site.reflections | sort: 'date' | reverse %}

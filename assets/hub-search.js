@@ -4,11 +4,12 @@
   const input = document.querySelector('.hub-search-input');
   if (!out || !toggle || !input) return;
   const status = out.querySelector('.hub-search-status');
-  const list = out.querySelector('.hub-search-results');
+  const list = out.querySelector('.hub-search-list');
   const hide = Array.from(document.querySelectorAll(out.dataset.hide || '[data-hub-list]'));
   const sections = out.dataset.sections.split(',').map(s => s.trim()).filter(Boolean);
   const names = { pali: '빠알리 문법', waharaka: '와하라까 테로 법문', puredhamma: '퓨어담마', inquiry: '탐구', reflections: '비유' };
   const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const fold = c => c.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().normalize('NFC');
   let data, task, failed = false, timer;
 
   function load() {
@@ -48,6 +49,37 @@
     return (start ? '…' : '') + chars.slice(start, stop).join('').trim() + (stop < chars.length ? '…' : '');
   }
 
+  function highlight(el, text, terms) {
+    const chars = Array.from(text);
+    let folded = '';
+    const map = [];
+    chars.forEach((c, i) => { const f = fold(c); for (let k = 0; k < f.length; k++) map.push(i); folded += f; });
+    const marks = new Array(chars.length).fill(false);
+    for (const t of terms) {
+      let pos = folded.indexOf(t);
+      while (pos >= 0) { for (let k = pos; k < pos + t.length; k++) marks[map[k]] = true; pos = folded.indexOf(t, pos + t.length); }
+    }
+    let buf = '', on = false;
+    const flush = () => {
+      if (!buf) return;
+      if (on) { const m = document.createElement('mark'); m.textContent = buf; el.append(m); } else el.append(buf);
+      buf = '';
+    };
+    chars.forEach((c, i) => { if (marks[i] !== on) { flush(); on = marks[i]; } buf += c; });
+    flush();
+  }
+
+  function row(e, terms) {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = e.url;
+    highlight(a, e.title, terms);
+    li.append(a);
+    const snip = snippetFor(e.blocks, terms);
+    if (snip) { const p = document.createElement('p'); p.className = 'hub-search-snippet'; highlight(p, snip, terms); li.append(p); }
+    return li;
+  }
+
   function update() {
     clearTimeout(timer);
     const terms = [...new Set(normalize(input.value).split(' ').filter(Boolean))];
@@ -63,20 +95,19 @@
     }
     matches.sort((a, b) => Number(b.inTitle) - Number(a.inTitle));
     const frag = document.createDocumentFragment();
-    for (const { e } of matches) {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = e.url; a.textContent = e.title;
-      li.append(a);
+    for (const key of sections) {
+      const group = matches.filter(m => m.e.section === key);
+      if (!group.length) continue;
       if (sections.length > 1) {
-        const where = document.createElement('span');
-        where.className = 'hub-search-where';
-        where.textContent = ' · ' + (names[e.section] || e.section);
-        li.append(where);
+        const h = document.createElement('h2');
+        h.className = 'hub-search-group';
+        h.textContent = (names[key] || key) + ' (' + group.length + ')';
+        frag.append(h);
       }
-      const snip = snippetFor(e.blocks, terms);
-      if (snip) { const p = document.createElement('p'); p.className = 'hub-search-snippet'; p.textContent = snip; li.append(p); }
-      frag.append(li);
+      const ol = document.createElement('ol');
+      ol.className = 'hub-search-results';
+      group.forEach(m => ol.append(row(m.e, terms)));
+      frag.append(ol);
     }
     list.append(frag);
     status.textContent = matches.length ? '검색 결과 ' + matches.length + '개' : '일치하는 자료가 없습니다.';
@@ -89,6 +120,7 @@
     if (open) { input.focus(); load(); }
     else { input.value = ''; update(); toggle.focus(); }
   }
+  ['pointerenter', 'touchstart', 'focus'].forEach(type => toggle.addEventListener(type, load, { once: true, passive: true }));
   toggle.addEventListener('click', () => setOpen(input.hidden));
   input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(update, 70); });
   input.addEventListener('keydown', ev => { if (ev.key === 'Escape') { ev.preventDefault(); setOpen(false); } });

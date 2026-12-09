@@ -1,0 +1,46 @@
+{%- assign nav_items = '' | split: ',' -%}
+{%- assign nav_crumbs = '' -%}
+{%- if page.collection == 'texts' -%}
+  {%- if page.section == 'waharaka' -%}{%- assign nav_groups = site.data.hub.waharaka -%}{%- assign nav_sec = '와하라까 테로 법문' -%}{%- else -%}{%- assign nav_groups = site.data.hub.pd_parts -%}{%- assign nav_sec = '퓨어담마' -%}{%- endif -%}
+  {%- for g in nav_groups -%}{%- if g.code == page.group -%}{%- assign nav_items = g.items -%}{%- endif -%}{%- endfor -%}
+  {%- assign nav_sec_url = '/' | append: page.section | append: '/' -%}
+  {%- assign nav_grp_url = nav_sec_url | append: '#' | append: page.group -%}
+  {%- capture nav_crumbs -%}<a href="{{ nav_sec_url | relative_url }}">{{ nav_sec }}</a> › <a href="{{ nav_grp_url | relative_url }}">{{ page.group }}</a>{%- endcapture -%}
+{%- elsif page.collection == 'reflections' -%}
+  {%- assign nav_items = site.reflections | sort: 'date' -%}
+  {%- capture nav_crumbs -%}<a href="{{ '/reflections/' | relative_url }}">비유</a>{%- endcapture -%}
+{%- elsif page.collection == 'posts' -%}
+  {%- assign nav_topic = page.topic | default: page['주제'] -%}
+  {%- assign nav_a = site.data.library | where: 'topic', nav_topic -%}
+  {%- assign nav_b = site.posts | where: 'topic', nav_topic -%}
+  {%- assign nav_items = nav_a | concat: nav_b | sort: 'library_order', 'last' -%}
+  {%- if nav_topic == '빠알리 문법' -%}
+    {%- capture nav_crumbs -%}<a href="{{ '/pali/' | relative_url }}">빠알리 문법</a>{%- endcapture -%}
+  {%- elsif nav_topic -%}
+    {%- capture nav_crumbs -%}<a href="{{ '/inquiry/' | relative_url }}">탐구</a> › {{ nav_topic | escape }}{%- endcapture -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if include.part == 'crumbs' -%}
+  {%- if nav_crumbs != '' -%}<nav class="page-crumbs" aria-label="위치" style="margin: 0 0 1rem; font-size: 14px; opacity: .85">{{ nav_crumbs }}</nav>{%- endif -%}
+{%- else -%}
+  {%- assign nav_idx = -1 -%}
+  {%- for it in nav_items -%}{%- if it.url == page.url -%}{%- assign nav_idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- if nav_idx >= 0 -%}
+    {%- assign nav_last = nav_items.size | minus: 1 -%}
+    {%- if nav_idx > 0 -%}{%- assign nav_p = nav_idx | minus: 1 -%}{%- assign nav_prev = nav_items[nav_p] -%}{%- else -%}{%- assign nav_prev = nil -%}{%- endif -%}
+    {%- if nav_idx < nav_last -%}{%- assign nav_n = nav_idx | plus: 1 -%}{%- assign nav_next = nav_items[nav_n] -%}{%- else -%}{%- assign nav_next = nil -%}{%- endif -%}
+    {%- if nav_prev or nav_next -%}
+<style>
+  .page-pager { display: flex; justify-content: space-between; gap: 1rem; margin: 2.5rem 0 1rem; padding-top: 1rem; border-top: 1px solid rgba(128,128,128,.3); }
+  .page-pager a { display: block; max-width: 48%; text-decoration: none; }
+  .page-pager a:hover span { text-decoration: underline; }
+  .page-pager small { display: block; font-size: 13px; opacity: .7; color: var(--text-color, inherit); }
+  .page-pager .page-next { margin-left: auto; text-align: right; }
+</style>
+<nav class="page-pager" aria-label="이전 글과 다음 글">
+      {%- if nav_prev -%}<a class="page-prev" href="{{ nav_prev.url | relative_url }}" rel="prev"><small>‹ 이전 글</small><span>{{ nav_prev.library_title | default: nav_prev.title | escape }}</span></a>{%- endif -%}
+      {%- if nav_next -%}<a class="page-next" href="{{ nav_next.url | relative_url }}" rel="next"><small>다음 글 ›</small><span>{{ nav_next.library_title | default: nav_next.title | escape }}</span></a>{%- endif -%}
+</nav>
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}

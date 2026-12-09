@@ -1,5 +1,7 @@
 ---
 layout: library
 ---
+{% include page-nav.html part="crumbs" %}
 {%- if page.source_url %}<p class="text-source"><small>원문: <a href="{{ page.source_url }}">{{ page.source_url }}</a></small></p>{% endif %}
 {{ content }}
+{% include page-nav.html part="pager" %}

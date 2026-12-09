@@ -1,0 +1,18 @@
+<style>
+  .hub-tree details { margin: 0; }
+  .hub-tree summary { display: block; list-style: none; cursor: pointer; }
+  .hub-tree summary::-webkit-details-marker { display: none; }
+  .hub-tree summary::before { content: "›"; display: inline-block; width: 1.3em; margin-left: -.15em; text-align: center; font-weight: 400; opacity: .5; transition: transform .15s ease; }
+  .hub-tree details[open] > summary::before { transform: rotate(90deg); }
+  .hub-tree summary:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+  .hub-tree summary a, .hub-tree summary a:visited { color: inherit !important; text-decoration: none; }
+  .hub-tree summary a:hover, .hub-tree summary a:focus-visible { text-decoration: underline; }
+  .hub-sections > details > summary { padding: .4rem .25rem; font-size: 18px; font-weight: 600; }
+  .hub-tree details details > summary, .hub-page summary { padding: .25rem .25rem; font-size: 16px; font-weight: 500; }
+  .hub-tree ul { list-style: none; margin: .1rem 0 .35rem .55em; padding-left: .9rem; border-left: 1px solid rgba(128,128,128,.3); }
+  .hub-tree li { margin: .2rem 0; }
+  .hub-branch { margin: 0 0 .4rem .55em; padding-left: .9rem; border-left: 1px solid rgba(128,128,128,.3); }
+  .hub-branch > ul, .hub-branch > .library-topics > ul, .hub-page > ul, .hub-page > .library-topics > ul { margin-left: 0; padding-left: 0; border-left: 0; }
+  .hub-tree .library-topics { margin: 0; }
+  .hub-pending, .hub-tree .library-topic-count { font-size: 13px; font-weight: 400; opacity: .65; }
+</style>
