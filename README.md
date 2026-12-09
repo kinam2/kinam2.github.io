@@ -97,7 +97,8 @@ Publish 한 번에 크레딧 15가 듭니다. 여러 변경을 모아 커밋한 
    keywords:
      - "Sotāpanna"
    permalink: /waharaka/CD001-1/
-   source_url: https://...                       # 선택. 퓨어담마 원문 주소를 글 맨 위에 표시
+   source_url: https://...                       # 선택. 퓨어담마 원문 주소
+   source_title: "Dhamma Essentials – Introduction"  # 선택. 원문 링크에 보일 제목(없으면 주소)
    render_with_liquid: false
    ---
    ```
