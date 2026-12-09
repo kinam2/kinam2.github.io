@@ -11,7 +11,7 @@
     .library-header .wrapper.has-search > :last-child { justify-self: end; }
     .library-header-search { justify-self: center; }
     .library-header .title-short { display: none; }
-    .post-content sup[role="doc-noteref"] + sup[role="doc-noteref"]::before { content: ","; }
+    .post-content sup[id^="fnref"] + sup[id^="fnref"]::before { content: ","; }
     @media (max-width: 600px) {
       .library-header .title-full { display: none; }
       .library-header .title-short { display: inline; }
