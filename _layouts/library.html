@@ -11,6 +11,14 @@
     .library-header .wrapper.has-search { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .5rem; }
     .library-header .wrapper.has-search > :last-child { justify-self: end; }
     .library-header-search { justify-self: center; }
+    @media (max-width: 600px) {
+      .library-header h1 { padding: .85rem 0; font-size: 1rem; line-height: 1.35; }
+      .library-header .wrapper.has-search { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); row-gap: 0; }
+      .library-header .wrapper.has-search h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .library-header-search, .library-header-search .hub-search-bar { display: contents; }
+      .library-header-search .hub-search-toggle { justify-self: center; }
+      .library-header-search .hub-search-input { grid-column: 1 / -1; grid-row: 2; width: 100%; margin-bottom: .6rem; }
+    }
     .library-home-icon img { display: block; width: 28px; height: 28px; object-fit: contain; }
   </style>
   <body>
