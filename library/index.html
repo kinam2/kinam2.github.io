@@ -141,5 +141,6 @@ permalink: /library/
     if (event.key === 'Escape') { event.preventDefault(); setOpen(false); }
   });
   toggle.hidden = false;
+  if (location.hash === '#search') setOpen(true);
 })();
 </script>

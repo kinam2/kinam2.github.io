@@ -3,10 +3,13 @@ layout: landing
 title: 성자의 옛길
 ---
 
-PD 탐구 자료를 공유하는 허브입니다.
+<p class="hub-tagline">PD 탐구 자료를 공유하는 허브입니다.<a class="hub-search" href="{{ '/library/#search' | relative_url }}" aria-label="자료 검색 열기" title="자료 검색 열기"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a></p>
 
 <style>
-  .hub-sections > details { border-bottom: 1px solid rgba(128,128,128,.28); }
+  .hub-tagline { display: flex; align-items: center; gap: .15rem; flex-wrap: wrap; }
+  .hub-search { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 5px; color: inherit; }
+  .hub-search:hover { background: rgba(128,128,128,.15); }
+  .hub-search:focus-visible { outline: 2px solid currentColor; }
   .hub-sections > details > summary { min-height: 44px; padding: .6rem .25rem; font-size: 18px; font-weight: 600; cursor: pointer; }
   .hub-sections > details > summary > a { color: inherit; text-decoration: none; }
   .hub-sections > details > summary > a:hover, .hub-sections > details > summary > a:focus-visible { text-decoration: underline; }
@@ -39,4 +42,3 @@ PD 탐구 자료를 공유하는 허브입니다.
   </details>
 </div>
 
-<p><a href="{{ '/library/' | relative_url }}">전체 자료 검색 →</a></p>
