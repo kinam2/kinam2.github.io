@@ -52,7 +52,7 @@ _layouts/text.html        와하라까·퓨어담마 본문 틀
 _layouts/post.html        _posts 글 틀    _layouts/reflection.html  비유 틀
 _plugins/site_search.rb   검색 자료 생성
 _plugins/hub_items.rb     _texts 글로 대문·메뉴 목록 자동 생성, summary → 검색엔진 설명
-feed.xml                  RSS(Atom): 다섯 메뉴의 새 글 40편 (요약 포함)
+feed.xml                  RSS(Atom): 다섯 메뉴의 글 최근 100편 (요약 포함)
 404.html                  없는 주소 안내 페이지
 (sitemap.xml·robots.txt는 jekyll-sitemap이 자동 생성)
 assets/hub-search.js      검색 동작
