@@ -6,7 +6,7 @@ require "nokogiri"
 # Build one search index per hub section from the rendered section pages,
 # so search covers exactly what each section lists (titles, tags, body text).
 module SiteSearch
-  SECTIONS = %w[pali waharaka puredhamma inquiry reflections].freeze
+  SECTIONS = %w[pali waharaka puredhamma sutta inquiry reflections].freeze
 
   def self.source_for(root, href, baseurl)
     uri = URI.parse(URI::DEFAULT_PARSER.escape(href, /[^\x21-\x7e]/))

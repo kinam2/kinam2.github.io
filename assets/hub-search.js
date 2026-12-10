@@ -7,7 +7,7 @@
   const list = out.querySelector('.hub-search-list');
   const hide = Array.from(document.querySelectorAll(out.dataset.hide || '[data-hub-list]'));
   const sections = out.dataset.sections.split(',').map(s => s.trim()).filter(Boolean);
-  const names = { pali: '빠알리 문법', waharaka: '와하라까 테로 법문', puredhamma: '퓨어담마', inquiry: '탐구', reflections: '비유' };
+  const names = { pali: '빠알리 문법', waharaka: '와하라까 테로 법문', puredhamma: '퓨어담마', sutta: '경전해설', inquiry: '탐구', reflections: '비유' };
   const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const fold = c => c.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().normalize('NFC');
   let data, task, failed = false, timer;

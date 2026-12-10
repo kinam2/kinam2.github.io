@@ -13,6 +13,7 @@
 ├─ 빠알리 문법        /pali/          ← _posts/ 중 topic: 빠알리 문법
 ├─ 와하라까 테로 법문  /waharaka/      ← _texts/waharaka/CD00x/
 ├─ 퓨어담마           /puredhamma/    ← _texts/puredhamma/<부문>/
+├─ 경전해설           /sutta/         ← _texts/sutta/<Nikāya>/<모음>/ + _data/hub.yml의 sutta_html(독립 HTML)
 ├─ 탐구              /inquiry/       ← _posts/ 나머지 주제 + _data/library.yml(독립 HTML)
 └─ 비유              /reflections/   ← _reflections/
 ```
@@ -20,12 +21,12 @@
 - **대문**: 메뉴 앞 `›`(또는 이름 오른쪽 빈 곳)를 누르면 그 자리에서 펼치고 접습니다. 메뉴 **이름**을 누르면 같은 창에서 메뉴 페이지로 갑니다.
 - **메뉴 페이지**: 목록이 모두 펼친 트리로 보이고, 첫 줄은 `제목 · 🔍 · 성자의 옛길`입니다. 오른쪽 **성자의 옛길**이 대문으로 가는 링크입니다.
 - **글 페이지**: 첫 줄에 위치(예: `와하라까 테로 법문 › CD001`), 끝에 **‹ 이전 글 / 다음 글 ›**이 붙습니다. 순서는 같은 CD·같은 부문·같은 주제 안의 목록 순서이고, 비유는 날짜순입니다.
-- **구독·검색엔진**: RSS(`/feed.xml`)에 다섯 메뉴의 새 글이 모두 실리고, `/sitemap.xml`·`/robots.txt`가 자동으로 만들어집니다. 글의 `summary`가 검색엔진 설명으로 쓰입니다.
+- **구독·검색엔진**: RSS(`/feed.xml`)에 여섯 메뉴의 새 글이 모두 실리고, `/sitemap.xml`·`/robots.txt`가 자동으로 만들어집니다. 글의 `summary`가 검색엔진 설명으로 쓰입니다.
 - **옛 주소**: `/library/`(옛 자료실)는 대문으로 영구 이동(301)합니다. `/pd/`는 Obsidian Publish로 연결되지만 대문에서는 더 이상 쓰지 않습니다.
 
 ## 검색
 
-- 대문의 돋보기는 다섯 메뉴 전체를, 메뉴 페이지의 돋보기는 그 메뉴 안만 찾습니다. 누른 자리에서 바로 검색되고, 결과는 메뉴별로 묶여 찾은 낱말이 강조됩니다.
+- 대문의 돋보기는 여섯 메뉴 전체를, 메뉴 페이지의 돋보기는 그 메뉴 안만 찾습니다. 누른 자리에서 바로 검색되고, 결과는 메뉴별로 묶여 찾은 낱말이 강조됩니다.
 - **제목·본문·검색 태그·keywords**를 찾습니다. 부호가 없어도 찾습니다(예: `sotapanna` → Sotāpanna).
 - 검색 자료는 빌드할 때 `_plugins/site_search.rb`가 메뉴 페이지에 실린 글만 모아 `/search/<메뉴>.json`으로 만듭니다. 목록에 없는 글은 검색되지 않습니다.
 
@@ -33,26 +34,27 @@
 
 ```
 _config.yml               사이트 제목·설명(탭 제목), 컬렉션(texts, reflections) 설정
-_data/hub.yml             와하라까 CD·퓨어담마 부문 정의(코드·이름). 글 목록은 자동 생성
+_data/hub.yml             와하라까 CD·퓨어담마 부문·경전해설 Nikāya 정의와 경전해설 독립 HTML 목록. 글 목록은 자동 생성
 _data/library.yml         탐구 메뉴의 독립 HTML 목록 (Pages CMS로 편집)
 _posts/                   빠알리 문법·탐구 Markdown 글
 _texts/waharaka/CD00x/    와하라까 테로 법문 본문
 _texts/puredhamma/<부문>/  퓨어담마 번역 본문
+_texts/sutta/<Nikāya>/<모음>/  경전해설 본문 (예: _texts/sutta/KN/Itivuttaka/NS-Iti1.md)
 _reflections/             비유(단상)
 html/, pdf/               독립 HTML·PDF 자료
 index.md                  대문 (서브타이틀·검색 범위는 맨 위 YAML)
-pali/ waharaka/ puredhamma/ inquiry/ reflections/   메뉴 페이지 (index.html)
+pali/ waharaka/ puredhamma/ sutta/ inquiry/ reflections/   메뉴 페이지 (index.html)
 _includes/hub-section.html   메뉴별 목록 (대문과 메뉴 페이지가 함께 씀)
 _includes/hub-style.html     트리 모양(›, 세로선) 스타일
 _includes/hub-search.html    돋보기·검색창·결과 틀
 _includes/page-nav.html      글 위치 표시와 이전/다음 글
 _includes/library-catalog.html, library-row.html   _posts·library.yml 목록 생성
 _layouts/landing.html     대문 틀        _layouts/library.html  메뉴·본문 페이지 틀
-_layouts/text.html        와하라까·퓨어담마 본문 틀
+_layouts/text.html        와하라까·퓨어담마·경전해설 본문 틀
 _layouts/post.html        _posts 글 틀    _layouts/reflection.html  비유 틀
 _plugins/site_search.rb   검색 자료 생성
 _plugins/hub_items.rb     _texts 글로 대문·메뉴 목록 자동 생성, summary → 검색엔진 설명
-feed.xml                  RSS(Atom): 다섯 메뉴의 글 최근 100편 (요약 포함)
+feed.xml                  RSS(Atom): 여섯 메뉴의 글 최근 100편 (요약 포함)
 404.html                  없는 주소 안내 페이지
 (sitemap.xml·robots.txt는 jekyll-sitemap이 자동 생성)
 assets/hub-search.js      검색 동작
@@ -105,7 +107,8 @@ Publish 한 번에 크레딧 15가 듭니다. 여러 변경을 모아 커밋한 
 
 2. 목록 순서는 `file_id`의 번호 순서입니다(CD005-2 다음에 CD005-10). 목록에서만 빼려면 `hub: false`를 넣습니다.
 3. 새 CD 번호(예: CD006)는 `group`만 맞게 적으면 와하라까 메뉴에 자동으로 생깁니다. 퓨어담마 부문 이름은 `_data/hub.yml`의 `pd_parts`에 있습니다. 글이 없는 부문은 대문에 **준비 중 N개 부문** 한 줄로 묶여 보입니다.
-4. Obsidian 노트에서 옮길 때는 `%% … %%` 주석, `[[위키링크]]`, `file://` 같은 내 컴퓨터 경로, HackMD 동기화 속성을 지우고 올립니다. **Obsidian에서 고쳐도 사이트에는 자동 반영되지 않습니다.** 다시 변환해 커밋해야 합니다.
+4. **경전해설**은 `_texts/sutta/<Nikāya 약호>/<모음>/<file_id>.md`로 올리고 YAML에 `section: sutta`, `nikaya: Khuddaka Nikāya`, `sutta_collection: Itivuttaka`(모음이 없으면 생략), `file_id`, `list_title`, `note`(Obsidian 노트 이름), `permalink: /sutta/<file_id>/`를 적습니다. `group`은 쓰지 않습니다. 목록은 Nikāya(`_data/hub.yml`의 `sutta_nikayas` 순서) › 모음 › `file_id` 순으로 자동으로 생깁니다. 경전해설 본문은 `[[위키링크]]`를 그대로 두어도 됩니다: PD 노트는 원문 링크로, 사이트 안 글(`file_id`나 `note`가 같은 글)은 그 글로, `[[#제목]]`은 그 제목으로 바뀝니다. `file://` 경로와 내부 검증 속성(판정 등)은 반드시 지우고 올립니다. 독립 HTML 경전해설은 `html/`에 올리고 `_data/hub.yml`의 `sutta_html`에 한 줄 등록합니다.
+5. Obsidian 노트에서 옮길 때는 `%% … %%` 주석, `[[위키링크]]`, `file://` 같은 내 컴퓨터 경로, HackMD 동기화 속성을 지우고 올립니다. **Obsidian에서 고쳐도 사이트에는 자동 반영되지 않습니다.** 다시 변환해 커밋해야 합니다.
 
 ### HackMD로 글 고치기 (Push/Pull)
 

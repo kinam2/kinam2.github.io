@@ -1,6 +1,9 @@
 {%- assign nav_items = '' | split: ',' -%}
 {%- assign nav_crumbs = '' -%}
-{%- if page.collection == 'texts' -%}
+{%- if page.collection == 'texts' and page.section == 'sutta' -%}
+  {%- assign nav_items = page.sutta_nav -%}
+  {%- capture nav_crumbs -%}<a href="{{ '/sutta/' | relative_url }}">경전해설</a> › <a href="{{ '/sutta/' | relative_url }}#{{ page.sutta_nikaya_id }}">{{ page.nikaya }}</a>{% if page.sutta_collection_id %} › <a href="{{ '/sutta/' | relative_url }}#{{ page.sutta_collection_id }}">{{ page.sutta_collection }}</a>{% endif %}{%- endcapture -%}
+{%- elsif page.collection == 'texts' -%}
   {%- if page.section == 'waharaka' -%}{%- assign nav_groups = site.data.hub.waharaka -%}{%- assign nav_sec = '와하라까 테로 법문' -%}{%- else -%}{%- assign nav_groups = site.data.hub.pd_parts -%}{%- assign nav_sec = '퓨어담마' -%}{%- endif -%}
   {%- for g in nav_groups -%}{%- if g.code == page.group -%}{%- assign nav_items = g.items -%}{%- endif -%}{%- endfor -%}
   {%- assign nav_sec_url = '/' | append: page.section | append: '/' -%}

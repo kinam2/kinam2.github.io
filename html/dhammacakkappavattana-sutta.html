@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SN 56.11 — Dhammacakkappavattanasutta (PD 관점 낭독 학습본)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Gentium+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1611;
+  --ink-soft: #4a4238;
+  --ink-faint: #8a8073;
+  --paper: #f4ede0;
+  --paper-warm: #ede4d0;
+  --gold: #8b6f3a;
+  --gold-deep: #6b5328;
+  --rust: #9c4a2a;
+  --rule: #c9bda3;
+  --pali-bg: #e8dcc1;
+  --note-bg: #f9f3e3;
+  --note-border: #b89a5e;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--paper);
+  background-image:
+    radial-gradient(ellipse at top, rgba(139, 111, 58, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom, rgba(156, 74, 42, 0.04) 0%, transparent 50%);
+  color: var(--ink);
+  font-family: 'Gentium Plus', 'Noto Serif KR', serif;
+  line-height: 1.75; font-size: 17px;
+}
+body::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none;
+  background-image: repeating-linear-gradient(0deg, transparent 0, transparent 2px, rgba(74,66,56,0.015) 2px, rgba(74,66,56,0.015) 3px);
+  z-index: 0;
+}
+.container { max-width: 820px; margin: 0 auto; padding: 72px 48px 120px; position: relative; z-index: 1; }
+
+/* Header */
+.header { text-align: center; margin-bottom: 56px; padding-bottom: 44px; border-bottom: 1px solid var(--rule); position: relative; }
+.header::after { content: '❋'; position: absolute; bottom: -12px; left: 50%; transform: translateX(-50%); background: var(--paper); padding: 0 16px; color: var(--gold); font-size: 14px; }
+.sutta-number { font-family: 'Gentium Plus', serif; font-size: 14px; letter-spacing: 0.3em; color: var(--gold-deep); text-transform: uppercase; margin-bottom: 12px; }
+.sutta-title-pali { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: 500; font-style: italic; color: var(--ink); margin: 0 0 8px; letter-spacing: -0.01em; }
+.sutta-title-ko { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 18px; font-weight: 400; color: var(--ink-soft); letter-spacing: 0.12em; margin-bottom: 20px; }
+.sutta-subtitle { font-family: 'Gentium Plus', serif; font-size: 15px; color: var(--ink-faint); letter-spacing: 0.05em; }
+
+/* 일러두기 */
+.guide { background: var(--note-bg); border: 1px solid var(--note-border); border-left-width: 3px; padding: 18px 24px; margin: 0 0 48px; font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 14.5px; line-height: 1.75; color: var(--ink-soft); }
+.guide-label { display: inline-block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 13px; font-weight: 600; letter-spacing: 0.15em; color: var(--rust); text-transform: uppercase; margin-bottom: 8px; }
+.guide em { font-style: italic; color: var(--gold-deep); font-family: 'Gentium Plus', serif; }
+.guide .k { color: var(--gold-deep); font-weight: 600; }
+
+/* Section */
+.section { margin-bottom: 44px; position: relative; }
+.section-marker { display: inline-block; font-family: 'Cormorant Garamond', serif; font-size: 13px; font-weight: 600; letter-spacing: 0.2em; color: var(--gold-deep); background: var(--paper-warm); padding: 4px 14px; border: 1px solid var(--rule); margin-bottom: 16px; text-transform: uppercase; }
+.part-title { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 22px; font-weight: 600; color: var(--gold-deep); margin: 64px 0 20px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+.part-title .pali { font-style: italic; font-family: 'Gentium Plus', serif; font-weight: 500; }
+.subhead { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 15.5px; font-weight: 600; color: var(--rust); margin: 34px 0 10px; letter-spacing: 0.02em; }
+.subhead .pali { font-style: italic; color: var(--gold-deep); font-weight: 500; }
+
+.korean-text { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 17.5px; font-weight: 400; color: var(--ink); line-height: 1.85; margin: 0 0 16px; letter-spacing: -0.005em; }
+.korean-text em { font-style: italic; color: var(--gold-deep); }
+.korean-text strong { color: var(--rust); font-weight: 600; }
+.korean-text sup a { color: var(--rust); text-decoration: none; font-size: 11px; font-weight: 600; padding: 0 1px; }
+.korean-text sup a:hover { text-decoration: underline; }
+
+/* Pāli block */
+.pali-block { background: linear-gradient(to right, var(--pali-bg) 0%, rgba(232,220,193,0.5) 100%); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 22px 30px; margin: 14px 0 12px; position: relative; font-family: 'Gentium Plus', serif; }
+.pali-text { font-size: 21px; line-height: 2.7; color: var(--ink); font-style: italic; word-spacing: 0.12em; }
+.pali-note { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-style: normal; font-size: 12.5px; color: var(--ink-faint); letter-spacing: 0.03em; margin-top: 4px; }
+
+/* Ruby */
+ruby { ruby-position: over; display: inline-flex; flex-direction: column-reverse; align-items: center; vertical-align: baseline; line-height: 1; margin: 0 1px; text-align: center; }
+ruby > rt { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-style: normal; font-size: 10.5px; font-weight: 400; color: var(--gold-deep); letter-spacing: -0.01em; line-height: 1.3; margin-bottom: 5px; white-space: nowrap; opacity: 0.92; display: block; text-align: center; }
+ruby:hover > rt { color: var(--rust); opacity: 1; }
+ruby > rb, ruby:not(:has(rb)) { font-style: italic; font-family: 'Gentium Plus', serif; }
+
+/* Refrain (전개된 반복부) */
+.refrain-inline { display: block; font-family: 'Gentium Plus', serif; font-style: italic; font-size: 15.5px; color: var(--ink-soft); opacity: 0.9; line-height: 1.7; margin-top: 10px; padding-left: 14px; border-left: 2px solid var(--note-border); word-spacing: 0.08em; }
+.refrain-inline .tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 11px; font-weight: 600; letter-spacing: 0.15em; color: var(--rust); text-transform: uppercase; margin-right: 10px; vertical-align: 1px; }
+
+/* Divider */
+.divider { text-align: center; margin: 44px 0; color: var(--rule); font-size: 12px; letter-spacing: 1em; }
+.divider::before { content: '· · ·'; }
+
+/* Appendix */
+.appendix { margin-top: 80px; padding-top: 32px; border-top: 2px solid var(--rule); }
+.appendix h2 { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 20px; color: var(--gold-deep); margin: 0 0 20px; }
+.fn { font-family: 'Gentium Plus', 'Noto Serif KR', serif; font-size: 14px; line-height: 1.72; color: var(--ink-soft); margin: 0 0 16px; padding-left: 4px; }
+.fn-num { font-weight: 700; color: var(--rust); margin-right: 6px; }
+.fn em { font-style: italic; color: var(--gold-deep); }
+.fn:target { background: rgba(232,220,193,0.6); border-radius: 3px; }
+
+/* Footer */
+.footer { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--rule); text-align: center; font-family: 'Gentium Plus', serif; font-size: 14px; color: var(--ink-faint); letter-spacing: 0.05em; }
+.footer .om { font-size: 20px; color: var(--gold); margin-bottom: 8px; }
+
+@media (max-width: 640px) {
+  .container { padding: 44px 22px 80px; }
+  .sutta-title-pali { font-size: 30px; }
+  .pali-block { padding: 18px 16px; }
+  .pali-text { font-size: 19px; line-height: 2.5; }
+  ruby > rt { font-size: 9.5px; }
+  .refrain-inline { font-size: 14px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="sutta-number">Saṁyutta Nikāya · 56.11</div>
+    <h1 class="sutta-title-pali">Dhammacakkappavattanasutta</h1>
+    <div class="sutta-title-ko">법륜을 굴리신 경</div>
+    <div class="sutta-subtitle">PD 관점 개정 · 낭독 학습본 &nbsp;|&nbsp; 전문 §0 – §6</div>
+  </header>
+
+  <div class="guide">
+    <div class="guide-label">일러두기 — 낭독법</div>
+    큰 이탤릭 <em>Pāli</em>가 <span class="k">낭독 대상</span>입니다. 각 단어 위 작은 글씨는 그 단어의 <span class="k">뜻(의미)</span>이며 음차(발음 표기)가 아닙니다 — Pāli는 IAST 원문 그대로 소리 내어 읽습니다. 각 단락 위 한국어는 <span class="k">전체 번역</span>, 상첨자 <sup style="color:var(--rust);font-weight:600;">숫자</sup>는 말미 <span class="k">부록(교리 각주)</span>으로 이어집니다. 반복되는 <span class="k">후렴</span>·<span class="k">외침</span>은 좌측 세로선이 있는 줄에 낭독 전문을 그대로 전개해 두었으니, 되돌아가지 않고 이어서 낭송합니다.
+  </div>
+
+  <!-- ===================== §0 서분 ===================== -->
+  <div class="part-title">서분 — <span class="pali">Nidāna</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 0.1 · 귀경</div>
+    <p class="korean-text">그 Bhagavā, 공양 받을 만한 분, 바르고 원만히 깨달으신 분께 예경합니다. (세 번)</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Namo<rt>예경합니다</rt></ruby>
+        <ruby>Tassa<rt>그분께</rt></ruby>
+        <ruby>Bhagavato<rt>세존[Bhagavā]께</rt></ruby>
+        <ruby>Arahato<rt>공양 받을 만한 분께</rt></ruby>
+        <ruby>Sammāsambuddhassa<rt>바르고 원만히 깨달은 분께</rt></ruby>
+      </div>
+      <div class="pali-note">— 세 번 (×3)</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 0.2</div>
+    <p class="korean-text">이와 같이 나는 들었다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Evaṁ<rt>이와 같이</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>
+        <ruby>sutaṁ<rt>들렸다</rt></ruby>—
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 0.3</div>
+    <p class="korean-text">한때 Bhagavā[세존]께서 Bārāṇasī의 Isipatana에 있는 Migadāya[녹야원]에 머무셨다. 그때 Bhagavā께서 다섯 비구에게 말씀하셨다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Ekaṁ<rt>한</rt></ruby>
+        <ruby>samayaṁ<rt>때에</rt></ruby>
+        <ruby>Bhagavā<rt>세존께서</rt></ruby>
+        <ruby>Bārāṇasiyaṁ<rt>바라나시에서</rt></ruby>
+        <ruby>viharati<rt>머무셨다</rt></ruby>
+        <ruby>Isipatane<rt>이시빠따나</rt></ruby>
+        <ruby>Migadāye<rt>미가다야[녹야원]에서</rt></ruby>.
+        <ruby>Tatra<rt>거기서</rt></ruby>
+        <ruby>kho<rt>실로</rt></ruby>
+        <ruby>Bhagavā<rt>세존께서</rt></ruby>
+        <ruby>pañcavaggiye<rt>다섯 무리의</rt></ruby>
+        <ruby>bhikkhū<rt>비구들에게</rt></ruby>
+        <ruby>āmantesi<rt>말씀하셨다</rt></ruby>—
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===================== §1 중도 ===================== -->
+  <div class="part-title">1. 양극단을 여읜 <span class="pali">majjhimā paṭipadā</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 1.1</div>
+    <p class="korean-text">"비구들이여, 출가자가 섬기지 말아야 할 두 극단이 있다. 무엇이 둘인가?</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Dve<rt>둘이</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>antā<rt>극단이</rt></ruby>
+        <ruby>pabbajitena<rt>출가자에 의해</rt></ruby>
+        <ruby>na<rt>~아니</rt></ruby>
+        <ruby>sevitabbā<rt>섬겨져선 안 됨</rt></ruby>.
+        <ruby>Katame<rt>무엇이</rt></ruby>
+        <ruby>dve<rt>둘인가</rt></ruby>?
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 1.2</div>
+    <p class="korean-text">하나는 감각적 쾌락에 빠져 그 즐거움에 탐닉함[<em>kāmasukhallikānuyoga</em>]이니, 이는 저열하고[<em>hīno</em>] 비속하며[<em>gammo</em>] 무익한 짓에 매인 범부의 소행이고[<em>pothujjaniko</em>], 성스럽지 않으며[<em>anariyo</em>], 이로움이 없다[<em>anatthasaṁhita</em>].<sup><a href="#fn1">1</a></sup> 다른 하나는 스스로를 괴롭히는 고행에 매달림[<em>attakilamathānuyoga</em>]이니, 이는 괴로움이고 성스럽지 않으며 이로움이 없다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Yo<rt>어떤 것</rt></ruby>
+        <ruby>cāyaṁ<rt>이[것]은</rt></ruby>
+        <ruby>kāmesu<rt>감각적 쾌락들에</rt></ruby>
+        <ruby>kāmasukhallikānuyogo<rt>쾌락 탐닉</rt></ruby>
+        <ruby>hīno<rt>저열하고</rt></ruby>
+        <ruby>gammo<rt>비속하며</rt></ruby>
+        <ruby>pothujjaniko<rt>범부의 소행이고</rt></ruby>
+        <ruby>anariyo<rt>성스럽지 않으며</rt></ruby>
+        <ruby>anatthasaṁhito<rt>이로움 없다</rt></ruby>,
+        <ruby>yo<rt>어떤 것</rt></ruby>
+        <ruby>cāyaṁ<rt>이[것]은</rt></ruby>
+        <ruby>attakilamathānuyogo<rt>자기학대의 고행</rt></ruby>
+        <ruby>dukkho<rt>괴로움이고</rt></ruby>
+        <ruby>anariyo<rt>성스럽지 않으며</rt></ruby>
+        <ruby>anatthasaṁhito<rt>이로움 없다</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 1.3</div>
+    <p class="korean-text">비구들이여, Tathāgata는 이 두 극단에 다가가지 않고 <em>majjhimā paṭipadā</em>[감각적 쾌락에의 취함에서 벗어나는 길]를 완전히 깨달았다[<em>abhisambuddhā</em>].<sup><a href="#fn2">2</a></sup> 이것은 눈을 생기게 하고 앎을 생기게 하며, 고요함·곧바른 앎·올바른 깨달음·Nibbāna로 이끈다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Ete<rt>이</rt></ruby>
+        <ruby>kho<rt>실로</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>ubho<rt>두</rt></ruby>
+        <ruby>ante<rt>극단에</rt></ruby>
+        <ruby>anupagamma<rt>다가가지 않고</rt></ruby>
+        <ruby>majjhimā<rt>중도</rt></ruby>
+        <ruby>paṭipadā<rt>[취함서 벗어나는] 길을</rt></ruby>
+        <ruby>tathāgatena<rt>여래가</rt></ruby>
+        <ruby>abhisambuddhā<rt>완전히 깨달았으니</rt></ruby>
+        <ruby>cakkhukaraṇī<rt>눈을 생기게 하고</rt></ruby>
+        <ruby>ñāṇakaraṇī<rt>앎을 생기게 하며</rt></ruby>
+        <ruby>upasamāya<rt>고요함으로</rt></ruby>
+        <ruby>abhiññāya<rt>곧바른 앎으로</rt></ruby>
+        <ruby>sambodhāya<rt>올바른 깨달음으로</rt></ruby>
+        <ruby>nibbānāya<rt>열반으로</rt></ruby>
+        <ruby>saṁvattati<rt>이끈다</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 1.4</div>
+    <p class="korean-text">비구들이여, Tathāgata가 완전히 깨달은 그 <em>majjhimā paṭipadā</em>란 무엇인가?</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Katamā<rt>무엇인가</rt></ruby>
+        <ruby>ca<rt>그런데</rt></ruby>
+        <ruby>sā<rt>그</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>majjhimā<rt>중도</rt></ruby>
+        <ruby>paṭipadā<rt>[…의] 길이란</rt></ruby>
+        <ruby>tathāgatena<rt>여래가</rt></ruby>
+        <ruby>abhisambuddhā<rt>완전히 깨달은</rt></ruby> …?
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 1.5</div>
+    <p class="korean-text">그것은 바로 여덟 가지로 이루어진 성스러운 길[<em>ariya aṭṭhaṅgika magga</em>]이다. 곧 <em>sammādiṭṭhi</em>[바른 견해], <em>sammāsaṅkappa</em>[바른 사유], <em>sammāvācā</em>[바른 말], <em>sammākammanta</em>[바른 행위], <em>sammāājīva</em>[바른 생계], <em>sammāvāyāma</em>[바른 정진], <em>sammāsati</em>[바른 새김], <em>sammāsamādhi</em>[바른 집중]이다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Ayameva<rt>이것이 바로</rt></ruby>
+        <ruby>ariyo<rt>성스러운</rt></ruby>
+        <ruby>aṭṭhaṅgiko<rt>여덟 갈래의</rt></ruby>
+        <ruby>maggo<rt>길이다</rt></ruby>,
+        <ruby>seyyathidaṁ<rt>곧</rt></ruby>—
+        <ruby>sammādiṭṭhi<rt>바른 견해</rt></ruby>
+        <ruby>sammāsaṅkappo<rt>바른 사유</rt></ruby>
+        <ruby>sammāvācā<rt>바른 말</rt></ruby>
+        <ruby>sammākammanto<rt>바른 행위</rt></ruby>
+        <ruby>sammāājīvo<rt>바른 생계</rt></ruby>
+        <ruby>sammāvāyāmo<rt>바른 정진</rt></ruby>
+        <ruby>sammāsati<rt>바른 새김</rt></ruby>
+        <ruby>sammāsamādhi<rt>바른 집중</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 1.6</div>
+    <p class="korean-text">비구들이여, 이것이 Tathāgata가 완전히 깨달은 <em>majjhimā paṭipadā</em>이니, 눈을 생기게 하고 앎을 생기게 하며 고요함·곧바른 앎·올바른 깨달음·Nibbāna로 이끈다."</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Ayaṁ<rt>이것이</rt></ruby>
+        <ruby>kho<rt>실로</rt></ruby>
+        <ruby>sā<rt>그</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>majjhimā<rt>중도</rt></ruby>
+        <ruby>paṭipadā<rt>길이니</rt></ruby>
+        <ruby>tathāgatena<rt>여래가</rt></ruby>
+        <ruby>abhisambuddhā<rt>완전히 깨달은</rt></ruby>
+        <ruby>cakkhukaraṇī<rt>눈을 생기게 하고</rt></ruby>
+        <ruby>ñāṇakaraṇī<rt>앎을 생기게 하며</rt></ruby>
+        <ruby>upasamāya<rt>고요함으로</rt></ruby>
+        <ruby>abhiññāya<rt>곧바른 앎으로</rt></ruby>
+        <ruby>sambodhāya<rt>올바른 깨달음으로</rt></ruby>
+        <ruby>nibbānāya<rt>열반으로</rt></ruby>
+        <ruby>saṁvattati<rt>이끈다</rt></ruby>."
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===================== §2 사성제 ===================== -->
+  <div class="part-title">2. 네 가지 성스러운 진리 — <span class="pali">cattāri ariyasaccāni</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 2.1 · 고(苦)</div>
+    <p class="korean-text">비구들이여, 이것이 <em>dukkha</em>[고통이 숨겨져 있으나 끝낼 수 있는 것]의 성스러운 진리[<em>dukkha ariyasacca</em>]이다.<sup><a href="#fn3">3</a></sup> — 태어남[<em>jāti</em>]도 <em>dukkha</em>이고, 늙음도 <em>dukkha</em>이며, 병듦도 <em>dukkha</em>이고, 죽음도 <em>dukkha</em>이다.<sup><a href="#fn4">4</a></sup> 싫은 것과 만남도 <em>dukkha</em>이고, 좋은 것과 헤어짐도 <em>dukkha</em>이며, 원하는 것을 얻지 못함도 <em>dukkha</em>이다. — 오염에 의해 전복된 채로 보면[<em>saṅkhittena</em>],<sup><a href="#fn5">5</a></sup> 집착의 대상이 된 다섯 무더기[<em>pañcupādānakkhandhā</em>]가 <em>dukkha</em>이다.<sup><a href="#fn6">6</a></sup></p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>kho<rt>실로</rt></ruby>
+        <ruby>pana<rt>또한</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>dukkhaṁ<rt>고통의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리</rt></ruby>—
+        <ruby>jātipi<rt>태어남도</rt></ruby>
+        <ruby>dukkhā<rt>고통</rt></ruby>,
+        <ruby>jarāpi<rt>늙음도</rt></ruby>
+        <ruby>dukkhā<rt>고통</rt></ruby>,
+        <ruby>byādhipi<rt>병듦도</rt></ruby>
+        <ruby>dukkho<rt>고통</rt></ruby>,
+        <ruby>maraṇampi<rt>죽음도</rt></ruby>
+        <ruby>dukkhaṁ<rt>고통</rt></ruby>,
+        <ruby>appiyehi<rt>싫은 것과</rt></ruby>
+        <ruby>sampayogo<rt>만남도</rt></ruby>
+        <ruby>dukkho<rt>고통</rt></ruby>,
+        <ruby>piyehi<rt>좋은 것과</rt></ruby>
+        <ruby>vippayogo<rt>헤어짐도</rt></ruby>
+        <ruby>dukkho<rt>고통</rt></ruby>,
+        <ruby>yampicchaṁ<rt>원하는 것을</rt></ruby>
+        <ruby>na<rt>~못</rt></ruby>
+        <ruby>labhati<rt>얻음도</rt></ruby>
+        <ruby>tampi<rt>그것도</rt></ruby>
+        <ruby>dukkhaṁ<rt>고통</rt></ruby>—
+        <ruby>saṅkhittena<rt>[오염에] 전복되어 보면</rt></ruby>
+        <ruby>pañcupādānakkhandhā<rt>집착된 다섯 무더기가</rt></ruby>
+        <ruby>dukkhā<rt>고통</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 2.2 · 집(集)</div>
+    <p class="korean-text">비구들이여, 이것이 <em>dukkhasamudaya</em>[고통으로 이끄는 <em>saŋ</em>의 일어남]의 성스러운 진리이다.<sup><a href="#fn7">7</a></sup> — 그것은 다시 존재[<em>punabbhava</em>]를 일으키고, 즐김과 탐욕을 동반하며, 여기저기서 환희하는 <em>taṇhā</em>[탐·진·치로 대상에 들러붙음]이다.<sup><a href="#fn8">8</a></sup> 곧 <em>kāmataṇhā</em>[다섯 감각을 통한 들러붙음], <em>bhavataṇhā</em>[어떤 존재에든 들러붙음], <em>vibhavataṇhā</em>[존재의 단절·소거를 향한 들러붙음]이다.<sup><a href="#fn9">9</a></sup></p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>kho pana<rt>실로 또한</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>dukkhasamudayaṁ<rt>고통의 일어남[saŋ의 일어남]의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리</rt></ruby>—
+        <ruby>yāyaṁ<rt>그것은 곧</rt></ruby>
+        <ruby>taṇhā<rt>들러붙음[taṇhā]</rt></ruby>
+        <ruby>ponobbhavikā<rt>다시 존재를 일으키고</rt></ruby>
+        <ruby>nandirāgasahagatā<rt>즐김·탐욕을 동반하며</rt></ruby>
+        <ruby>tatratatrābhinandinī<rt>여기저기서 환희하는</rt></ruby>,
+        <ruby>seyyathidaṁ<rt>곧</rt></ruby>—
+        <ruby>kāmataṇhā<rt>감각적 들러붙음</rt></ruby>,
+        <ruby>bhavataṇhā<rt>존재에의 들러붙음</rt></ruby>,
+        <ruby>vibhavataṇhā<rt>존재단절에의 들러붙음</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 2.3 · 멸(滅)</div>
+    <p class="korean-text">비구들이여, 이것이 <em>dukkhanirodha</em>[고통이 일어나지 못하게 멈춤]의 성스러운 진리이다.<sup><a href="#fn10">10</a></sup> — 그것은 바로 그 <em>taṇhā</em>가 남김없이 사라져 다시 일어나지 못하게 됨이며, 놓아버림·내려놓음·벗어남·들러붙을 곳 없음[<em>anālaya</em>]이다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>kho pana<rt>실로 또한</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>dukkhanirodhaṁ<rt>고통의 멈춤[일어남을 멈춤]의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리</rt></ruby>—
+        <ruby>yo<rt>그것은</rt></ruby>
+        <ruby>tassāyeva<rt>바로 그</rt></ruby>
+        <ruby>taṇhāya<rt>들러붙음이</rt></ruby>
+        <ruby>asesavirāganirodho<rt>남김없이 사라져 멈춤</rt></ruby>
+        <ruby>cāgo<rt>놓아버림</rt></ruby>
+        <ruby>paṭinissaggo<rt>내려놓음</rt></ruby>
+        <ruby>mutti<rt>벗어남</rt></ruby>
+        <ruby>anālayo<rt>들러붙을 곳 없음</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 2.4 · 도(道)</div>
+    <p class="korean-text">비구들이여, 이것이 <em>dukkhanirodha</em>로 이끄는 길의 성스러운 진리이다. — 그것은 바로 여덟 가지로 이루어진 성스러운 길이니, 곧 <em>sammādiṭṭhi</em> … <em>sammāsamādhi</em>이다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>kho pana<rt>실로 또한</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>dukkhanirodhagāminī<rt>고통의 멈춤으로 이끄는</rt></ruby>
+        <ruby>paṭipadā<rt>길의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리</rt></ruby>—
+        <ruby>ayameva<rt>이것이 바로</rt></ruby>
+        <ruby>ariyo<rt>성스러운</rt></ruby>
+        <ruby>aṭṭhaṅgiko<rt>여덟 갈래의</rt></ruby>
+        <ruby>maggo<rt>길이니</rt></ruby>,
+        <ruby>seyyathidaṁ<rt>곧</rt></ruby>—
+        <ruby>sammādiṭṭhi<rt>바른 견해</rt></ruby>
+        <ruby>sammāsaṅkappo<rt>바른 사유</rt></ruby>
+        <ruby>sammāvācā<rt>바른 말</rt></ruby>
+        <ruby>sammākammanto<rt>바른 행위</rt></ruby>
+        <ruby>sammāājīvo<rt>바른 생계</rt></ruby>
+        <ruby>sammāvāyāmo<rt>바른 정진</rt></ruby>
+        <ruby>sammāsati<rt>바른 새김</rt></ruby>
+        <ruby>sammāsamādhi<rt>바른 집중</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===================== §3 세 번 굴림 ===================== -->
+  <div class="part-title">3. 세 번 굴림과 열두 양상 — <span class="pali">tiparivaṭṭa dvādasākāra</span><sup style="font-size:12px;"><a href="#fn11" style="color:var(--rust);text-decoration:none;">11</a></sup></div>
+
+  <section class="section">
+    <div class="section-marker">§ 3.0 · 후렴</div>
+    <p class="korean-text">이전에 세상에 알려진 적 없는 <em>dhammā</em>에 관하여<sup><a href="#fn12">12</a></sup> 나에게 봄[<em>cakkhu</em>, 눈]이 생겨났고, 앎[<em>ñāṇa</em>]이 생겨났고, 지혜[<em>paññā</em>]가 생겨났으며,<sup><a href="#fn13">13</a></sup> 명지[<em>vijjā</em>, 무명의 사라짐]가 생겨났고, <strong>loka로부터의 벗어남</strong>[<em>āloka</em> = <em>a</em>+<em>loka</em>, 세상에서 풀려남 = Nibbāna]이 생겨났다.<sup><a href="#fn14">14</a></sup></p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>pubbe<rt>이전에</rt></ruby>
+        <ruby>ananussutesu<rt>들어본 적 없는</rt></ruby>
+        <ruby>dhammesu<rt>dhammā에 관하여</rt></ruby>
+        <ruby>cakkhuṁ<rt>봄[눈]이</rt></ruby>
+        <ruby>udapādi<rt>생겨났고</rt></ruby>,
+        <ruby>ñāṇaṁ<rt>앎이</rt></ruby>
+        <ruby>udapādi<rt>생겨났고</rt></ruby>,
+        <ruby>paññā<rt>지혜가</rt></ruby>
+        <ruby>udapādi<rt>생겨났으며</rt></ruby>,
+        <ruby>vijjā<rt>명지[무명의 사라짐]가</rt></ruby>
+        <ruby>udapādi<rt>생겨났고</rt></ruby>,
+        <ruby>āloko<rt>loka로부터의 벗어남[=Nibbāna]이</rt></ruby>
+        <ruby>udapādi<rt>생겨났다</rt></ruby>.
+      </div>
+      <div class="pali-note">아래 §3.1–§3.12에서 각 구절 뒤에 이 후렴을 이어 낭송한다.</div>
+    </div>
+  </section>
+
+  <div class="subhead">완전히 알아야 할 것 — <span class="pali">dukkha ariyasacca</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 3.1</div>
+    <p class="korean-text">'이것이 <em>dukkha</em>의 성스러운 진리이다'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>dukkhaṁ<rt>고통의</rt></ruby>
+        <ruby>ariyasaccanti<rt>성스러운 진리이다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.2</div>
+    <p class="korean-text">'이 <em>dukkha</em>의 성스러운 진리는 완전히 이해되어야 한다[<em>pariññeyya</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhaṁ<rt>고통의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리는</rt></ruby>
+        <ruby>pariññeyyanti<rt>완전히 이해되어야 한다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.3</div>
+    <p class="korean-text">'이 <em>dukkha</em>의 성스러운 진리가 완전히 이해되었다[<em>pariññāta</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhaṁ<rt>고통의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리가</rt></ruby>
+        <ruby>pariññātanti<rt>완전히 이해되었다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <div class="subhead">버려야 할 것 — <span class="pali">dukkhasamudaya ariyasacca</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 3.4</div>
+    <p class="korean-text">'이것이 <em>dukkhasamudaya</em>의 성스러운 진리이다'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>dukkhasamudayaṁ<rt>고통의 일어남의</rt></ruby>
+        <ruby>ariyasaccanti<rt>성스러운 진리이다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.5</div>
+    <p class="korean-text">'이 <em>dukkhasamudaya</em>의 성스러운 진리는 제거되어야 한다[<em>pahātabba</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhasamudayaṁ<rt>고통의 일어남의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리는</rt></ruby>
+        <ruby>pahātabbanti<rt>제거되어야 한다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.6</div>
+    <p class="korean-text">'이 <em>dukkhasamudaya</em>의 성스러운 진리가 제거되었다[<em>pahīna</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhasamudayaṁ<rt>고통의 일어남의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리가</rt></ruby>
+        <ruby>pahīnanti<rt>제거되었다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <div class="subhead">실현해야 할 것 — <span class="pali">dukkhanirodha ariyasacca</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 3.7</div>
+    <p class="korean-text">'이것이 <em>dukkhanirodha</em>의 성스러운 진리이다'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>dukkhanirodhaṁ<rt>고통의 멈춤의</rt></ruby>
+        <ruby>ariyasaccanti<rt>성스러운 진리이다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.8</div>
+    <p class="korean-text">'이 <em>dukkhanirodha</em>의 성스러운 진리는 실현되어야 한다[<em>sacchikātabba</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhanirodhaṁ<rt>고통의 멈춤의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리는</rt></ruby>
+        <ruby>sacchikātabbanti<rt>실현되어야 한다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.9</div>
+    <p class="korean-text">'이 <em>dukkhanirodha</em>의 성스러운 진리가 실현되었다[<em>sacchikata</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhanirodhaṁ<rt>고통의 멈춤의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리가</rt></ruby>
+        <ruby>sacchikatanti<rt>실현되었다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <div class="subhead">닦아야 할 것 — <span class="pali">dukkhanirodhagāminī paṭipadā ariyasacca</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 3.10</div>
+    <p class="korean-text">'이것이 <em>dukkhanirodha</em>로 이끄는 길의 성스러운 진리이다'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idaṁ<rt>이것이</rt></ruby>
+        <ruby>dukkhanirodhagāminī<rt>멈춤으로 이끄는</rt></ruby>
+        <ruby>paṭipadā<rt>길의</rt></ruby>
+        <ruby>ariyasaccanti<rt>성스러운 진리이다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.11</div>
+    <p class="korean-text">'이 길의 성스러운 진리는 닦여(계발되어야) 한다[<em>bhāvetabba</em>]'라고.<sup><a href="#fn15">15</a></sup></p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhanirodhagāminī<rt>멈춤으로 이끄는</rt></ruby>
+        <ruby>paṭipadā<rt>길의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리는</rt></ruby>
+        <ruby>bhāvetabbanti<rt>닦여(계발)야 한다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 3.12</div>
+    <p class="korean-text">'이 길의 성스러운 진리가 닦였다[<em>bhāvita</em>]'라고.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Taṁ<rt>그</rt></ruby>
+        <ruby>kho panidaṁ<rt>실로 이</rt></ruby>
+        <ruby>dukkhanirodhagāminī<rt>멈춤으로 이끄는</rt></ruby>
+        <ruby>paṭipadā<rt>길의</rt></ruby>
+        <ruby>ariyasaccaṁ<rt>성스러운 진리가</rt></ruby>
+        <ruby>bhāvitanti<rt>닦였다'라고</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+      </div>
+      <div class="refrain-inline"><span class="tag">후렴</span>pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.</div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===================== §4 선언 ===================== -->
+  <div class="part-title">4. 위없는 깨달음의 선언</div>
+
+  <section class="section">
+    <div class="section-marker">§ 4.1</div>
+    <p class="korean-text">비구들이여, 이 네 가지 성스러운 진리에 대한 나의 앎과 봄[<em>ñāṇadassana</em>]이 이처럼 '세 번 굴림과 열두 양상'으로 있는 그대로 온전히 청정해지지 않은 동안에는, 신·<em>māra</em>·<em>brahmā</em>의 세계에서, 사문·바라문·왕·백성의 무리 가운데서, 나는 '위없이 바르고 원만한 깨달음을 깨달았다'라고 선언하지 않았다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Yāvakīvañca<rt>~하는 동안에는</rt></ruby>
+        <ruby>me<rt>나의</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>imesu<rt>이</rt></ruby>
+        <ruby>catūsu<rt>네</rt></ruby>
+        <ruby>ariyasaccesu<rt>성스러운 진리에 대한</rt></ruby>
+        <ruby>evaṁ<rt>이처럼</rt></ruby>
+        <ruby>tiparivaṭṭaṁ<rt>세 번 굴림</rt></ruby>
+        <ruby>dvādasākāraṁ<rt>열두 양상으로</rt></ruby>
+        <ruby>yathābhūtaṁ<rt>있는 그대로</rt></ruby>
+        <ruby>ñāṇadassanaṁ<rt>앎과 봄이</rt></ruby>
+        <ruby>na<rt>~아니</rt></ruby>
+        <ruby>suvisuddhaṁ<rt>온전히 청정</rt></ruby>
+        <ruby>ahosi<rt>하지 않은 [동안]</rt></ruby>,
+        <ruby>neva<rt>결코 ~않았다</rt></ruby>
+        <ruby>tāvāhaṁ<rt>그때까지 나는</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>sadevake<rt>신을 포함한</rt></ruby>
+        <ruby>loke<rt>세계에서</rt></ruby>
+        <ruby>samārake<rt>māra를 포함한</rt></ruby>
+        <ruby>sabrahmake<rt>brahmā를 포함한</rt></ruby>
+        <ruby>sassamaṇabrāhmaṇiyā<rt>사문·바라문을 포함한</rt></ruby>
+        <ruby>pajāya<rt>무리 가운데</rt></ruby>
+        <ruby>sadevamanussāya<rt>신·인간을 포함한</rt></ruby>
+        <ruby>anuttaraṁ<rt>위없는</rt></ruby>
+        <ruby>sammāsambodhiṁ<rt>바르고 원만한 깨달음을</rt></ruby>
+        <ruby>abhisambuddhoti<rt>깨달았다'라고</rt></ruby>
+        <ruby>paccaññāsiṁ<rt>선언하지 않았다</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 4.2</div>
+    <p class="korean-text">그러나 비구들이여, 이 네 가지 성스러운 진리에 대한 나의 앎과 봄이 이처럼 '세 번 굴림과 열두 양상'으로 있는 그대로 온전히 청정해졌기에, 그제야 나는 그 모든 세계 가운데서 '위없이 바르고 원만한 깨달음을 깨달았다'라고 선언했다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Yato<rt>~한 때부터</rt></ruby>
+        <ruby>ca kho<rt>실로</rt></ruby>
+        <ruby>me<rt>나의</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>imesu<rt>이</rt></ruby>
+        <ruby>catūsu<rt>네</rt></ruby>
+        <ruby>ariyasaccesu<rt>성스러운 진리에 대한</rt></ruby>
+        <ruby>evaṁ<rt>이처럼</rt></ruby>
+        <ruby>tiparivaṭṭaṁ<rt>세 번 굴림</rt></ruby>
+        <ruby>dvādasākāraṁ<rt>열두 양상으로</rt></ruby>
+        <ruby>yathābhūtaṁ<rt>있는 그대로</rt></ruby>
+        <ruby>ñāṇadassanaṁ<rt>앎과 봄이</rt></ruby>
+        <ruby>suvisuddhaṁ<rt>온전히 청정</rt></ruby>
+        <ruby>ahosi<rt>해졌기에</rt></ruby>,
+        <ruby>athāhaṁ<rt>그제야 나는</rt></ruby>,
+        <ruby>bhikkhave<rt>비구들이여</rt></ruby>,
+        <ruby>sadevake<rt>신을 포함한</rt></ruby>
+        <ruby>loke<rt>세계에서</rt></ruby>
+        <ruby>samārake<rt>māra를 포함한</rt></ruby>
+        <ruby>sabrahmake<rt>brahmā를 포함한</rt></ruby>
+        <ruby>sassamaṇabrāhmaṇiyā<rt>사문·바라문을 포함한</rt></ruby>
+        <ruby>pajāya<rt>무리 가운데</rt></ruby>
+        <ruby>sadevamanussāya<rt>신·인간을 포함한</rt></ruby>
+        <ruby>anuttaraṁ<rt>위없는</rt></ruby>
+        <ruby>sammāsambodhiṁ<rt>바르고 원만한 깨달음을</rt></ruby>
+        <ruby>abhisambuddhoti<rt>깨달았다'라고</rt></ruby>
+        <ruby>paccaññāsiṁ<rt>선언했다</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 4.3</div>
+    <p class="korean-text">그리고 나에게 앎과 봄이 생겨났다. '나의 해탈은 흔들리지 않는다[<em>akuppā vimutti</em>]. 이것이 마지막 태어남[<em>antimā jāti</em>]이며, 이제 다시 존재함[<em>punabbhava</em>]은 없다.'</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Ñāṇañca<rt>앎과</rt></ruby>
+        <ruby>pana<rt>또한</rt></ruby>
+        <ruby>me<rt>나에게</rt></ruby>
+        <ruby>dassanaṁ<rt>봄이</rt></ruby>
+        <ruby>udapādi<rt>생겨났다</rt></ruby>:
+        <ruby>akuppā<rt>흔들리지 않는</rt></ruby>
+        <ruby>me<rt>나의</rt></ruby>
+        <ruby>vimutti<rt>해탈</rt></ruby>,
+        <ruby>ayamantimā<rt>이것이 마지막</rt></ruby>
+        <ruby>jāti<rt>태어남</rt></ruby>,
+        <ruby>natthi<rt>없다</rt></ruby>
+        <ruby>dāni<rt>이제</rt></ruby>
+        <ruby>punabbhavoti<rt>다시 존재함은</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 4.4</div>
+    <p class="korean-text">Bhagavā께서 이렇게 말씀하셨다. 다섯 비구는 마음이 흡족하여 Bhagavā의 말씀을 크게 기뻐했다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Idamavoca<rt>이렇게 말씀하셨다</rt></ruby>
+        <ruby>bhagavā<rt>세존께서</rt></ruby>.
+        <ruby>Attamanā<rt>마음이 흡족하여</rt></ruby>
+        <ruby>pañcavaggiyā<rt>다섯 무리의</rt></ruby>
+        <ruby>bhikkhū<rt>비구들은</rt></ruby>
+        <ruby>bhagavato<rt>세존의</rt></ruby>
+        <ruby>bhāsitaṁ<rt>말씀을</rt></ruby>
+        <ruby>abhinandunti<rt>크게 기뻐했다</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===================== §5 법안 ===================== -->
+  <div class="part-title">5. Dhamma의 눈이 열리다 — <span class="pali">sotāpatti</span></div>
+
+  <section class="section">
+    <div class="section-marker">§ 5.1</div>
+    <p class="korean-text">이 가르침이 설해질 때, Koṇḍañña 존자에게 티끌 없고 때 묻지 않은 <em>dhammacakkhu</em>[지혜로 봄, Dhamma의 눈]가 생겨났다. — <strong>"고통을 일으키는 <em>dhammā</em>[<em>samudayadhamma</em>]가 있다면, 그 모든 것은 일어나지 못하도록 멈출 수 있다[<em>nirodhadhamma</em>]."</strong><sup><a href="#fn16">16</a></sup></p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Imasmiñca<rt>이</rt></ruby>
+        <ruby>pana<rt>~가</rt></ruby>
+        <ruby>veyyākaraṇasmiṁ<rt>가르침[설명]이</rt></ruby>
+        <ruby>bhaññamāne<rt>설해질 때</rt></ruby>
+        <ruby>āyasmato<rt>존자에게</rt></ruby>
+        <ruby>Koṇḍaññassa<rt>Koṇḍañña</rt></ruby>
+        <ruby>virajaṁ<rt>티끌 없고</rt></ruby>
+        <ruby>vītamalaṁ<rt>때 없는</rt></ruby>
+        <ruby>dhammacakkhuṁ<rt>Dhamma의 눈[지혜의 봄]이</rt></ruby>
+        <ruby>udapādi<rt>생겨났다</rt></ruby>:
+        <ruby>yaṁ kiñci<rt>무엇이든</rt></ruby>
+        <ruby>samudayadhammaṁ<rt>고통을 일으키는 dhammā라면</rt></ruby>
+        <ruby>sabbaṁ<rt>그 모두는</rt></ruby>
+        <ruby>taṁ<rt>그것은</rt></ruby>
+        <ruby>nirodhadhammanti<rt>일어남을 멈출 수 있는 것</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===================== §6 신들의 외침 ===================== -->
+  <div class="part-title">6. 신들의 외침</div>
+
+  <section class="section">
+    <div class="section-marker">§ 6.0 · 외침</div>
+    <p class="korean-text">"Bhagavā께서 Bārāṇasī의 Isipatana, Migadāya에서 위없는 <em>Dhammacakka</em>[법륜]를 굴리셨으니, 어떤 사문도 바라문도 신도 <em>māra</em>도 <em>brahmā</em>도, 이 세상 그 누구도 이를 되돌릴 수 없다."</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>etaṁ<rt>이</rt></ruby>
+        <ruby>Bhagavatā<rt>세존께서</rt></ruby>
+        <ruby>Bārāṇasiyaṁ<rt>바라나시</rt></ruby>
+        <ruby>Isipatane<rt>이시빠따나</rt></ruby>
+        <ruby>Migadāye<rt>미가다야에서</rt></ruby>
+        <ruby>anuttaraṁ<rt>위없는</rt></ruby>
+        <ruby>dhammacakkaṁ<rt>법륜을</rt></ruby>
+        <ruby>pavattitaṁ<rt>굴리셨으니</rt></ruby>,
+        <ruby>appaṭivattiyaṁ<rt>되돌릴 수 없다</rt></ruby>
+        <ruby>samaṇena vā<rt>사문도</rt></ruby>
+        <ruby>brāhmaṇena vā<rt>바라문도</rt></ruby>
+        <ruby>devena vā<rt>신도</rt></ruby>
+        <ruby>mārena vā<rt>māra도</rt></ruby>
+        <ruby>brahmunā vā<rt>brahmā도</rt></ruby>
+        <ruby>kenaci vā<rt>그 누구도</rt></ruby>
+        <ruby>lokasminti<rt>이 세상에서</rt></ruby>.
+      </div>
+      <div class="pali-note">아래 §6.1–§6.22에서 각 행 뒤에 이 외침을 이어 낭송한다.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.1</div>
+    <p class="korean-text">Bhagavā께서 이처럼 <em>Dhammacakka</em>[법륜]를 굴리시자, 땅의 신들[<em>Bhummā devā</em>, 地神]이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Pavattite<rt>굴려지자</rt></ruby>
+        <ruby>ca pana<rt>이처럼</rt></ruby>
+        <ruby>bhagavatā<rt>세존에 의해</rt></ruby>
+        <ruby>dhammacakke<rt>법륜이</rt></ruby>
+        <ruby>bhummā devā<rt>땅의 신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.2</div>
+    <p class="korean-text">땅[地神]의 신들의 소리를 듣고 사대왕천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Bhummānaṁ<rt>땅[地神]의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Cātumahārājikā<rt>사대왕천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.3</div>
+    <p class="korean-text">사대왕천의 신들의 소리를 듣고 삼십삼천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Cātumahārājikānaṁ<rt>사대왕천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Tāvatiṁsā<rt>삼십삼천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.4</div>
+    <p class="korean-text">삼십삼천의 신들의 소리를 듣고 야마천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Tāvatiṁsānaṁ<rt>삼십삼천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Yāmā<rt>야마천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.5</div>
+    <p class="korean-text">야마천의 신들의 소리를 듣고 도솔천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Yāmānaṁ<rt>야마천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Tusitā<rt>도솔천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.6</div>
+    <p class="korean-text">도솔천의 신들의 소리를 듣고 화락천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Tusitānaṁ<rt>도솔천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Nimmānaratī<rt>화락천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.7</div>
+    <p class="korean-text">화락천의 신들의 소리를 듣고 타화자재천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Nimmānaratīnaṁ<rt>화락천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Paranimmitavasavattī<rt>타화자재천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.8</div>
+    <p class="korean-text">타화자재천의 신들의 소리를 듣고 범중천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Paranimmitavasavattīnaṁ<rt>타화자재천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Brahmapārisajjā<rt>범중천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.9</div>
+    <p class="korean-text">범중천의 신들의 소리를 듣고 범보천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Brahmapārisajjānaṁ<rt>범중천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Brahmapurohitā<rt>범보천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.10</div>
+    <p class="korean-text">범보천의 신들의 소리를 듣고 대범천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Brahmapurohitānaṁ<rt>범보천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Mahābrahmā<rt>대범천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.11</div>
+    <p class="korean-text">대범천의 신들의 소리를 듣고 소광천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Mahābrahmānaṁ<rt>대범천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Parittābhā<rt>소광천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.12</div>
+    <p class="korean-text">소광천의 신들의 소리를 듣고 무량광천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Parittābhānaṁ<rt>소광천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Appamāṇābhā<rt>무량광천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.13</div>
+    <p class="korean-text">무량광천의 신들의 소리를 듣고 광음천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Appamāṇābhānaṁ<rt>무량광천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Ābhassarā<rt>광음천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.14</div>
+    <p class="korean-text">광음천의 신들의 소리를 듣고 소정천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Ābhassarānaṁ<rt>광음천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Parittasubhā<rt>소정천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.15</div>
+    <p class="korean-text">소정천의 신들의 소리를 듣고 무량정천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Parittasubhānaṁ<rt>소정천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Appamāṇasubhā<rt>무량정천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.16</div>
+    <p class="korean-text">무량정천의 신들의 소리를 듣고 변정천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Appamāṇasubhānaṁ<rt>무량정천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Subhakiṇhā<rt>변정천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.17</div>
+    <p class="korean-text">변정천의 신들의 소리를 듣고 광과천의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Subhakiṇhānaṁ<rt>변정천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Vehapphalā<rt>광과천의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.18</div>
+    <p class="korean-text">광과천의 신들의 소리를 듣고 무번천[淨居天]의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Vehapphalānaṁ<rt>광과천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Avihā<rt>무번천[淨居天]의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.19</div>
+    <p class="korean-text">무번천[淨居天]의 신들의 소리를 듣고 무열천[淨居天]의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Avihānaṁ<rt>무번천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Atappā<rt>무열천[淨居天]의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.20</div>
+    <p class="korean-text">무열천[淨居天]의 신들의 소리를 듣고 선현천[淨居天]의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Atappānaṁ<rt>무열천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Sudassā<rt>선현천[淨居天]의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.21</div>
+    <p class="korean-text">선현천[淨居天]의 신들의 소리를 듣고 선견천[淨居天]의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Sudassānaṁ<rt>선현천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Sudassī<rt>선견천[淨居天]의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.22</div>
+    <p class="korean-text">선견천[淨居天]의 신들의 소리를 듣고 색구경천[淨居天]의 신들이 외쳤다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Sudassīnaṁ<rt>선견천의</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>saddaṁ<rt>소리를</rt></ruby>
+        <ruby>sutvā<rt>듣고</rt></ruby>
+        <ruby>Akaniṭṭhā<rt>색구경천[淨居天]의</rt></ruby>
+        <ruby>devā<rt>신들이</rt></ruby>
+        <ruby>saddamanussāvesuṁ<rt>외쳤다</rt></ruby>:
+      </div>
+      <div class="refrain-inline"><span class="tag">외침</span>etaṁ Bhagavatā Bārāṇasiyaṁ Isipatane Migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin'ti.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.23</div>
+    <p class="korean-text">이처럼 그 찰나, 그 순간에 <em>brahma</em>의 세계에까지 소리가 미쳤다. 이 일만 세계가 흔들리고 진동했으며, 신들의 위력을 뛰어넘는 한량없고 광대한 광휘[<em>obhāsa</em>]가 세상에 나타났다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Itiha<rt>이처럼</rt></ruby>
+        <ruby>tena khaṇena<rt>그 찰나에</rt></ruby>
+        <ruby>tena layena<rt>그 순간에</rt></ruby>
+        <ruby>tena muhuttena<rt>그 잠깐에</rt></ruby>
+        <ruby>yāva<rt>~까지</rt></ruby>
+        <ruby>brahmalokā<rt>brahma 세계에</rt></ruby>
+        <ruby>saddo<rt>소리가</rt></ruby>
+        <ruby>abbhuggacchi<rt>미쳤다</rt></ruby>.
+        <ruby>Ayañca<rt>그리고 이</rt></ruby>
+        <ruby>dasasahassilokadhātu<rt>일만 세계가</rt></ruby>
+        <ruby>saṅkampi<rt>흔들리고</rt></ruby>
+        <ruby>sampakampi<rt>진동하고</rt></ruby>
+        <ruby>sampavedhi<rt>크게 떨렸으며</rt></ruby>,
+        <ruby>appamāṇo<rt>한량없고</rt></ruby>
+        <ruby>ca uḷāro<rt>광대한</rt></ruby>
+        <ruby>obhāso<rt>광휘가</rt></ruby>
+        <ruby>loke<rt>세상에</rt></ruby>
+        <ruby>pāturahosi<rt>나타났다</rt></ruby>
+        <ruby>atikkamma<rt>뛰어넘어</rt></ruby>
+        <ruby>devānaṁ<rt>신들의</rt></ruby>
+        <ruby>devānubhāvanti<rt>위력을</rt></ruby>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-marker">§ 6.24</div>
+    <p class="korean-text">그때 Bhagavā께서 감흥의 말씀을 읊으셨다. "참으로 Koṇḍañña가 알았구나, 참으로 Koṇḍañña가 알았구나!" 그리하여 Koṇḍañña 존자는 'Aññāsikoṇḍañña[알아차린 Koṇḍañña]'라는 이름을 얻었다.</p>
+    <div class="pali-block">
+      <div class="pali-text">
+        <ruby>Atha kho<rt>그때</rt></ruby>
+        <ruby>bhagavā<rt>세존께서</rt></ruby>
+        <ruby>imaṁ<rt>이</rt></ruby>
+        <ruby>udānaṁ<rt>감흥의 말을</rt></ruby>
+        <ruby>udānesi<rt>읊으셨다</rt></ruby>:
+        <ruby>aññāsi<rt>알았구나</rt></ruby>
+        <ruby>vata<rt>참으로</rt></ruby>
+        <ruby>bho<rt>벗이여</rt></ruby>,
+        <ruby>Koṇḍañño<rt>Koṇḍañña가</rt></ruby>,
+        <ruby>aññāsi<rt>알았구나</rt></ruby>
+        <ruby>vata<rt>참으로</rt></ruby>
+        <ruby>bho<rt>벗이여</rt></ruby>,
+        <ruby>Koṇḍaññoti<rt>Koṇḍañña가</rt></ruby>.
+        <ruby>Iti hidaṁ<rt>그리하여</rt></ruby>
+        <ruby>āyasmato<rt>존자는</rt></ruby>
+        <ruby>Koṇḍaññassa<rt>Koṇḍañña</rt></ruby>
+        <ruby>Aññāsikoṇḍañño<rt>알아차린 Koṇḍañña</rt></ruby>
+        <ruby>tveva<rt>라는</rt></ruby>
+        <ruby>nāmaṁ<rt>이름을</rt></ruby>
+        <ruby>ahosīti<rt>얻었다</rt></ruby>.
+      </div>
+      <div class="pali-note">— <em>Paṭhamaṁ</em> (첫 번째 경) 🙏</div>
+    </div>
+  </section>
+
+  <!-- ===================== 부록: 각주 ===================== -->
+  <div class="appendix">
+    <h2>부록 — 교리 각주</h2>
+
+    <p class="fn" id="fn1"><span class="fn-num">1</span>두 극단의 수식어 — <em>hīno</em>(저열), <em>gammo</em>(거칠고 무식함), <em>pothujjaniko</em>(<em>pothu</em>=쓸모없는 겉껍질 + <em>janika</em>=만들어냄 → "무익·비생산적 활동에 종사하는 자"). 끝의 <em>anatthasaṁhita</em>는 본문 텍스트(<em>anattha</em>=무익)에 충실히 옮겼으나, PD/SI는 이 구를 <em>anatta-saṁhita</em>로 읽어 "<em>anatta</em>[무력함] 본성을 알지 못한 채 그 본성으로 이끄는"으로 해석한다(텍스트 이본·PD 고유 독법, △). 출처: SI, "Dhammacakka 해설" §1·§8.</p>
+
+    <p class="fn" id="fn2"><span class="fn-num">2</span><em>majjhimā paṭipadā</em> — 통상 "중도(中道)"로 옮기나, PD는 더 깊은 lokuttara 의미를 둔다. <em>majji</em>="(감각적 쾌락에) 취함(intoxicated)", <em>mā</em>="~로부터 벗어남"(<em>sammā</em>=<em>saŋ</em>+<em>mā</em>와 동일 구조). 곧 "감각적 쾌락에의 취함에서 벗어나는 길"이며 단순한 산술적 중간이 아니다. 진정한 '중간'은 arahant에서만 완성되고 sotāpanna→sakadāgāmī→anāgāmī로 점진적으로 가까워진다. 출처: SI-7 §8; SI-35; TLP §4–6.</p>
+
+    <p class="fn" id="fn3"><span class="fn-num">3</span><em>dukkha</em> — PD는 <em>dukha</em>(고통의 느낌, vedanā)와 <em>dukkha</em>(<em>dukha</em>+<em>khaya</em>, "숨겨진 고통이 있으되 그것을 끝낼 수 있음")를 구분한다. <em>dukkha ariyasacca</em>는 "모든 것이 괴로움"이라는 명제가 아니라, 감각적 쾌락 속에 숨겨진 (미래의) 고통과 그 원인을 paññā로 보는 진리다. 출처: DE, "Why Dukkha is not Merely Suffering" §1–3; DE-08; TLP §8.</p>
+
+    <p class="fn" id="fn4"><span class="fn-num">4</span>태어남(<em>jāti</em>)을 제외한 늙음·병듦·죽음은 모든 birth에 필연적으로 부착되며, 오직 재생(rebirth) 자체를 멈춤으로써만 제거된다. 각 항의 <em>dukkha</em>는 "(끝낼 수 있는) 고통"의 함의를 지닌다. 출처: <a href="https://puredhamma.netlify.app/doesthefirstnobletruthdescribeonlysuffering">DE-46 §6</a>.</p>
+
+    <p class="fn" id="fn5"><span class="fn-num">5</span><em>saṅkhittena</em> — 표준역은 "요컨대/간략히"이나, PD는 <em>khitta</em>(<em>khipati</em>의 과거분사: 던져진·전복된·내쳐진)에 근거해 "오염(defilements)에 의해 전복되어"로 읽는다. PD 자료가 직접 제시하는 어원 독법(⊕)이며, 표준 사전 의미와 충돌하는 PD 고유 해석이다(△). 출처: <a href="https://puredhamma.netlify.app/the-suffering-dukkha-in-the-first-noble-truth">DS-57 §3</a>; <a href="https://puredhamma.netlify.app/anicca--inability-to-keep-what-we-like">DE-08 §1·번역 각주 1</a>. <strong>부분 확인·유보:</strong> PD의 어원 풀이 자체는 확인했으나, 그 영어 구문은 완결되지 않아 “오염에 의해 전복되어”는 확정된 번역이 아니다. 본문 §2.1의 “전복된 채로 보면”, 특히 “보면”의 직접 근거는 미확인이다. <a href="https://puredhamma.netlify.app/list-of-san-words-and-other-pali-roots">TS-05 §6의 65번</a>은 <em>sankhitta</em>를 <em>saŋ</em>+<em>kitta</em>(행위)로 달리 분석한다. “표준 사전 의미와 충돌”은 이번에 사전 대조로 확인하지 않았다.</p>
+
+    <p class="fn" id="fn6"><span class="fn-num">6</span><em>pañcupādānakkhandhā</em> — "오취온이 곧 고통"이라는 표면 독법은 이를 <em>고통의 한 종류</em>로 오해하게 한다. PD에서 이 마지막 구절은 고통의 종류가 아니라 (미래) 고통의 근본 원인이며, 의미는 "집착의 대상이 된 다섯 무더기에 <em>들러붙음</em>"이다. 출처: SI §9–10.</p>
+
+    <p class="fn" id="fn7"><span class="fn-num">7</span><em>samudaya</em> — <em>saŋ</em>+<em>udaya</em> = "고통으로 이끄는 <em>saŋ</em>(lobha·dosa·moha)의 일어남" 또는 "고통 가득한 세계로 다시 일어남(rebirth)." 단순 "발생/기원"이 아니다. 출처: LD-31; DE.</p>
+
+    <p class="fn" id="fn8"><span class="fn-num">8</span><em>taṇhā</em> — PD는 "craving/갈애" 번역을 명시적 오역으로 본다. <em>thán</em>(장소)+<em>hā</em>(융착·들러붙음) = "탐·진·치를 통해 대상에 <em>들러붙음</em>." 갈망(greed)뿐 아니라 분노(dosa)·무지(moha)를 통한 들러붙음까지 포함한다. 출처: <a href="https://puredhamma.netlify.app/kama-tanha-bhava-tanha-vibhava-tanha">DE-76 §§1–2</a>; <a href="https://puredhamma.netlify.app/tanha--how-we-attach-via-greed-hate-and-ignorance">DE-80 §1</a>; <a href="https://puredhamma.netlify.app/tanha--the-origin-of-suffering">DS-33 §§1·4</a>. <strong>확인 범위:</strong> PD가 직접 비판한 번역어는 영어 “craving”이다. 한국어 “갈애”까지 같은 비판 대상으로 묶은 것은 이 HTML의 표현이며 별도로 확인되지 않았다.</p>
+
+    <p class="fn" id="fn9"><span class="fn-num">9</span>세 가지 <em>taṇhā</em> — <em>kāmataṇhā</em>: 다섯 물질적 감각을 통한 들러붙음. <em>bhavataṇhā</em>: "어떤 존재(any existence)"에든 들러붙음(31계 전체에 걸침). <em>vibhavataṇhā</em>: 표준역 "비존재에 대한 갈애"와 달리, 무명에 기반한 들러붙음의 한 양상으로 다뤄지므로 단순 대칭("존재 vs 비존재") 해석은 재검토가 필요하다(△). 제거 순서: <em>vibhavataṇhā</em>는 sotāpanna에서, <em>kāmataṇhā</em>는 anāgāmī에서, <em>bhavataṇhā</em>는 arahant에서 제거된다. 출처: <a href="https://puredhamma.netlify.app/kama-tanha-bhava-tanha-vibhava-tanha">DE-76 §§3–7·번역 각주 8</a>. <strong>부분 확인·근거 미확인:</strong> 위 “무명에 기반한 들러붙음의 한 양상” 및 본문 §2.2의 “존재의 단절·소거를 향한 들러붙음”·낭독 뜻풀이는 확인된 PD 정의로 채택하지 않는다. 이 글의 §§5–6은 <em>vibhavataṇhā</em>가 죽으면 존재가 끝난다는 잘못된 견해(<em>uccheda diṭṭhi</em>)에서 일어난다고 설명한다. §7에서 직접 확인되는 제거 단계는 <em>vibhavataṇhā</em>의 <em>sotāpanna</em>, <em>bhavataṇhā</em>의 <em>arahant</em> 단계다. 같은 절은 <em>kāmacchanda</em>가 <em>sotāpanna</em>에서 제거되고 <em>kāma rāga</em>가 <em>sakadāgāmī</em>에서 줄어 <em>anāgāmī</em>에서 제거된다고 한다. 이를 위 “<em>kāmataṇhā</em>는 <em>anāgāmī</em>에서 제거”와 직접 동일시하는 근거는 미확인이다.</p>
+
+    <p class="fn" id="fn10"><span class="fn-num">10</span><em>nirodha</em> — <em>nir</em>+<em>udaya</em> = "일어남을 멈춤"이지 "(이미 존재하는 것의) 소멸"이 아니다. 따라서 <em>dukkhanirodha sacca</em>("멸성제")는 "지금 겪는 고통의 소멸"이 아니라 "미래 고통이 일어나지 못하게 멈춤"이다. 현재의 dukkha vedanā는 과거 kamma의 vipāka이므로 arahant·Buddha조차 신체적으로 겪는다. PD는 <em>nirodha</em>·<em>khaya</em>·<em>vaya</em>를 엄격히 구분한다. 출처: DE, "Nirodha, Khaya, Vaya" §4–7; PS-34; LD, "Why Some People Get Angry" §5.</p>
+
+    <p class="fn" id="fn11"><span class="fn-num">11</span><em>tiparivaṭṭa dvādasākāra</em> — 사성제 각각에 대한 세 라운드(① 진리 자체의 앎 <em>saccañāṇa</em> ② 해야 할 과업의 앎 <em>kiccañāṇa</em> ③ 그 과업이 완수되었다는 앎 <em>katañāṇa</em>)가 네 진리에 걸쳐 12종 ñāṇa를 이룬다. Buddha는 정각 시 12종을 동시에 성취했으나, 일반 수행자는 sotāpanna(제1라운드의 청사진 파악)→sakadāgāmī·anāgāmī(구조 축조)→arahant(3라운드 완성)의 네 단계로 성취한다. 출처: SI-36; SI-37.</p>
+
+    <p class="fn" id="fn12"><span class="fn-num">12</span><em>pubbe ananussutesu dhammesu</em> — "이전에 세상에 들어본 적(알려진 적) 없는 <em>dhammā</em>에 관하여." 이 후렴이 §3에서 반복되는 까닭은, 이 Dhamma가 통상적 방식으로는 파악될 수 없는 "세상이 알지 못하던 것"임을 강조하기 위함이다. 출처: SI §8; TLP §12.</p>
+
+    <p class="fn" id="fn13"><span class="fn-num">13</span><em>ñāṇa</em>와 <em>paññā</em>의 구별(초심자용) — 둘 다 "앎"으로 뭉뚱그리기 쉬우나 PD에서 층위가 다르다. <em>ñāṇa</em>[앎]는 "어떤 것이 사실임을 아는 직접적 앎(知)"이고, <em>paññā</em>[지혜]는 "<em>anicca</em>·<em>dukkha</em>·<em>anatta</em>와 사성제의 본성을 꿰뚫어 보는 지혜"로서 책 지식(book knowledge)도, 세간적 <em>amoha</em>(단지 lobha·dosa의 부재)도 아니다. PD의 <em>jānāti</em> 계열이 이 층위를 잘 보여 준다: <em>sañjānāti</em>(왜곡된 <em>saññā</em>로 인식, 범부) → <em>vijānāti</em>(<em>viññāṇa</em>로 앎, 범부) → <em>pajānāti</em>("<em>paññā cakkhu</em>로 봄", Sotāpanna Anugāmi에서 처음 일어남) → <em>abhijānāti</em>(arahant에서 최적화). 후렴의 다섯 항(<em>cakkhu</em>→<em>ñāṇa</em>→<em>paññā</em>→<em>vijjā</em>→<em>āloka</em>)은 이렇게 깊어지는 깨달음의 연쇄로 읽는다. 출처: ITS-11(Mahāvedalla Sutta, <em>pajānāti</em>=<em>paññā cakkhunā</em>); PS-7; SI-31.</p>
+
+    <p class="fn" id="fn14"><span class="fn-num">14</span><em>āloka</em> — <strong>PD가 가장 강하게 교정하는 오역 중 하나.</strong> 다수 번역자가 <em>āloka</em>를 "빛/광명(light)"으로 옮기나, PD는 이를 명백한 오역으로 본다. 빛은 모두 색을 지니며 색은 마음이 지어낸 <em>saññā</em>(loka에 속한 것)일 뿐, Nibbāna가 아니다. <em>āloka</em>=<em>a</em>+<em>loka</em>="loka(세상)로부터의 벗어남(분리)"=Nibbāna이다. 따라서 <em>āloko udapādi</em>는 "빛이 생겨났다"가 아니라 "이 고통 가득한 세상에서 풀려남(Nibbāna)이 일어났다"이다. 명상 중 '빛을 보는 것'을 magga phala나 jhāna의 징표로 여기는 것은 잘못된 믿음이다. 출처: TLP, "'Āloko Udapādi' – Nothing to do With 'Light'" §7·§12; DS(Gotama Sutta 해설); SI §2.</p>
+
+    <p class="fn" id="fn15"><span class="fn-num">15</span><em>bhāvetabba</em> — "닦여져야 한다"보다 "계발/배양되어야 한다"가 <em>bhāvanā</em>의 함의("contemplate as often as possible", <em>bhāvanāya bahulīkatāya</em>)에 더 가깝다. 출처: TLP §6.</p>
+
+    <p class="fn" id="fn16"><span class="fn-num">16</span>dhammacakkhu 구절 — <strong>본 개정에서 가장 중대한 교정.</strong> 표준역 "일어나는 법은 무엇이든 모두 소멸하기 마련이다(集法卽滅法)"는 무상(impermanence)의 일반 명제로 읽지만, PD는 이를 명백한 오역으로 본다. <em>samudayadhamma</em>=<em>saŋ</em>의 일어남으로 고통을 일으키는 <em>dhammā</em>(우리 자신의 abhisaṅkhāra가 avijjā 가운데 만들어낸 kamma bīja)이고, <em>nirodhadhamma</em>=그것이 "일어나지 못하게 멈출 수 있는" <em>dhammā</em>이다. 곧 "생겨난 것이 사라진다"가 아니라 "고통을 일으키는 것은 모두 그 일어남을 멈출 수 있다"이다 — 이것이 Koṇḍañña를 sotāpanna로 이끈 통찰이며, 사성제·Paṭicca Samuppāda·Nibbāna의 가능성이 한 구절에 응축된 대목이다. 출처: LD-31, "Ye Dhammā Hetuppabhavā … and Yam Kiñci Samudaya Dhammam."</p>
+  </div>
+
+  <footer class="footer">
+    <div class="om">❋</div>
+    Dhammacakkappavattanasutta · Saṁyutta Nikāya 56.11 · 전문 §0 – §6<br>
+    PD 관점 개정 · 낭독 학습본
+  </footer>
+
+</div>
+</body>
+</html>

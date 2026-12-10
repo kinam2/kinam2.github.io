@@ -28,3 +28,20 @@ pd_parts:
   - { code: SI,  name: "Sutta 해석" }
   - { code: TLP, name: "수행의 세 가지 수준" }
   - { code: TS,  name: "표와 요약" }
+# 경전해설: Nikāya 순서와 이름. 글 목록은 _texts/sutta/의 본문(nikaya, sutta_collection, file_id)으로 자동 생성.
+sutta_nikayas:
+  - { code: DN, name: "Dīgha Nikāya" }
+  - { code: MN, name: "Majjhima Nikāya" }
+  - { code: SN, name: "Saṁyutta Nikāya" }
+  - { code: AN, name: "Aṅguttara Nikāya" }
+  - { code: KN, name: "Khuddaka Nikāya" }
+# 경전해설의 독립 HTML(html/ 폴더). sort는 같은 Nikāya 안의 순서.
+sutta_html:
+  - title: "MN 118 Ānāpānassatisutta – 낭독·해설 (제1–7부 통합본)"
+    nikaya: "Majjhima Nikāya"
+    sort: "MN 118"
+    url: /html/anapanasati-sutta-complete.html
+  - title: "SN 56.11 Dhammacakkappavattanasutta – 낭독·해설"
+    nikaya: "Saṁyutta Nikāya"
+    sort: "SN 56.11"
+    url: /html/dhammacakkappavattana-sutta.html

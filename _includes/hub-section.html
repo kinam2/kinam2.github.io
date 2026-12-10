@@ -16,6 +16,10 @@
   {% for part in site.data.hub.pd_parts %}{% if part.items %}<li><details id="{{ part.code }}"{% if include.open %} open{% else %} name="hub-pd"{% endif %}><summary>{{ part.code }}({{ part.name }}) <span class="hub-pending">({{ part.items.size }})</span></summary><ul>{% for item in part.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul></details></li>{% else %}{% assign pd_wait = pd_wait | plus: 1 %}{% endif %}{% endfor %}
   {% if pd_wait > 0 %}<li><details{% unless include.open %} name="hub-pd"{% endunless %}><summary><span class="hub-pending">준비 중 {{ pd_wait }}개 부문</span></summary><ul>{% for part in site.data.hub.pd_parts %}{% unless part.items %}<li class="hub-pending">{{ part.code }}({{ part.name }})</li>{% endunless %}{% endfor %}</ul></details></li>{% endif %}
 </ul>
+{%- when 'sutta' -%}
+<ul>
+  {% for nk in site.data.hub.sutta_nikayas %}{% if nk.count %}<li><details id="{{ nk.code }}"{% if include.open %} open{% else %} name="hub-sutta"{% endif %}><summary>{{ nk.name }} <span class="hub-pending">({{ nk.count }})</span></summary><ul>{% for col in nk.collections %}<li><details id="{{ col.id }}"{% if include.open %} open{% endif %}><summary>{{ col.name }} <span class="hub-pending">({{ col.items.size }})</span></summary><ul>{% for item in col.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul></details></li>{% endfor %}{% for item in nk.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul></details></li>{% endif %}{% endfor %}
+</ul>
 {%- when 'inquiry' -%}
 {% include library-catalog.html skip="빠알리 문법" open=include.open %}
 {%- when 'reflections' -%}

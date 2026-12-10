@@ -2,7 +2,7 @@
 layout: landing
 title: 성자의 옛길
 subtitle: 붓다 담마 지혜로운 탐구 여정
-search_sections: pali,waharaka,puredhamma,inquiry,reflections
+search_sections: pali,waharaka,puredhamma,sutta,inquiry,reflections
 ---
 
 {% include hub-search.html part="results" sections=page.search_sections hide=".hub-sections" %}
@@ -26,6 +26,12 @@ search_sections: pali,waharaka,puredhamma,inquiry,reflections
     <summary><a href="{{ '/puredhamma/' | relative_url }}">퓨어담마</a></summary>
     <div class="hub-branch">
     {% include hub-section.html name="puredhamma" %}
+    </div>
+  </details>
+  <details name="hub-section">
+    <summary><a href="{{ '/sutta/' | relative_url }}">경전해설</a></summary>
+    <div class="hub-branch">
+    {% include hub-section.html name="sutta" %}
     </div>
   </details>
   <details name="hub-section">
