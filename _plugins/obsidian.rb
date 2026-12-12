@@ -10,6 +10,35 @@ require "digest"
 # - ![[임베드]] -> 지움
 # - > [!type] 제목 (callout) -> 굵은 제목이 있는 인용 상자
 module ObsidianWeb
+
+  HIGHLIGHT_COLORS = {
+    "🔴" => "red", "🟠" => "orange", "🟡" => "yellow",
+    "🟢" => "green", "🔵" => "blue", "🟣" => "purple"
+  }.freeze
+  HIGHLIGHT_TOKEN = /(?<!`)(?<ticks>`+)(?!`).*?(?<!`)\k<ticks>(?!`)|<[^<>\n]*>|(?:\G|(?<![=\\]))==(?!=)(?<icon>[🔴🟠🟡🟢🟣🔵])?\uFE0F?(?![ \t=])(?<highlight>.+?)(?<![=\\ \t])==(?:(?![=])|(?===(?:[🔴🟠🟡🟢🟣🔵]\uFE0F?)?(?![ \t=])[^=\r\n]+(?<![ \t])==))/
+
+  # Obsidian ==…== / 색상 지정 강조. 코드 예문은 변환하지 않는다.
+  def self.highlights(text)
+    fence = nil
+    text.each_line.map do |line|
+      marker = line[/\A {0,3}(?:> ?)*([~`]{3,})/, 1]
+      if fence
+        fence = nil if marker && marker.start_with?(fence[0]) && marker.length >= fence.length && line.strip.sub(/\A(?:> ?)+/, "").match?(/\A[~`]+[ \t]*\z/)
+        next line
+      elsif marker && marker.chars.uniq.length == 1
+        fence = marker
+        next line
+      end
+      line.gsub(HIGHLIGHT_TOKEN) do |token|
+        match = Regexp.last_match
+        next token unless match[:highlight]
+        color = HIGHLIGHT_COLORS[match[:icon]]
+        classes = color ? "obsidian-highlight hl-#{color}" : "obsidian-highlight"
+        %(<mark class="#{classes}" markdown="span">#{match[:highlight]}</mark>)
+      end
+    end.join
+  end
+
   def self.label_for(name)
     name.sub(/\A[A-Za-z]{1,5}(?:-\d+(?:\.\d+)?)?_/, "")
   end
@@ -92,5 +121,5 @@ Jekyll::Hooks.register [:documents, :pages], :pre_render do |doc|
     title = type.capitalize if title.empty?
     "#{pre}**#{title}**\n#{pre.rstrip}"
   end
-  doc.content = c
+  doc.content = ObsidianWeb.highlights(c)
 end

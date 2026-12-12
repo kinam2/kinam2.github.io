@@ -1,4 +1,18 @@
 <style>
+  /* PD1 Obsidian 1.16: default highlight and 30% explicit-color palette. */
+  .post mark.obsidian-highlight {
+    color: inherit;
+    background-color: rgba(255, 225, 0, 0.5);
+  }
+  .post mark.obsidian-highlight[class*="hl-"] {
+    background-color: color-mix(in oklch, var(--obsidian-highlight-color) 30%, transparent);
+  }
+  .post mark.hl-red { --obsidian-highlight-color: #ff3b31; }
+  .post mark.hl-orange { --obsidian-highlight-color: #ff9502; }
+  .post mark.hl-yellow { --obsidian-highlight-color: #ffcc00; }
+  .post mark.hl-green { --obsidian-highlight-color: #2acd41; }
+  .post mark.hl-blue { --obsidian-highlight-color: #027aff; }
+  .post mark.hl-purple { --obsidian-highlight-color: #b051de; }
   .theme-mode { margin-left: auto; }
   .theme-mode button:not([hidden]) { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 5px; color: inherit; background: transparent; cursor: pointer; }
   .theme-mode svg[data-sun], html[data-bahula-theme="dark"] .theme-mode svg[data-moon] { display: none; }
