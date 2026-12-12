@@ -110,6 +110,7 @@ Publish 한 번에 크레딧 15가 듭니다. 여러 변경을 모아 커밋한 
 4. **경전해설**은 `_texts/sutta/<Nikāya 약호>/<모음>/<file_id>.md`로 올리고 YAML에 `section: sutta`, `nikaya: Khuddaka Nikāya`, `sutta_collection: Itivuttaka`(모음이 없으면 생략), `file_id`, `list_title`, `note`(Obsidian 노트 이름), `permalink: /sutta/<file_id>/`를 적습니다. `group`은 쓰지 않습니다. 목록은 Nikāya(`_data/hub.yml`의 `sutta_nikayas` 순서) › 모음 › `file_id` 순으로 자동으로 생깁니다. 경전해설 본문은 `[[위키링크]]`를 그대로 두어도 됩니다: PD 노트는 원문 링크로, 사이트 안 글(`file_id`나 `note`가 같은 글)은 그 글로, `[[#제목]]`은 그 제목으로 바뀝니다. `file://` 경로와 내부 검증 속성(판정 등)은 반드시 지우고 올립니다. 독립 HTML 경전해설은 `html/`에 올리고 `_data/hub.yml`의 `sutta_html`에 한 줄 등록합니다.
 5. Obsidian 노트에서 옮길 때는 `%% … %%` 주석, `[[위키링크]]`, `file://` 같은 내 컴퓨터 경로, HackMD 동기화 속성을 지우고 올립니다. **Obsidian에서 고쳐도 사이트에는 자동 반영되지 않습니다.** 다시 변환해 커밋해야 합니다.
 6. **새 글과 갱신 글의 하이라이트:** Obsidian의 `==강조==`와 `==🟣색상 강조==`를 아이콘까지 원문 그대로 Markdown에 남깁니다. 수록하면서 아이콘을 삭제하거나 `<mark>`로 바꾸지 않습니다. Netlify 빌드 때 `_plugins/obsidian.rb`가 기본 강조와 6가지 색상 강조를 변환하며, `_includes/theme-mode.html`의 PD1 Obsidian 색상 설정으로 표시합니다. 아이콘은 GitHub 원본에만 남고 웹 본문에는 보이지 않습니다. 강조 안의 굵게·기울임은 유지합니다. 갱신할 때에도 기존 파일 경로를 유지하고, 배포 미리보기에서 강조 색과 개수를 원본과 대조합니다.
+7. **본문과 주석의 경계:** 새 글과 갱신 글의 주석은 본문에 `[^id]`로 연결하고, 본문 뒤에 `[^id]: 주석 내용`으로 둡니다. 기존 주석의 번호와 문구는 유지합니다. 웹에서는 주석 목록 앞에 구분선과 **주석** 제목이 자동으로 생기므로 원고에 이를 따로 넣지 않습니다. 주석이 없는 글에는 표시되지 않습니다.
 
 ### HackMD로 글 고치기 (Push/Pull)
 
