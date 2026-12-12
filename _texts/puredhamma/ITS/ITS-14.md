@@ -13,7 +13,7 @@ render_with_liquid: false
 ---
 
 > [!info] Source history
-> **October 6, 2019;** <mark>**last revised December 9, 2026**</mark>[^ed-net-20261211]
+> **October 6, 2019;** <mark markdown="span">**last revised December 9, 2026**</mark>[^ed-net-20261211]
 
 *Kāmaguṇa*는 무지한 마음이 감각 입력(시각 대상, 소리, 냄새, 맛, 감촉, *dhammā*)에 부여하는 “거짓된, 마음이 만든 매력적인 특성”을 가리킨다. *kāmaguṇa* 때문에 우리는 세속적인 것들이 우리에게 행복을 가져다줄 수 있다고 생각하며 그것들에 들러붙는다(*taṇhā*). *Arahant*의 마음은 *kāmaguṇa*를 만들어 내지 않는다.
 
@@ -26,13 +26,13 @@ render_with_liquid: false
 
 - 그것들은 마음 자체가 만들어 낸 다섯 유형의 ‘*rūpa*’다. 예를 들어 ‘*cakkhuviññeyyā rūpa*’는 우리가 육안으로 보는 시각 대상에 대해 *cakkhu viññāṇa*가 만들어 낸 ‘*rūpa rūpa*’(또는 시각 대상)다. 마찬가지로 ‘*jivhāviññeyyā rasa*’는 혀로 경험하는 맛에 대해 *jivhā viññāṇa*가 만들어 낸 ‘맛’이다.
 - 그러나 외부 세계에는 ‘마음을 즐겁게 하는 다채로운 시각 대상’이 없다. 마찬가지로 세상에는 본래부터 ‘맛있는 것’이 없다. 예를 들어 사과는 빨갛지도 달지도 않다. 사과의 ‘빨강’과 ‘단맛’은 *cakkhu viññāṇa*와 *jivhā viññāṇa*가 만들어 낸다.
-- 그래서 Buddha께서는 “[*Pheṇapiṇḍūpama Sutta* (SN 22.95)](https://suttacentral.net/sn22.95/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#4.1)”에서 <mark>_**viññāṇa**_**를 마술사**</mark>라고 부르셨다.
+- 그래서 Buddha께서는 “[*Pheṇapiṇḍūpama Sutta* (SN 22.95)](https://suttacentral.net/sn22.95/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#4.1)”에서 <mark markdown="span">_**viññāṇa**_**를 마술사**</mark>라고 부르셨다.
 - 마음에서 이 ‘기적처럼 보이는 변환’이 어떻게 일어나는지 완전히 이해하려면 노력이 필요하다. 예를 들어 “[[BDS-13_의식과 색깔 인식 – 현재의 과학적 이해]]”를 보라.
-- 위 두 *suttās*의 핵심은 <mark>**다섯 유형의 *kāmaguṇa*가 마음 자체가 만들어 낸, 마음을 즐겁게 하는 형상, 소리, 냄새, 맛, 감촉이라는 것**</mark>이다.
+- 위 두 *suttās*의 핵심은 <mark markdown="span">**다섯 유형의 *kāmaguṇa*가 마음 자체가 만들어 낸, 마음을 즐겁게 하는 형상, 소리, 냄새, 맛, 감촉이라는 것**</mark>이다.
 
 ## 감각 입력에 대한 들러붙음은 마음이 만든 그 다섯 유형의 *Rūpa* 때문에 일어난다
 
-**§2.** <mark>**우리는 그 다섯 유형의 ‘환영 같은 감각 입력’, 곧 *kāmaguṇa*를 통해 세상에 묶여 있다.**</mark>
+**§2.** <mark markdown="span">**우리는 그 다섯 유형의 ‘환영 같은 감각 입력’, 곧 *kāmaguṇa*를 통해 세상에 묶여 있다.**</mark>
 
 - 마음(*viññāṇa*)은 그것들을 매력적으로 만드는 여섯 가지 특성을 부여한다.
 - 그 여섯 가지 특성은 다음과 같다: “*iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā*”.
@@ -41,13 +41,13 @@ render_with_liquid: false
 
 ## ‘마음이 만든 *Vedanā*’ 또는 ‘*Samphassa-jā-Vedanā*’
 
-**§2-1.** <mark>**우리는 최근 그러한 “마음이 만든” *samphassa-jā-vedanā*의 기원이 “왜곡된” *saññā*임을 밝혔다.**</mark>[^ed-num-2-1] 형상, 소리, 맛, 냄새, 기억의 감각 입력은 좋아할 만하거나 싫어할 만한 “왜곡된” *saññā*를 만들어 내고, 마음은 그러한 *saññā*에 들러붙어 *samphassa-jā-vedanā*를 만들어 낼 수 있다.
+**§2-1.** <mark markdown="span">**우리는 최근 그러한 “마음이 만든” *samphassa-jā-vedanā*의 기원이 “왜곡된” *saññā*임을 밝혔다.**</mark>[^ed-num-2-1] 형상, 소리, 맛, 냄새, 기억의 감각 입력은 좋아할 만하거나 싫어할 만한 “왜곡된” *saññā*를 만들어 내고, 마음은 그러한 *saññā*에 들러붙어 *samphassa-jā-vedanā*를 만들어 낼 수 있다.
 
-- <mark>**예를 들어 “설탕의 단맛”과 “대변의 고약한 냄새”는 “왜곡된 *saññā*”이지 *vedanā*가 아니다.**</mark> **그러나 이것들은 *samphassa-jā-vedanā*로 이어질 수 있다.** 또한 *sārīrika vedanā*도 마음이 만든 *samphassa-jā-vedanā*를 일으킬 수 있다. 예를 들어 부상을 입은 경우, 육체적 고통에 더해 그 부상에서 회복하는 것을 걱정할 때 대개 “정신적 고통”이 있다.
+- <mark markdown="span">**예를 들어 “설탕의 단맛”과 “대변의 고약한 냄새”는 “왜곡된 *saññā*”이지 *vedanā*가 아니다.**</mark> **그러나 이것들은 *samphassa-jā-vedanā*로 이어질 수 있다.** 또한 *sārīrika vedanā*도 마음이 만든 *samphassa-jā-vedanā*를 일으킬 수 있다. 예를 들어 부상을 입은 경우, 육체적 고통에 더해 그 부상에서 회복하는 것을 걱정할 때 대개 “정신적 고통”이 있다.
 
 ## *Samphassa-jā-Vedanā*의 기원은 “왜곡된 *Saññā*”에 있다
 
-**§3.** “왜곡된 *saññā*”의 개념은 “[인식(Saññā)의 이해를 통한 Sotāpanna 단계](https://puredhamma.net/three-levels-of-practice/sotapanna-stage-of-nibbana/sotapanna-stage-via-understanding-perception-sanna/)”에서 자세히 논의된다. 거기서 다음을 보였다. <mark>**“설탕의 단맛, 사람의 매력, 장미의 향기 등”과 같은 감각은 *sukha*나 *dukkha vedanā*가 아니다. 그것은 “왜곡된 *saññā*”다.**</mark>
+**§3.** “왜곡된 *saññā*”의 개념은 “[인식(Saññā)의 이해를 통한 Sotāpanna 단계](https://puredhamma.net/three-levels-of-practice/sotapanna-stage-of-nibbana/sotapanna-stage-via-understanding-perception-sanna/)”에서 자세히 논의된다. 거기서 다음을 보였다. <mark markdown="span">**“설탕의 단맛, 사람의 매력, 장미의 향기 등”과 같은 감각은 *sukha*나 *dukkha vedanā*가 아니다. 그것은 “왜곡된 *saññā*”다.**</mark>
 
 - *kāma loka*에 태어난 사람은 누구나 주어진 감각 대상에 대해 특정한 “*kāma saññā*”를 자동으로 만들어 낸다. 따라서 그러한 ‘왜곡된 *saññā*’는 보통 사람(*puthujjana*)뿐 아니라 *Arahant*에게도 일어난다.
 - 그러나 *puthujjana*의 마음은 그러한 “왜곡된 *saññā*”에 자동으로 들러붙겠지만, *Arahant*의 마음은 그러지 않을 것이다.
@@ -58,7 +58,7 @@ render_with_liquid: false
 
 **§4.** *ārammaṇa*에 대한 들러붙음은 “한 번에” 일어나지 않는다. 예를 들어 외부 대상을 볼 때, 우리 눈은 그 모습을 (카메라처럼) 한 장의 이미지로 포착하는 것이 아니라 여러 장의 스냅사진으로 포착하며, 각 스냅사진은 불완전한 그림만을 제공한다. 그 과정은 “[[ITS-17_시각은 일련의 “순간 사진”이다 – 영화 비유]]”와 “[[ER-13_보는 것은 일련의 “스냅사진”이다]]”에서 설명된다.
 
-- 그러나 그것은 너무 빨리 일어나서 우리는 대상을 “한 번에” 보는 것처럼 느낀다. Buddha께서는 그 과정을 훨씬 더 빠른 시간 척도에서 분석하셨다. 그것은 “초고속 과정”(10억 분의 1초 안에 일어남)이며 Buddha의 마음만이 식별할 수 있다. 먼저 Buddha께서 여러 *suttās*와 *Abhidhamma*에서 설명하신 시간적 순서를 살펴보자. <mark>**그것들은 최근 과학적 발견과 부합하는, 자기모순 없는 그림을 제공한다.**</mark>
+- 그러나 그것은 너무 빨리 일어나서 우리는 대상을 “한 번에” 보는 것처럼 느낀다. Buddha께서는 그 과정을 훨씬 더 빠른 시간 척도에서 분석하셨다. 그것은 “초고속 과정”(10억 분의 1초 안에 일어남)이며 Buddha의 마음만이 식별할 수 있다. 먼저 Buddha께서 여러 *suttās*와 *Abhidhamma*에서 설명하신 시간적 순서를 살펴보자. <mark markdown="span">**그것들은 최근 과학적 발견과 부합하는, 자기모순 없는 그림을 제공한다.**</mark>
 - 그 단계는 다음과 같다: *Kāma dhātu*에서 *kāma saññā*로, *kāma saṅkappa*로, *kāmacchanda*로, *kāma pariḷāha*로, *kāma pariyesanā*로 이어지며, 이것은 마음, 말, 몸을 통한, 즉 *mano, vacī*와 *kāya kamma*를 통한 *kamma* 축적으로 이어진다. 이 단계들은 “[[TLP-50_Purāṇa와 Nava Kamma – Kamma 생성의 순서]]” 글에서 아래 도표를 사용해 간략히 논의되었다.
 
 ![](https://puredhamma.net/wp-content/uploads/Purana-and-Nava-Kamma-2-revision-4-800x600.jpg)
@@ -70,24 +70,24 @@ render_with_liquid: false
 
 ## *Arahant*에게는 *Kamma* 축적의 단계가 자동으로 멈춘다
 
-**§5.** 도표는 마음이 *ārammaṇa*를 받으면 “*kāma dhātu*” 단계에서 시작함을 보여 준다(**참고:** 나는 두 유형의 *ārammaṇa*에 대해 “*viññāṇa* 확장”이 어떻게 다른지 나타내도록 이전 도표를 수정했다). *kamma* 축적의 순서는 “[*Sanidāna Sutta* (SN 14.12)](https://suttacentral.net/sn14.12/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.2)”에 있으며, “[[ITS-09_Upaya와 Upādāna – 들러붙음의 두 단계]]” 글에서 (특히 시작 단계들이) 자세히 논의되었다. <mark>**그 글을 다시 읽어 보기를 강력히 권한다. 그 글을 올렸을 때에는 아마 많은 사람이 이해하지 못했을 것이다.**</mark> 그 순서는 다음과 같다:
+**§5.** 도표는 마음이 *ārammaṇa*를 받으면 “*kāma dhātu*” 단계에서 시작함을 보여 준다(**참고:** 나는 두 유형의 *ārammaṇa*에 대해 “*viññāṇa* 확장”이 어떻게 다른지 나타내도록 이전 도표를 수정했다). *kamma* 축적의 순서는 “[*Sanidāna Sutta* (SN 14.12)](https://suttacentral.net/sn14.12/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.2)”에 있으며, “[[ITS-09_Upaya와 Upādāna – 들러붙음의 두 단계]]” 글에서 (특히 시작 단계들이) 자세히 논의되었다. <mark markdown="span">**그 글을 다시 읽어 보기를 강력히 권한다. 그 글을 올렸을 때에는 아마 많은 사람이 이해하지 못했을 것이다.**</mark> 그 순서는 다음과 같다:
 
 - “*Kāma dhātuṁ, bhikkhave, paṭicca uppajjati kāma saññā, kāma saññaṁ paṭicca uppajjati kāma saṅkappo*, *kāma saṅkappaṁ paṭicca uppajjati kāmacchando, kāmacchandaṁ paṭicca uppajjati kāma pariḷāho, kāma pariḷāhaṁ paṭicca uppajjati kāma pariyesanā.*” 또는 “***kāma dhātu*에 붙음**이 *kāma saññā*로 이어지고, *kāma saññā*에 붙음이 *kāma saṅkappa*로 이어지고, *kāma saṅkappa*에 붙음이 *kāmacchanda*로 이어지며, 그렇게 *kāma pariyesanā*까지 이어진다.”
 
 **§6.** 짚어야 할 핵심은 다음과 같다. “*Kāma saṅkappa*”는 “*kāma saññā*” 단계 뒤에야 비로소 일어나기 시작한다. “[*Nibbedhika Sutta* (AN 6.63)](https://suttacentral.net/an6.63/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#8.10)”에서 말하듯, *kāma rāga*는 오직 *kāma saṅkappa*와 함께 일어난다: “_**Saṅkappa rāgo**_ *purisassa* _**kāmo**_” 또는 “*kāma rāga*는 *kāma saṅkappa*(*rāga*로 오염된 *mano saṅkhāra*)로 정의된다.”
 
-- 그러한 *mano saṅkhārās*는 우리가 깨닫지 못하는 사이에 10억 분의 1초 안에 일어난다. <mark>**“*kāma rāga anusaya*/*saṁyojana*”가 그대로 남아 있으면 *kāma rāga*의 일어남은 피할 수 없다.**</mark>
+- 그러한 *mano saṅkhārās*는 우리가 깨닫지 못하는 사이에 10억 분의 1초 안에 일어난다. <mark markdown="span">**“*kāma rāga anusaya*/*saṁyojana*”가 그대로 남아 있으면 *kāma rāga*의 일어남은 피할 수 없다.**</mark>
 - *Arahant*와 *Anāgāmi*는 “*kāma rāga anusaya*/*saṁyojana*”를 제거했으므로, 그들에게는 그 둘째 단계가 결코 일어나지 않는다. 따라서 그들의 마음은 결코 *kāma saññā* 단계를 넘어 나아가지 않는다. 나머지 단계는 *Anāgāmi* 단계 아래에 있는 사람에게만 해당한다.
 
 **§7.** *Arahant*의 마음이 “*kāma saññā*” 단계를 넘어 나아가지 않는 이유는 “[[ITS-08_Saññā – 우리의 모든 생각은 “왜곡된 Saññā”와 함께 일어난다]]” 글에서 다른 방식으로 논의되었다. 그 글의 §9 – §12를 보라. 다음은 간략한 개요다.
 
-- “[*Upavāṇasandiṭṭhika Sutta* (SN 35.70)](https://suttacentral.net/sn35.70/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.1)”는 다음과 같이 말한다: “*Idha pana, upavāṇa, bhikkhu cakkhunā rūpaṁ disvā* _**rūpappaṭisaṁvedī**_ *ca hoti* _**rūpa**_<mark>_**rāga**_</mark>_**ppaṭisaṁvedī**_ *ca*” 또는 “Upavāna여, *bhikkhu*가 눈으로 형상을 보고 그 형상에 대한 <mark>**욕구**</mark>도 일으키는 경우를 보자.”
-- 이 구절에서 “*rūpappaṭisaṁvedī*”는 “*rūpa paṭisaṁvedī*”를 뜻하고, “*rūparāgappaṭisaṁvedī*”는 “*rūpa rāga paṭisaṁvedī*”를 뜻한다. <mark>단지 보는 것은 **(들러붙음 없이, 그러나 여전히 “왜곡된 *saññā*”와 함께)** “_**rūpa paṭisaṁvedī**_”와 함께 일어나고,</mark> <mark>**들러붙음은**</mark> “_**rūpa**_ <mark>_**rāga**_</mark> _**paṭisaṁvedī**_”와 함께 <mark>**일어난다**</mark>.
-- 따라서 *Arahant*는 “_**rūpa**_ _**paṭisaṁvedī**_” 단계만 거칠 뿐, “_**rūpa**_ <mark>_**rāga**_</mark> _**ppaṭisaṁvedī**_” 단계는 거치지 않는다. *Arahant*/*Anāgāmi* 단계 아래의 *bhikkhu*는 위 구절의 두 단계를 모두 거친다. **여기서 “*rūpa*”는 *kāma loka*에 있는 다섯 가지 *rūpa* 모두를 뜻하며** “*rūpa loka*”를 가리키는 것이 결코 아님에 유의하라.
+- “[*Upavāṇasandiṭṭhika Sutta* (SN 35.70)](https://suttacentral.net/sn35.70/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.1)”는 다음과 같이 말한다: “*Idha pana, upavāṇa, bhikkhu cakkhunā rūpaṁ disvā* _**rūpappaṭisaṁvedī**_ *ca hoti* _**rūpa**_<mark markdown="span">_**rāga**_</mark>_**ppaṭisaṁvedī**_ *ca*” 또는 “Upavāna여, *bhikkhu*가 눈으로 형상을 보고 그 형상에 대한 <mark markdown="span">**욕구**</mark>도 일으키는 경우를 보자.”
+- 이 구절에서 “*rūpappaṭisaṁvedī*”는 “*rūpa paṭisaṁvedī*”를 뜻하고, “*rūparāgappaṭisaṁvedī*”는 “*rūpa rāga paṭisaṁvedī*”를 뜻한다. <mark markdown="span">단지 보는 것은 **(들러붙음 없이, 그러나 여전히 “왜곡된 *saññā*”와 함께)** “_**rūpa paṭisaṁvedī**_”와 함께 일어나고,</mark> <mark markdown="span">**들러붙음은**</mark> “_**rūpa**_ <mark markdown="span">_**rāga**_</mark> _**paṭisaṁvedī**_”와 함께 <mark markdown="span">**일어난다**</mark>.
+- 따라서 *Arahant*는 “_**rūpa**_ _**paṭisaṁvedī**_” 단계만 거칠 뿐, “_**rūpa**_ <mark markdown="span">_**rāga**_</mark> _**ppaṭisaṁvedī**_” 단계는 거치지 않는다. *Arahant*/*Anāgāmi* 단계 아래의 *bhikkhu*는 위 구절의 두 단계를 모두 거친다. **여기서 “*rūpa*”는 *kāma loka*에 있는 다섯 가지 *rūpa* 모두를 뜻하며** “*rūpa loka*”를 가리키는 것이 결코 아님에 유의하라.
 
 ## *Puthujjana*의 *Kamma* 축적 단계
 
-**§8.** <mark>**\#3과 \#4[^ed-ref-8]의 처음 두 단계는 *puthujjana*의 마음에서 감각 입력을 받을 때, 즉 첫 번째 *citta vīthi*에서 동시에 일어난다.**</mark> 따라서 “[*Sanidāna Sutta* (SN 14.12)](https://suttacentral.net/sn14.12/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.2)”의 “*Kāma dhātuṁ, bhikkhave, paṭicca uppajjati kāma saññā*” 단계에서, “*kāma rāga anusaya*/*saṁyojana*”가 있는 사람이라면 누구에게나 “_**rūpapaṭisaṁvedī**_”와 “_**rūpa**_ <mark>_**rāga**_</mark> _**ppaṭisaṁvedī**_”가 둘 다 일어난다.
+**§8.** <mark markdown="span">**\#3과 \#4[^ed-ref-8]의 처음 두 단계는 *puthujjana*의 마음에서 감각 입력을 받을 때, 즉 첫 번째 *citta vīthi*에서 동시에 일어난다.**</mark> 따라서 “[*Sanidāna Sutta* (SN 14.12)](https://suttacentral.net/sn14.12/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.2)”의 “*Kāma dhātuṁ, bhikkhave, paṭicca uppajjati kāma saññā*” 단계에서, “*kāma rāga anusaya*/*saṁyojana*”가 있는 사람이라면 누구에게나 “_**rūpapaṭisaṁvedī**_”와 “_**rūpa**_ <mark markdown="span">_**rāga**_</mark> _**ppaṭisaṁvedī**_”가 둘 다 일어난다.
 
 - 그러므로 두 *suttās*(“[*Sanidāna Sutta* (SN 14.12)](https://suttacentral.net/sn14.12/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.2)”와 “[*Upavāṇasandiṭṭhika Sutta* (SN 35.70)](https://suttacentral.net/sn35.70/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#2.1)”)는 같은 것을 다른 방식으로 말한다.
 - 이제 위 도표에 나타난 대로, 이어지는 단계에서 *puthujjana*에게 일어나는 “*viññāṇa*의 확장”을 논의해 보자.
@@ -98,7 +98,7 @@ render_with_liquid: false
 
 - i. “*purāṇa kamma*” 단계에서는 오염이 점진적으로 일어나며, 우리는 아직 감각 입력을 알지 못한다.
 - ii. “*nava kamma*” 단계에서는 오염이 더 강하며, 이 단계에서 *kamma*가 (*javana citta*와 함께) 의식적으로 축적된다.
-- 그 둘째 확장 단계는 오직 우리가 *ārammaṇa*가 행복을 줄 수 있다는 마음가짐으로 그것에 의식적으로 들러붙는 경우에만 일어난다. <mark>**바로 거기서 “*kāmaguṇa*”가 작용하게 된다.**</mark>
+- 그 둘째 확장 단계는 오직 우리가 *ārammaṇa*가 행복을 줄 수 있다는 마음가짐으로 그것에 의식적으로 들러붙는 경우에만 일어난다. <mark markdown="span">**바로 거기서 “*kāmaguṇa*”가 작용하게 된다.**</mark>
 - 먼저 위 도표를 사용해 “*purāṇa kamma*” 단계에서 “*bahiddha viññāṇa*”와 “*ajjhatta viññāṇa*”가 나타나는 것을 분명히 해 보자.
 
 ## “*Bahiddha Viññāṇa*”와 “*Ajjhatta Viññāṇa*”의 일어남
@@ -107,11 +107,11 @@ render_with_liquid: false
 
 - “약한 들러붙음”의 첫 순간은 “*bahiddha viññāṇa*”와 함께 일어난다.
 - “*kāma saññaṁ paṭicca uppajjati kāma saṅkappo*”라는 다음 단계에서 그 *viññāṇa*는 “*ajjhatta viññāṇa*” 단계에서 조금 더 강해진다. 위 도표를 보라.
-- “*ajjhatta viññāṇa*” 단계 바로 뒤에, 마음은 “외부 *rūpa*의 자기 판본”에 들러붙기 시작한다. <mark>**(“*cakkhuviññeyyā rūpa*”는 “*cakkhuviññāṇa*가 준비한 *rūpa*”를 뜻한다.)**</mark>
+- “*ajjhatta viññāṇa*” 단계 바로 뒤에, 마음은 “외부 *rūpa*의 자기 판본”에 들러붙기 시작한다. <mark markdown="span">**(“*cakkhuviññeyyā rūpa*”는 “*cakkhuviññāṇa*가 준비한 *rūpa*”를 뜻한다.)**</mark>
 
 ## *Kāma Guṇa*와 함께 “*Nava Kamma*” 단계로 넘어감
 
-**§11.** 그 <mark>**“*cakkhuviññeyyā rūpa*”**</mark>가 마음을 끈다면, 마음은 그 “**마음이 만든 _rūpa_**”에 충분한 “_**kāmaguṇa**_”가 있는지, 즉 그것이 “충분히 유혹적인지”를 살펴볼 것이다. **“*kāmaguṇa*”는 외부 대상에 있는 것이 아니라는 점에 유의하라.**
+**§11.** 그 <mark markdown="span">**“*cakkhuviññeyyā rūpa*”**</mark>가 마음을 끈다면, 마음은 그 “**마음이 만든 _rūpa_**”에 충분한 “_**kāmaguṇa**_”가 있는지, 즉 그것이 “충분히 유혹적인지”를 살펴볼 것이다. **“*kāmaguṇa*”는 외부 대상에 있는 것이 아니라는 점에 유의하라.**
 
 - “[*Kāmaguṇa Sutta* (AN 9.65)](https://suttacentral.net/an9.65/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin)”는 이렇게 말한다: “*Pañcime, bhikkhave, kāmaguṇā.*” 이것을 “다섯 가지 *kāma guṇā*가 있다”로 번역하는 것은 오해를 낳는다.
 - 여기서 “_**pañca kāmaguṇa**_”는 “다섯 가지 _**guṇa**_”를 뜻하지 않는다. **다섯은 *kāma loka*에서 얻을 수 있는 다섯 가지** _**kāma**_(다섯 가지 육체 감각을 통한 감각적 즐거움)를 가리킨다. “_**guṇa**_”에는 **여섯 가지**가 있다.
@@ -120,8 +120,8 @@ render_with_liquid: false
 **§12.** *kāma guṇā*의 개념과 여섯 가지 유형은 “[Kāma Guṇa, Kāma, Kāma Rāga, Kāmaccandha](https://puredhamma.net/three-levels-of-practice/sotapanna-stage-of-nibbana/assada-adinava-nissarana/kama-guna-kama-kama-raga-kamaccanda/)”[^ed-link-12] 글의 \#10부터 \#13까지에서 논의되며, 아래에 인용한다.
 
 - 첫째인 *iṭṭhā*는 “충족의 약속”을 뜻하며, 이는 우리가 인식하는 “이 세상의 *nicca* 본성”과 맞물린다. 그러나 세상은 *anicca* 본성을 지니므로, 이 “*iṭṭhā* 특성”은 근본 본성에 대한 무지에 바탕을 둔다.
-- *kantā*, *manāpā*, *piyarūpā*의 세 특성은 비슷한 뜻을 나타낸다: 바랄 만한, 마음에 드는, 즐거운(그리고 *iṭṭhā* 특성을 강조한다). 다섯째인 “<mark>_**kāmūpasaṁhitā**_</mark>”는 “<mark>**관능을 불러일으킴**</mark>”을 뜻한다. 마지막인 “<mark>_**rajanīyā**_</mark>”는 “<mark>**번뇌를 일으킴**</mark>”을 뜻하며, 따라서 자신의 욕구를 채우기 위해 부도덕한 일을 하게 만들 수 있다.
-- 마지막 두 가지는 <mark>“_**kāmaguṇa**_”</mark>가 주로 <mark>_**kāma loka**_</mark>를 가리킨다는 것을 분명히 한다.
+- *kantā*, *manāpā*, *piyarūpā*의 세 특성은 비슷한 뜻을 나타낸다: 바랄 만한, 마음에 드는, 즐거운(그리고 *iṭṭhā* 특성을 강조한다). 다섯째인 “<mark markdown="span">_**kāmūpasaṁhitā**_</mark>”는 “<mark markdown="span">**관능을 불러일으킴**</mark>”을 뜻한다. 마지막인 “<mark markdown="span">_**rajanīyā**_</mark>”는 “<mark markdown="span">**번뇌를 일으킴**</mark>”을 뜻하며, 따라서 자신의 욕구를 채우기 위해 부도덕한 일을 하게 만들 수 있다.
+- 마지막 두 가지는 <mark markdown="span">“_**kāmaguṇa**_”</mark>가 주로 <mark markdown="span">_**kāma loka**_</mark>를 가리킨다는 것을 분명히 한다.
 
 ## *Kāma Guṇa*는 “*Ajjhatta Viññāṇa*” 뒤에 작용하게 된다
 
@@ -129,11 +129,11 @@ render_with_liquid: false
 
 - “*bahiddha viññāṇa*”는 *kāma raga anusaya*/*saṁyojana*로 촉발되지만, “*ajjhatta viññāṇa*”는 그때 그 사람의 *gati*에도 달려 있다.
 - 또한 같은 사람에게서도 “*kāma gati*”는 조건에 따라 다른 수준으로 나타날 것이다. 선정적인 영화를 보는 동안에는 “*kāma gati*”가 강해지겠지만, Dhamma를 듣거나 읽는 동안에는 없을 것이다.
-- **그 감각 입력(*ārammaṇa*)에 대해 만들어진 “*kāmaguṇa*”의** 강도에 따라, 그것은 *viññāṇa*가 더 오염되는 데로 이어진다. <mark>**위 도표에서 “*nava kamma*” 단계를 나타내는 “두 번째 원뿔”이 시작되는 곳이 바로 여기다.**</mark>
+- **그 감각 입력(*ārammaṇa*)에 대해 만들어진 “*kāmaguṇa*”의** 강도에 따라, 그것은 *viññāṇa*가 더 오염되는 데로 이어진다. <mark markdown="span">**위 도표에서 “*nava kamma*” 단계를 나타내는 “두 번째 원뿔”이 시작되는 곳이 바로 여기다.**</mark>
 
 ## “Nava *Kamma*” 단계에서 마음은 의식적으로 *Kamma*를 축적하기 시작한다
 
-**§14.** 도표에 나타난 대로, <mark>마음에 “**_kāmaguṇa_**”와 “*kāmacchanda*”(또는 *kāma chanda*)가 일어나면서 **“마음이 만든 _rūpa_”에 대한 들러붙음이** 강해진다.</mark>
+**§14.** 도표에 나타난 대로, <mark markdown="span">마음에 “**_kāmaguṇa_**”와 “*kāmacchanda*”(또는 *kāma chanda*)가 일어나면서 **“마음이 만든 _rūpa_”에 대한 들러붙음이** 강해진다.</mark>
 
 - 그것은 단단히 들러붙었다는 뜻이며, 이제 마음은 “그것을 더” 누리고 싶은 욕구가 채워질 때까지 “동요 상태”(“*kāma pariḷāha*”)에 있다. 그래서 마음은 그 욕구를 채울 방법을 탐색하기 시작한다. 즉 사람은 “*kāma pariyesana*”에 몰두한다.
 - 그때 사람은 말과 행위를 통해 *kamma*를 짓기 시작한다. 그 시점에서 그는 *mano, vacī*와 *kāya kamma*에 완전히 몰두하고 있다.
@@ -149,9 +149,9 @@ render_with_liquid: false
 
 ## *Kāma Rāga*는 “마음이 만든 *Vedanā*”에 대한 갈망을 뜻한다
 
-**§16.** 인간 세계에는 유혹적인 형상, 소리, 맛, 냄새, 몸의 안락함이 풍부하다. 그것들은 *kāma*가 아니다. 그것들은 우리가 이 육체를 가지고 태어남으로써 만들어 낸 *kāmaguṇa*다. <mark>**이 태어남은 오직 우리가 과거에 그러한 몸을 갈망했기 때문에 일어났다.**</mark> 그것을 이해하려면 *Paṭicca Samuppāda*의 “*bhava paccayā jāti*” 단계가 어떻게 현재 육체의 태어남으로 이어졌는지 이해해야 한다. 그것이 *vipassanā*다!
+**§16.** 인간 세계에는 유혹적인 형상, 소리, 맛, 냄새, 몸의 안락함이 풍부하다. 그것들은 *kāma*가 아니다. 그것들은 우리가 이 육체를 가지고 태어남으로써 만들어 낸 *kāmaguṇa*다. <mark markdown="span">**이 태어남은 오직 우리가 과거에 그러한 몸을 갈망했기 때문에 일어났다.**</mark> 그것을 이해하려면 *Paṭicca Samuppāda*의 “*bhava paccayā jāti*” 단계가 어떻게 현재 육체의 태어남으로 이어졌는지 이해해야 한다. 그것이 *vipassanā*다!
 
-- 이 육체는 그 “왜곡된 *saññā*”를 제공하도록 *kamma* 에너지에 의해 만들어진다. 그래서 *Arahant*조차 “맛있는 음식의 단맛”을 맛볼 것이다. <mark>**그러나 그의 마음은 그 “왜곡된 *saññā*”가 어떻게 일어나는지, 그리고 그것이 “신기루” 또는 “마술 쇼”라는 것을 완전히 이해했다.**</mark> Buddha께서는 “[*Pheṇapiṇḍūpama Sutta* (SN 22.95)](https://suttacentral.net/sn22.95/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#4.1)”에서 *saññā*를 신기루라고, *viññāṇa*를 마술사라고 부르셨으며, 우리는 그것을 “[[TLP-52_Sotāpanna 단계와 왜곡된 Saññā]]” 글에서 논의했다.
+- 이 육체는 그 “왜곡된 *saññā*”를 제공하도록 *kamma* 에너지에 의해 만들어진다. 그래서 *Arahant*조차 “맛있는 음식의 단맛”을 맛볼 것이다. <mark markdown="span">**그러나 그의 마음은 그 “왜곡된 *saññā*”가 어떻게 일어나는지, 그리고 그것이 “신기루” 또는 “마술 쇼”라는 것을 완전히 이해했다.**</mark> Buddha께서는 “[*Pheṇapiṇḍūpama Sutta* (SN 22.95)](https://suttacentral.net/sn22.95/en/sujato?lang=en&layout=sidebyside&reference=main&notes=asterisk&highlight=false&script=latin#4.1)”에서 *saññā*를 신기루라고, *viññāṇa*를 마술사라고 부르셨으며, 우리는 그것을 “[[TLP-52_Sotāpanna 단계와 왜곡된 Saññā]]” 글에서 논의했다.
 - 따라서 *kāma saṅkappa*를 만들어 내고 “*ajjhatta viññāṇa*” 단계에 이르는 다음 단계는 *Arahant*에게 일어나지 않는다.
 - *kāma loka*에서 벗어나지 못한 사람은 누구나 “*bahiddha viññāṇa*”를 만들어 내는 첫 단계들과 “*ajjhatta viññāṇa*” 단계에 이를 것이다. 즉 “*purāṇa kamma*” 단계를 거칠 것이다.
 - 그러나 “*nava kamma*”의 둘째 단계는 *ārammaṇa*가 그 “마음이 만든 *rūpa*”에 대한 의식적인 들러붙음(*taṇhā*)을 촉발할 만큼 강할 때에만 시작될 것이다. 그런 일이 일어나면 “표준 *Paṭicca Samuppāda*” 과정이 “*taṇhā paccayā upādāna*” 단계에서 작동하기 시작하고, 이는 “*viññāṇa*의 빠르고 강한 확장”으로 이어진다. 위 도표를 보라.
