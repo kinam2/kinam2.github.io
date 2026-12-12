@@ -4,6 +4,6 @@ layout: library
 {% include page-nav.html part="crumbs" %}
 {%- if page.source_url %}<p class="text-source"><small>원문: <a href="{{ page.source_url }}">{{ page.source_title | default: page.source_url }}</a></small></p>{% endif %}
 {%- assign footnotes_open = '<div class="footnotes" role="doc-endnotes">' -%}
-{%- assign endnotes_open = '<div class="footnotes text-endnotes" role="doc-endnotes" aria-labelledby="text-endnotes-heading"><h2 id="text-endnotes-heading">주석</h2>' -%}
+{%- assign endnotes_open = '<div class="footnotes text-endnotes" role="doc-endnotes" aria-label="주석">' -%}
 {{ content | replace_first: footnotes_open, endnotes_open }}
 {% include page-nav.html part="pager" %}
