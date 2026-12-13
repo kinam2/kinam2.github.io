@@ -4,7 +4,7 @@
 {%- when 'waharaka' -%}
 <div class="library-topics">
   {% for cd in site.data.hub.waharaka %}
-  <details id="{{ cd.code }}"{% if include.open %} open{% else %} name="hub-waharaka"{% endif %}>
+  <details id="{{ cd.code }}"{% if include.remember %} data-remember-folder{% elsif include.open %} open{% else %} name="hub-waharaka"{% endif %}>
     <summary>{{ cd.code }} <span class="hub-pending">({{ cd.items.size }})</span></summary>
     <ul>{% for item in cd.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul>
   </details>

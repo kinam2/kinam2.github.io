@@ -6,6 +6,30 @@ permalink: /waharaka/
 search_section: waharaka
 ---
 {% include hub-style.html %}
-<div class="hub-page hub-tree" data-hub-list>
-{% include hub-section.html name="waharaka" open=true %}
+<div class="hub-page hub-tree" data-hub-list data-waharaka-folders>
+{% include hub-section.html name="waharaka" remember=true %}
 </div>
+<script>
+(function () {
+  const folders = document.querySelectorAll('[data-waharaka-folders] details[data-remember-folder][id]');
+  const keyFor = folder => 'bahula-waharaka-folder:' + folder.id;
+  function restore() {
+    for (const folder of folders) {
+      try { folder.open = localStorage.getItem(keyFor(folder)) === 'open'; } catch (_) {}
+    }
+  }
+  restore();
+  for (const folder of folders) {
+    folder.addEventListener('toggle', function () {
+      const key = keyFor(folder);
+      const state = folder.open ? 'open' : 'closed';
+      try {
+        if (localStorage.getItem(key) !== state) localStorage.setItem(key, state);
+      } catch (_) {}
+    });
+  }
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted) restore();
+  });
+}());
+</script>
