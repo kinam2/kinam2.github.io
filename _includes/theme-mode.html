@@ -1,11 +1,13 @@
 <style>
-  /* PD1 Obsidian 1.16: default highlight and 30% explicit-color palette. */
+  /* Mirror PD1 Style Settings for the six explicit highlight colors. */
+  :root { --pd1-highlight-opacity: 10%; }
+  html[data-bahula-theme="dark"] { --pd1-highlight-opacity: 20%; }
   .post mark.obsidian-highlight {
     color: inherit;
     background-color: rgba(255, 225, 0, 0.5);
   }
   .post mark.obsidian-highlight[class*="hl-"] {
-    background-color: color-mix(in oklch, var(--obsidian-highlight-color) 30%, transparent);
+    background-color: color-mix(in oklch, var(--obsidian-highlight-color) var(--pd1-highlight-opacity), transparent);
   }
   .post mark.hl-red { --obsidian-highlight-color: #ff3b31; }
   .post mark.hl-orange { --obsidian-highlight-color: #ff9502; }
