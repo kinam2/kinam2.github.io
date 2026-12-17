@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-labelledby="chart-title">
+<title id="chart-title">잘못된 견해와 행위가 서로를 굳히는 과정</title>
+<style>
+text{font-family:system-ui,-apple-system,sans-serif;fill:#24342f;text-anchor:middle;font-size:16px}.strong{font-weight:650;font-size:18px}.bg{fill:#fcfaf4;stroke:#b1bcb3}.card{fill:#e5f0e9;stroke:#5b7569}.line{stroke:#426456;stroke-width:2;fill:none}.guide{stroke:#96a59d;stroke-dasharray:4 5}
+@media(prefers-color-scheme:dark){text{fill:#edf4ee}.bg{fill:#202825;stroke:#70857b}.card{fill:#2f453d;stroke:#87a99a}.line{stroke:#a3c7b7}.guide{stroke:#6b887b}}
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path class="line" d="M1 1 L7 4 L1 7"/></marker></defs>
+<rect x=".5" y=".5" width="639" height="255" rx="14" class="bg"/>
+<rect x="100" y="23" width="440" height="64" rx="10" class="card"/>
+<text x="320" y="48" class="strong">열 가지 잘못된 견해</text>
+<text x="320" y="70" class="strong">micchā diṭṭhi</text>
+<path d="M178 88 V168" class="line" marker-end="url(#arrow)"/>
+<rect x="54" y="111" width="252" height="30" rx="5" class="bg"/><text x="180" y="132">이 견해에서 행위가 생긴다</text>
+<path d="M462 168 V88" class="line" marker-end="url(#arrow)"/>
+<rect x="336" y="111" width="252" height="30" rx="5" class="bg"/><text x="462" y="132">거듭할수록 확신이 강해진다</text>
+<rect x="100" y="169" width="440" height="64" rx="10" class="card"/>
+<text x="320" y="195" class="strong">마음·말·몸으로 짓는</text>
+<text x="320" y="217" class="strong">열 가지 akusala kamma</text>
+</svg>

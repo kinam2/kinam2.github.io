@@ -2,7 +2,7 @@
 title: Itivuttaka 해제
 list_title: Itivuttaka 해제
 date: '2026-11-13'
-last_modified_at: '2026-11-14'
+last_modified_at: '2026-12-15'
 file_id: NS-Iti
 note: Itivuttaka 해제
 section: sutta
@@ -28,13 +28,11 @@ source_title: SuttaCentral
 render_with_liquid: false
 ---
 
-# Itivuttaka 해제
-
 이 글은 Itivuttaka의 112경 가운데 읽거나 번역·해설할 경을 고르려는 독자를 위한 해제다. 모음이 네 묶음(nipāta)과 열한 품(vagga)으로 어떻게 짜여 있는지(§1), 각 경의 산문과 게송이 무엇을 말하는지(§2), 모든 경에 되풀이되는 정형구(§3)와 경 사이에서 원문으로 확인되는 틀·게송의 대응(§4), PD 자료가 이 모음의 경을 실제로 인용한 자리와 기존 경전해설들에 걸친 물음(§5)을 한 노트에 모았다. 한 경을 깊이 읽으려면 §2에서 그 경의 행을 찾아 원문 주소와 수록 해설로 넘어간다.
 
-이 글의 서술은 다섯 종류이며 문장에서 구별한다. 원문에서 확인한 짜임(편제·정형구·끝 표기)에는 구절 위치를 붙인다. 경의 내용 안내와 경 사이의 비교는 작성자가 원문을 읽고 정리한 것이다. 수록된 경전해설로 가는 연결은 그 해설의 판단을 옮기지 않고 위치만 가리킨다. PD 자료의 설명은 `file_id §번호`로 귀속하고, 작성자의 판단은 그 자리에서 밝힌다. 이 글의 정리·비교는 `NS-Iti §4`처럼 이 글의 단락으로 인용한다. 그러나 경의 내용을 근거로 삼을 때는 이 글의 안내가 아니라 경 자체를 `Iti 44:3.3`처럼 구절 번호로 인용하고, PD의 설명이나 개별 해설의 내용은 각 원자료와 위치를 밝혀 인용한다. 내용 안내는 그 경의 번역이나 해설을 대신하지 않는다.
+이 글의 서술은 다섯 종류이며 문장에서 구별한다. 원문에서 확인한 짜임(편제·정형구·끝 표기)에는 구절 위치를 붙인다. 경의 내용 안내와 경 사이의 비교는 작성자가 원문을 읽고 정리한 것이다. 수록된 경전해설로 가는 연결은 그 해설의 판단을 옮기지 않고 위치만 가리킨다. PD 자료의 설명은 `file_id §번호`로 귀속하고, 작성자의 판단은 그 자리에서 밝힌다. 이 글의 정리·비교는 `Itivuttaka 해제 §4`처럼 이 글의 단락으로 인용한다. 그러나 경의 내용을 근거로 삼을 때는 이 글의 안내가 아니라 경 자체를 `Iti 44:3.3`처럼 구절 번호로 인용하고, PD의 설명이나 개별 해설의 내용은 각 원자료와 위치를 밝혀 인용한다. 내용 안내는 그 경의 번역이나 해설을 대신하지 않는다.
 
-사용한 원문은 SuttaCentral의 Mahāsaṅgīti 판본(`pli/ms`) 112경 전체다. 모든 경의 산문과 게송을 읽고 개관을 썼으며, 다른 담당이 모든 행을 원문과 대조했다. 다른 판본과 변이 자료, 주석서는 대조하지 않았다. 이 글은 Itivuttaka의 전승과 편찬의 역사를 연구하거나 판단하지 않으며, 모음 끝의 편찬 서술(Iti 112:17.1–17.4)도 원문의 말로만 소개한다. 경의 배열이나 같은 문구의 반복에서 수행 순서·성취 단계·편집 의도를 끌어내지 않는다. PD 자료는 경 번호로 찾은 범위에서 아홉 경의 해당 문단을 읽어 실었으며, 찾지 못한 경에 PD의 설명이 없다는 뜻은 아니다(출처·확인 안내).
+사용한 원문은 SuttaCentral의 Mahāsaṅgīti 판본(`pli/ms`) 112경 전체다. 모든 경의 산문과 게송을 읽고 개관을 썼으며, 다른 담당이 모든 행을 원문과 대조했다. 다른 판본과 변이 자료, 주석서는 대조하지 않았다. 이 글은 Itivuttaka의 전승과 편찬의 역사를 연구하거나 판단하지 않으며, 모음 끝의 편찬 서술(Iti 112:17.1–17.4)도 원문의 말로만 소개한다. 경의 배열이나 같은 문구의 반복에서 수행 순서·성취 단계·편집 의도를 끌어내지 않는다. PD 자료는 경 번호로 찾은 범위에서 아홉 경의 해당 문단을 읽어 실었으며, 찾지 못한 경에 PD의 설명이 없다는 뜻은 아니다.
 
 ## §1. 모음의 편제
 
@@ -60,7 +58,7 @@ render_with_liquid: false
 | Iti 11–20 | Ekakanipāta · Dutiyavagga | `Dutiyo vaggo.`(Iti 20:6.3) | 없음 |
 | Iti 21–27 | Ekakanipāta · Tatiyavagga | `Tatiyo vaggo.`(Iti 27:11.3), `Ekakanipāto niṭṭhito.`(13.5) | 일곱 경과 앞의 스무 경을 합쳐 `sattavīsatisaṅgahāti`(13.1–13.4) |
 | Iti 28–37 | Dukanipāta · Paṭhamavagga | `Paṭhamo vaggo.`(Iti 37:5.3) | `te dasāti`(6.4) |
-| Iti 38–49 | Dukanipāta · Dutiyavagga | `Dutiyo vaggo.`(Iti 49:8.3), `Dukanipāto niṭṭhito.`(10.7) | 두 품을 함께 세어 `bāvīsati`(10.6) |
+| Iti 38–49 | Dukanipāta · Dutiyavagga | `Dutiyo vaggo.`(Iti 49:8.3), `Dukanipāto niṭṭhito.`(10.7) | 첫 품 `te dasa`(9.4), 두 품을 함께 세어 `bāvīsati`(10.6) |
 | Iti 50–59 | Tikanipāta · Paṭhamavagga | `Paṭhamo vaggo.`(Iti 59:4.3) | 없음 |
 | Iti 60–69 | Tikanipāta · Dutiyavagga | `Dutiyo vaggo.`(Iti 69:5.3) | 없음 |
 | Iti 70–79 | Tikanipāta · Tatiyavagga | `Tatiyo vaggo.`(Iti 79:6.3) | `te dasāti`(7.4) |
@@ -94,32 +92,33 @@ render_with_liquid: false
 
 | 경 | Pāli 경명 | 내용 안내 | 해설·PD |
 |---|---|---|---|
-| [Iti 1](https://suttacentral.net/iti1/pli/ms) | Lobhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 lobha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 lobha로 luddha한 존재들이 duggati로 가고, vipassī들은 그 lobha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[NS-Iti1_Lobha Sutta – lobha 경]] |
-| [Iti 2](https://suttacentral.net/iti2/pli/ms) | Dosasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 dosa를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 dosa로 duṭṭha한 존재들이 duggati로 가고, vipassī들은 그 dosa를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[NS-Iti2_Dosa Sutta – dosa 경]] |
-| [Iti 3](https://suttacentral.net/iti3/pli/ms) | Mohasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 moha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 moha로 mūḷha한 존재들이 duggati로 가고, vipassī들은 그 moha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[NS-Iti3_Moha Sutta – moha 경]] |
-| [Iti 4](https://suttacentral.net/iti4/pli/ms) | Kodhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 kodha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 kodha로 kuddha한 존재들이 duggati로 가고, vipassī들은 그 kodha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[NS-Iti4_Kodha Sutta – kodha 경]] |
-| [Iti 5](https://suttacentral.net/iti5/pli/ms) | Makkhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 makkha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 makkha로 makkhāse인 존재들이 duggati로 가고, vipassī들은 그 makkha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[NS-Iti5_Makkha Sutta – makkha 경]] |
-| [Iti 6](https://suttacentral.net/iti6/pli/ms) | Mānasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 māna를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 māna로 matta한 존재들이 duggati로 가고, vipassī들은 그 māna를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[NS-Iti6_Māna Sutta – māna 경]] |
-| [Iti 7](https://suttacentral.net/iti7/pli/ms) | Sabbapariññāsutta | `〔남은 질문〕` 산문은 대구로, sabba를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, sabba를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 긍정 쪽만 말한다. sabba를 모든 면에서 알아(ñatvā) 모든 것에 rajjati하지 않는 자가 sabbapariññā이며 모든 dukkha를 넘어섰다고 한다. | [[NS-Iti7_Sabbapariññā Sutta – sabba의 pariññā 경]] |
-| [Iti 8](https://suttacentral.net/iti8/pli/ms) | Mānapariññāsutta | `〔남은 질문〕` 산문은 대구로, māna를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, māna를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송의 첫 수는 māna를 지니고 mānagantha를 지닌 채 bhava를 즐기며 māna를 parijānāti하지 않는 이 사람들(pajā)이 punabbhava로 올 자들이라고 하고, 둘째 수는 māna를 pajahati하고 mānasaṅkhaya에서 vimutta한 자들, mānagantha를 이긴 그들이 모든 dukkha를 넘어섰다고 한다. | [[NS-Iti8_Mānapariññā Sutta – māna의 pariññā 경]] |
-| [Iti 9](https://suttacentral.net/iti9/pli/ms) | Lobhapariññāsutta | `〔남은 질문〕` 산문은 대구로, lobha를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, lobha를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 lobha로 luddha한 존재들이 duggati로 가고, vipassī들은 그 lobha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[NS-Iti9_Lobhapariññā Sutta – lobha의 pariññā 경]] |
-| [Iti 10](https://suttacentral.net/iti10/pli/ms) | Dosapariññāsutta | `〔남은 질문〕` 산문은 대구로, dosa를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, dosa를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 dosa로 duṭṭha한 존재들이 duggati로 가고, vipassī들은 그 dosa를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[NS-Iti10_Dosapariññā Sutta – dosa의 pariññā 경]] |
+| [Iti 1](https://suttacentral.net/iti1/pli/ms) | Lobhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 lobha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 lobha로 luddha한 존재들이 duggati로 가고, vipassī들은 그 lobha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[Iti 1 해설 — Lobha Sutta – lobha 경]] |
+| [Iti 2](https://suttacentral.net/iti2/pli/ms) | Dosasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 dosa를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 dosa로 duṭṭha한 존재들이 duggati로 가고, vipassī들은 그 dosa를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[Iti 2 해설 — Dosa Sutta – dosa 경]] |
+| [Iti 3](https://suttacentral.net/iti3/pli/ms) | Mohasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 moha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 moha로 mūḷha한 존재들이 duggati로 가고, vipassī들은 그 moha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[Iti 3 해설 — Moha Sutta – moha 경]] |
+| [Iti 4](https://suttacentral.net/iti4/pli/ms) | Kodhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 kodha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 kodha로 kuddha한 존재들이 duggati로 가고, vipassī들은 그 kodha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[Iti 4 해설 — Kodha Sutta – kodha 경]] |
+| [Iti 5](https://suttacentral.net/iti5/pli/ms) | Makkhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 makkha를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 makkha로 makkhāse인 존재들이 duggati로 가고, vipassī들은 그 makkha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[Iti 5 해설 — Makkha Sutta – makkha 경]] |
+| [Iti 6](https://suttacentral.net/iti6/pli/ms) | Mānasutta | `〔남은 질문〕` 산문에서 Bhagavā는 bhikkhu들에게 한 가지 dhamma인 māna를 pajahati하라고 명하고, 이와 나란히 자신이 그들에게 anāgāmitā의 보증인(pāṭibhogo)이라고 말한다. 게송은 māna로 matta한 존재들이 duggati로 가고, vipassī들은 그 māna를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. | [[Iti 6 해설 — Māna Sutta – māna 경]] |
+| [Iti 7](https://suttacentral.net/iti7/pli/ms) | Sabbapariññāsutta | `〔남은 질문〕` 산문은 대구로, sabba를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, sabba를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 긍정 쪽만 말한다. sabba를 모든 면에서 알아(ñatvā) 모든 것에 rajjati하지 않는 자가 sabbapariññā이며 모든 dukkha를 넘어섰다고 한다. | [[Iti 7 해설 — Sabbapariññā Sutta – sabba의 pariññā 경]] |
+| [Iti 8](https://suttacentral.net/iti8/pli/ms) | Mānapariññāsutta | `〔남은 질문〕` 산문은 대구로, māna를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, māna를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송의 첫 수는 māna를 지니고 mānagantha를 지닌 채 bhava를 즐기며 māna를 parijānāti하지 않는 이 사람들(pajā)이 punabbhava로 올 자들이라고 하고, 둘째 수는 māna를 pajahati하고 mānasaṅkhaya에서 vimutta한 자들, mānagantha를 이긴 그들이 모든 dukkha를 넘어섰다고 한다. | [[Iti 8 해설 — Mānapariññā Sutta – māna의 pariññā 경]] |
+| [Iti 9](https://suttacentral.net/iti9/pli/ms) | Lobhapariññāsutta | `〔남은 질문〕` 산문은 대구로, lobha를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, lobha를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 lobha로 luddha한 존재들이 duggati로 가고, vipassī들은 그 lobha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[Iti 9 해설 — Lobhapariññā Sutta – lobha의 pariññā 경]] |
+| [Iti 10](https://suttacentral.net/iti10/pli/ms) | Dosapariññāsutta | `〔남은 질문〕` 산문은 대구로, dosa를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, dosa를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 dosa로 duṭṭha한 존재들이 duggati로 가고, vipassī들은 그 dosa를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[Iti 10 해설 — Dosapariññā Sutta – dosa의 pariññā 경]] |
 
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. `〔남은 질문〕`은 아래에 적은 낱말의 범위·형태와 PD 대응에 관한 유보를 가리킨다. 각 행의 핵심 안내는 원문에서 확인했다.
 
-- **Iti 1–6, 9–10:** 게송의 `imaṁ lokaṁ`(iti1:3.6 등)이 가리키는 범위와, 산문의 `anāgāmitā`(iti1:2.2·2.5 등)와 PD 단계 설명의 관계는 정하지 않았다. 게송의 `sammadaññāya`(iti1:3.3 등)는 원문 꼴로 두었고 형태 분석·사전형과 교리 대응을 정하지 않았다. 이를 정하면 행의 낱말보다 §§4–5의 설명이 달라진다.
+- **Iti 1–6, 9–10:** 게송의 `imaṁ lokaṁ`(iti1:3.6 등)이 가리키는 범위와, Iti 1–6 산문의 `anāgāmitā`(iti1:2.2·2.5 등)와 PD 단계 설명의 관계는 정하지 않았다. 게송의 `sammadaññāya`(iti1:3.3 등)는 원문 꼴로 두었고 형태 분석·사전형과 교리 대응을 정하지 않았다. 이를 정하면 행의 낱말보다 §§4–5의 설명이 달라진다.
 - **Iti 1–6:** 산문은 명령(`pajahatha`)과 Bhagavā의 1인칭 보증 진술(`ahaṁ vo pāṭibhogo anāgāmitāya`)을 접속사 없이 나란히 둔다. 행도 조건문으로 잇지 않았다.
-- **Iti 7–10:** `appajahaṁ`·`pajahaṁ`(iti7:2.1–2.2 등)의 목적어가 주제어인지 `citta`인지 원문에 드러나지 않아 행에 목적어를 적지 않았다. Iti 7 게송의 `sabbatthesu`(iti7:3.2)는 sabba+atthesu로 읽었고, `sabba`·`sabbapariññā`(iti7:3.3)의 범위와 교리 대응은 정하지 않았다.
-- **Iti 10:** 맺음(iti10:4.2) 뒤에 품의 끝 표기 `Pāṭibhogavaggo paṭhamo`(iti10:4.3)와 uddāna(iti10:5.0–5.4)가 있다. 표제 구절(iti1–10:0.3)은 `Paṭhamavagga`다. uddāna는 Iti 1·9 자리를 `rāga`로 부르나 두 경 본문의 낱말은 `lobha`다. 이 단계에서는 명칭을 통일하거나 §§1·3을 고치지 않았다.
+- **Iti 7–10:** `appajahaṁ`·`pajahaṁ`(iti7:2.1–2.2 등)의 목적어가 주제어인지 `citta`인지 원문에 드러나지 않아 개관에서 `citta`는 virājeti에만 붙여 적었다. Iti 7–13의 개별 번역은 버림의 목적어를 `[그것을]`로 보충한다. 두 대구만으로 네 가지 각각이 따로 필요조건이라고 단정할 수는 없다. Iti 7 게송의 `sabbatthesu`(iti7:3.2)는 sabba+atthesu로 읽었고, `sabba`(iti7:3.1)·`sabbapariññā`(iti7:3.3)의 범위와 교리 대응은 정하지 않았다.
+- **Iti 2·5·7:** Iti 2·5 해설은 게송 3.1의 `duṭṭhāse`·`makkhāse`를 각각 잠정 번역으로 둔다. Iti 7 해설은 3.1·3.3의 번역을 잠정으로 두며, 3.1 `sabbaṁ sabbato`를 ‘sabba를 sabba로 알고서’로 옮긴다. 이 개관은 같은 해설의 번역 주해가 열어 둔 다른 읽기인 ‘sabba를 모든 면에서’를 따랐다.
+- **Iti 10:** 맺음(iti10:4.2) 뒤에 품의 끝 표기 `Pāṭibhogavaggo paṭhamo`(iti10:4.3)와 uddāna(iti10:5.0–5.4)가 있다. 표제 구절(iti1–10:0.3)은 `Paṭhamavagga`다. uddāna는 Iti 1·9 자리를 `rāga`로 부르나 두 경 본문의 낱말은 `lobha`다. Iti 10 해설은 이 uddāna의 번역을 잠정으로 둔다.
 
 #### Ekakanipāta Dutiyavagga (Iti 11–20)
 
 | 경 | Pāli 경명 | 내용 안내 | 해설·PD |
 |---|---|---|---|
-| [Iti 11](https://suttacentral.net/iti11/pli/ms) | Mohapariññāsutta | `〔남은 질문〕` 산문은 대구로, moha를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, moha를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 moha로 mūḷha한 존재들이 duggati로 가고, vipassī들은 그 moha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[NS-Iti11_Mohapariññā Sutta – moha의 pariññā 경]] |
-| [Iti 12](https://suttacentral.net/iti12/pli/ms) | Kodhapariññāsutta | `〔남은 질문〕` 산문은 대구로, kodha를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, kodha를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 kodha로 kuddha한 존재들이 duggati로 가고, vipassī들은 그 kodha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[NS-Iti12_Kodhapariññā Sutta – kodha의 pariññā 경]] |
-| [Iti 13](https://suttacentral.net/iti13/pli/ms) | Makkhapariññāsutta | `〔남은 질문〕` 산문은 대구로, makkha를 abhijānāti하지 않고 parijānāti하지 않으며 거기서(tattha) citta를 virājeti하지 않고 pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, makkha를 abhijānāti하고 parijānāti하며 citta를 virājeti하고 pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 makkha로 makkhāse인 존재들이 duggati로 가고, vipassī들은 그 makkha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[NS-Iti13_Makkhapariññā Sutta – makkha의 pariññā 경]] |
-| [Iti 14](https://suttacentral.net/iti14/pli/ms) | Avijjānīvaraṇasutta | `〔남은 질문〕` 산문에서 Bhagavā는 그것에 덮인(nivutā) 사람들(pajā)이 오랫동안 sandhāvati하고 saṁsarati하는 다른 nīvaraṇa 하나도 avijjānīvaraṇa처럼은 보지 않는다고 말하고, avijjānīvaraṇa에 덮인 사람들이 오랫동안 sandhāvati하고 saṁsarati한다고 말한다. 게송 첫 수는 moha에 가려진(āvutā) 이들처럼 그렇게 덮여 사람들이 밤낮 saṁsarati하는 다른 dhamma 하나는 없다고 한다. 둘째 수는 moha를 pajahati하고 tamokhandha를 부순 자들은 다시 saṁsarati하지 않으며 그들에게는 그 원인(hetu)이 없다고 한다. | [[NS-Iti14_Avijjānīvaraṇa Sutta – avijjā의 nīvaraṇa 경]] |
+| [Iti 11](https://suttacentral.net/iti11/pli/ms) | Mohapariññāsutta | `〔남은 질문〕` 산문은 대구로, moha를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, moha를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 moha로 mūḷha한 존재들이 duggati로 가고, vipassī들은 그 moha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[Iti 11 해설 — Mohapariññā Sutta – moha의 pariññā 경]] |
+| [Iti 12](https://suttacentral.net/iti12/pli/ms) | Kodhapariññāsutta | `〔남은 질문〕` 산문은 대구로, kodha를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, kodha를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 kodha로 kuddha한 존재들이 duggati로 가고, vipassī들은 그 kodha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[Iti 12 해설 — Kodhapariññā Sutta – kodha의 pariññā 경]] |
+| [Iti 13](https://suttacentral.net/iti13/pli/ms) | Makkhapariññāsutta | `〔남은 질문〕` 산문은 대구로, makkha를 abhijānāti하지 않고 parijānāti하지 않고, 거기서(tattha) citta를 virājeti하지 않으며, pajahati하지 않는 [자]는 dukkhakkhaya에 [이를] 수 없는 자(abhabbo)이고, makkha를 abhijānāti하고 parijānāti하고, 거기서 citta를 virājeti하며, pajahati하는 [자]는 [이를] 수 있는 자(bhabbo)라고 말한다. 게송은 makkha로 makkhāse인 존재들이 duggati로 가고, vipassī들은 그 makkha를 sammadaññāya pajahati하며, pajahati한 뒤 ‘이 세계’(imaṁ lokaṁ)로 결코 다시 오지 않는다고 말한다. 산문의 abhabbo·bhabbo 대구는 게송에 없다. | [[Iti 13 해설 — Makkhapariññā Sutta – makkha의 pariññā 경]] |
+| [Iti 14](https://suttacentral.net/iti14/pli/ms) | Avijjānīvaraṇasutta | `〔남은 질문〕` 산문에서 Bhagavā는 그것에 덮인(nivutā) 사람들(pajā)이 오랫동안 sandhāvati하고 saṁsarati하는 다른 nīvaraṇa 하나도 avijjānīvaraṇa처럼은 보지 않는다고 말하고, avijjānīvaraṇa에 덮인 사람들이 오랫동안 sandhāvati하고 saṁsarati한다고 말한다. 게송 첫 수는 moha에 가려진(āvutā) 이들처럼 그렇게 덮여 사람들이 밤낮 saṁsarati하는 다른 dhamma 하나는 없다고 한다. 둘째 수는 moha를 pajahati하고 tamokhandha를 부순 자들은 다시 saṁsarati하지 않으며 그들에게는 그 원인(hetu)이 없다고 한다. | [[Iti 14 해설 — Avijjānīvaraṇa Sutta – avijjā의 nīvaraṇa 경]] |
 | [Iti 15](https://suttacentral.net/iti15/pli/ms) | Taṇhāsaṁyojanasutta | `〔남은 질문〕` 산문에서 Bhagavā는 그것에 묶인(saṁyuttā) 존재들이 오랫동안 sandhāvati하고 saṁsarati하는 다른 saṁyojana 하나도 taṇhāsaṁyojana처럼은 보지 않는다고 말하고, taṇhāsaṁyojana에 묶인 존재들이 오랫동안 sandhāvati하고 saṁsarati한다고 말한다. 게송 첫 수는 taṇhā를 짝으로 한 사람(taṇhādutiyo puriso)이 긴 세월 saṁsarati하며 itthabhāva와 aññathābhāva의 saṁsāra를 넘어서지 않는다고 한다. 둘째 수는 이 위험(ādīnava)과 taṇhā가 dukkha의 sambhava임을 알고(ñatvā), vītataṇha이고 anādāna이며 sato인 bhikkhu의 유행함을 원망형(paribbaje)으로 말한다. | |
 | [Iti 16](https://suttacentral.net/iti16/pli/ms) | Paṭhamasekhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 아직 appattamānasa로 위없는 yogakkhema를 바라며 지내는 sekha bhikkhu에게, 안의 요소(ajjhattikaṁ aṅgaṁ)로 삼을 때 yoniso manasikāra만큼 큰 도움이 되는 다른 요소 하나도 보지 않는다고 말한다. 이어 yoniso manasi karoti하는 bhikkhu는 akusala를 pajahati하고 kusala를 bhāveti한다고 말한다. 게송은 yonisomanasikāra가 sekha bhikkhu의 dhamma이고 uttamattha에 이르는 데 그만큼 도움이 되는 다른 것은 없으며, yoniso 애쓰는(padahaṁ) bhikkhu가 dukkha의 khaya에 이름을 원망형(pāpuṇe)으로 말한다. | |
 | [Iti 17](https://suttacentral.net/iti17/pli/ms) | Dutiyasekhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 아직 appattamānasa로 위없는 yogakkhema를 바라며 지내는 sekha bhikkhu에게, 밖의 요소(bāhiraṁ aṅgaṁ)로 삼을 때 kalyāṇamittatā만큼 큰 도움이 되는 다른 요소 하나도 보지 않는다고 말한다. 이어 kalyāṇamitta인 bhikkhu는 akusala를 pajahati하고 kusala를 bhāveti한다고 말한다. 게송은 kalyāṇamitta이고 공손하고(sappatisso) 존중하며(sagāravo) 벗들의 말을 행하는, sampajāno이고 patissato인 bhikkhu가 차례로(anupubbena) 모든 saṁyojana의 khaya에 이름을 원망형(pāpuṇe)으로 말한다. | |
@@ -129,8 +128,8 @@ render_with_liquid: false
 
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. `〔남은 질문〕`은 아래의 낱말·형태·관계에 한정되며, 각 행의 핵심 안내는 원문에서 확인했다.
 
-- **Iti 11–13:** `imaṁ lokaṁ`(3.6)의 범위, `sammadaññāya`(3.3)의 형태 분석·교리 대응, `appajahaṁ`(2.1)의 목적어는 Paṭhamavagga 덧붙임과 같이 정하지 않았다.
-- **Iti 14:** 산문의 낱말은 `avijjā`(2.1–2.2), 게송의 낱말은 `moha`(3.4·4.1)다. 둘의 관계는 정하지 않았다. 게송 3.1–3.4의 `yena`·`yathā` 짜임은 산문의 비교 구문에 맞추어 읽었다.
+- **Iti 11–13:** `imaṁ lokaṁ`(3.6)의 범위, `sammadaññāya`(3.3)의 형태 분석·교리 대응, `appajahaṁ`(2.1)의 목적어는 Paṭhamavagga 덧붙임과 같이 정하지 않았다. Iti 13 해설은 3.1 `makkhāse`의 번역을 잠정으로 둔다.
+- **Iti 14:** 산문의 낱말은 `avijjā`(2.1–2.2), 게송의 낱말은 `moha`(3.4·4.1)다. 둘의 관계는 정하지 않았다. 게송 3.1–3.4의 `yena`·`yathā` 짜임은 산문의 비교 구문에 맞추어 읽었다. Iti 14 해설은 무엇과 무엇을 견주는지 확정하지 않고 이 네 행의 번역을 잠정으로 둔다.
 - **Iti 15·16·17:** 게송의 `paribbaje`(iti15:4.4)·`pāpuṇe`(iti16:3.6, iti17:3.5)는 원망형이다. 행에는 ‘원망형으로 말한다’고만 적어 권고·가능·추정 중 하나로 확정하지 않았다. 어느 쪽이든 동작과 주체는 같아 핵심 내용의 판단에는 영향이 없고, 낱말의 법만 남은 질문이다.
 - **Iti 16·17:** `appattamānasa`(2.1)와 `patissato`(iti17:3.4)는 형태·뜻을 확정하지 않아 원문 꼴로 두었다.
 - **Iti 20:** 끝 표기는 `Dutiyo vaggo`(iti20:6.3), 표제 구절은 `Dutiyavagga`(0.3)다. uddāna(iti20:7.0–7.4)는 Iti 14 자리를 `vijjā`로 부르나 본문 경명과 낱말은 `avijjā`다. Iti 20 산문 2.2의 `yathābhataṁ nikkhitto`는 ‘가져다 놓은 듯’으로 옮겼고 비유의 대상을 정하지 않았다. 명칭은 통일하지 않았다.
@@ -144,7 +143,7 @@ render_with_liquid: false
 | [Iti 23](https://suttacentral.net/iti23/pli/ms) | Ubhayatthasutta | 산문에서 Bhagavā는 bhāveti되고 bahulīkaroti된 한 가지 dhamma가 두 attha, 곧 diṭṭhadhammika attha와 samparāyika attha를 함께 얻어(samadhigayha) 머문다고 말하고, 그것이 kusala dhamma들에서의 appamāda라고 밝힌 뒤 같은 말을 되풀이한다. 게송은 paṇḍita들이 puññakiriyā에서 appamāda를 칭찬하고 appamatta한 paṇḍita가 두 attha를 얻는다(adhigaṇhāti)고 하며, 지금 여기의 attha와 samparāyika attha, 그 attha의 abhisamaya로 dhīra가 paṇḍita라 불린다고 말한다. | |
 | [Iti 24](https://suttacentral.net/iti24/pli/ms) | Aṭṭhipuñjasutta | `〔남은 질문〕` 산문에서 Bhagavā는 한 kappa 동안 sandhāvati하고 saṁsarati하는 한 사람의 뼈가 Vepulla 산만큼 큰 더미가 될 것(siyā)이라고 말하되, 모으는 이가 있고 모은 것이 사라지지 않는다면이라는 두 조건을 붙인다. 게송은 이 말을 mahesī의 말로 되받고 그 산이 Magadha의 Giribbaja, Gijjhakūṭa 북쪽의 큰 Vepulla라고 밝힌다. 이어 산문에 없는 내용을 더한다. ariyasacca들, 곧 dukkha, dukkha의 samuppāda, dukkha의 atikkama, dukkha의 upasama로 가는 ariya aṭṭhaṅgika magga를 sammappaññā로 passati할 때(yato), 그 사람은 많아야 일곱 번(sattakkhattuṁ paramaṁ) sandhāvati한 뒤 모든 saṁyojana의 khaya로 dukkha의 끝을 내는 자가 된다고 한다. | |
 | [Iti 25](https://suttacentral.net/iti25/pli/ms) | Musāvādasutta | `〔남은 질문〕` 산문에서 Bhagavā는 한 가지 dhamma에 대해 atīta한 사람에게는 하지 않을 pāpakamma가 조금이라도 있다고 자신은 말하지 않는다고 하고, 그 한 가지가 sampajānamusāvāda라고 밝힌다. 게송은 한 가지 dhamma에 대해 atīta한 사람을 musāvādī, paraloka를 내던진(vitiṇṇaparaloka) 자로 부르며, 그에게는 하지 않을 pāpa가 없다고 말한다. 게송이 그를 musāvādī라 부르므로 여기서 atīta는 sampajānamusāvāda를 극복했다는 뜻이 아니라 그 일로 어긴 쪽을 가리킨다. | |
-| [Iti 26](https://suttacentral.net/iti26/pli/ms) | Dānasutta | `〔남은 질문〕` 산문은 가정과 실제를 맞세운다. 존재들이 dāna·saṁvibhāga의 vipāka를 Bhagavā가 아는 것처럼 안다면 주지 않고 먹지 않을 것이고 macchera의 때가 그들의 citta를 사로잡아 머물지 않을 것이며, 받을 이(paṭiggāhakā)가 있다면 마지막 한 입, 마지막 한 덩이도 나누지 않고 먹지 않을 것이라고 한다. 그러나 존재들이 그렇게 알지 않기 때문에 주지 않고 먹으며 macchera의 때가 citta를 사로잡아 머문다고 말한다. 게송은 존재들이 mahesī의 말대로 saṁvibhāga의 vipāka가 얼마나 mahapphala인지 안다면 macchera의 때를 없애고 vippasanna한 cetas로 때맞춰, 준 것이 mahapphala인 ariya들에게 줄 것(dajjuṁ)이라고 한다. 이어 dakkhiṇeyya들에게 음식을 dakkhiṇā로 준(annañca datvā bahuno) 이들은 인간 상태에서 여기서 죽어 sagga로 가고, 거기서 kāma를 바라는 대로 기뻐하며 macchera 없는 이들로서 saṁvibhāga의 vipāka를 누린다고 말한다. | |
+| [Iti 26](https://suttacentral.net/iti26/pli/ms) | Dānasutta | `〔남은 질문〕` 산문은 가정과 실제를 맞세운다. 존재들이 dāna·saṁvibhāga의 vipāka를 Bhagavā가 아는 것처럼 안다면 주지 않고 먹지 않을 것이고 macchera의 때가 그들의 citta를 사로잡아 머물지 않을 것이며, 받을 이(paṭiggāhakā)가 있다면 마지막 한 입, 마지막 한 덩이도 나누지 않고 먹지 않을 것이라고 한다. 그러나 존재들이 그렇게 알지 않기 때문에 주지 않고 먹으며 macchera의 때가 citta를 사로잡아 머문다고 말한다. 게송은 존재들이 mahesī의 말대로 saṁvibhāga의 vipāka가 얼마나 mahapphala인지 안다면 macchera의 때를 없애고 vippasanna한 cetas로 때맞춰, 준 것이 mahapphala인 ariya들에게 줄 것(dajjuṁ)이라고 한다. 이어 dakkhiṇeyya들에게 음식을 dakkhiṇā로 준(annañca datvā bahuno) 이들은 인간 상태에서 여기서 죽어 sagga로 가고, 거기서 kāma를 바라는 이들(kāmakāmino)로서 기뻐하며 macchera 없는 이들로서 saṁvibhāga의 vipāka를 누린다고 말한다. | |
 | [Iti 27](https://suttacentral.net/iti27/pli/ms) | Mettābhāvanāsutta | `〔남은 질문〕` 산문에서 Bhagavā는 opadhika한 puññakiriyavatthu는 무엇이든 모두 mettā cetovimutti의 16분의 1에도 값하지 않으며(nāgghanti), mettā cetovimutti가 그것들을 넘어서(adhiggahetvā) 빛나고 타오르고 밝게 비친다고 말한다. 이 말을 세 비유 뒤에 각각 되풀이한다. 별들의 빛이 달빛의 16분의 1에도 값하지 않고 달빛이 넘어서 빛나는 것, 우기 마지막 달 가을에 구름 걷힌 하늘로 떠오르는 해가 허공의 어둠을 몰아내며 빛나는 것, 밤의 새벽녘에 osadhitārakā가 빛나는 것이다. 게송은 다섯 수다. appamāṇa한 mettā를 bhāveti하는 paṭissata한 자, upadhi의 khaya를 passati하는 자에게 saṁyojana들이 엷어진다고 한다. 한 생명에게라도 aduṭṭhacitta로 mettāyati한다면 그로써 kusala가 되고, 모든 생명을 마음으로 연민하는 ariya는 많은 puñña를 짓는다고 한다. 땅을 정복하고 assamedha 등의 제사를 지낸 rājisayo도 잘 bhāveti된 mettā citta의 16분의 1에도 이르지 않는다(nānubhavanti)고 하며, 모든 별 무리가 달빛에 그러하듯이라고 덧붙인다. 끝으로 죽이지도 죽이게 하지도 않고 ‘na jināti na jāpaye’이며 모든 존재에게 mettā의 몫을 가진 자에게는 누구와도 vera가 없다고 말한다. | |
 
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. `〔남은 질문〕`은 아래의 한정된 낱말·형태·관계에 관한 것이며 핵심 안내의 미해소는 없다.
@@ -208,10 +207,10 @@ render_with_liquid: false
 - **Iti 40:** 맺음 뒤에 `Paṭhamabhāṇavāro`(6.3)가 있다. 게송 4.1 `yato`는 ‘…인 데서’로 옮겼고, 시간·원인·장소 가운데 어느 쪽인지 정하지 않았다.
 - **Iti 41:** `hāsapañña`(5.3)는 원문 꼴로 두었다.
 - **Iti 44:** 산문이 두 nibbānadhātu를 무엇으로 정의하는지는 원문의 말만 옮겼다. saupādisesā는 rāga·dosa·moha의 khaya(3.4–3.5), anupādisesā는 ‘sīti bhavissanti’(4.3–4.4)다. 게송의 diṭṭhadhammika/samparāyika 구별을 산문의 ‘idheva’(4.3)와 어떻게 맞출지, `upādi`의 범위, `etadaññāya`(6.1)의 형태는 정하지 않았다. 개관은 원문을 따르고, PD의 설명은 [[#§5A. 본문을 확인한 PD 인용|§5]]에 구별해 두었다.
-- **Iti 45·46·47:** 결실 정형구(2.2–2.3)는 세 경에서 같다. `anirākatajjhāna`·`brūhetāro suññāgārānaṁ`(45:2.1), `sikkhānisaṁsa`·`satādhipateyya`·`apahānadhamma`(46), `kālavipassī`·`ekodibhūta`(47)는 원문 꼴로 두었다. 원망형(vihareyya·vihane·bhajetha·phuse)의 법은 정하지 않았다.
+- **Iti 45·46·47:** 2.2 앞부분에서 지내는 방식을 경마다 달리 들고, 2.2 끝의 `dvinnaṁ phalānaṁ`부터 2.3까지는 세 경이 같다. `anirākatajjhāna`·`brūhetāro suññāgārānaṁ`(45:2.1), `sikkhānisaṁsa`·`satādhipateyya`·`apahānadhamma`(46), `kālavipassī`·`ekodibhūta`(47)는 원문 꼴로 두었다. 원망형(vihareyya·vihane·bhajetha·phuse)의 법은 정하지 않았다.
 - **Iti 48:** 게송의 두 부류(abhūtavādī, katvā na karomi)가 산문의 두 사람과 어떻게 대응하는지는 정하지 않았다.
 - **Iti 49:** `olīyati`·`atidhāvati`는 원문 꼴로 두었다. 산문 4.2의 `vibhava`(abhinandati의 대상)와 게송 7.3의 `bhūtassa vibhavā`가 같은 낱말이라는 점과 둘의 관계는 정하지 않았다. `yathābhūte vimuccanti`(6.3)의 짜임도 정하지 않았다.
-- **Iti 49 끝 표기:** `Dutiyo vaggo`(8.3), uddāna(9.0–10.6), `Dukanipāto niṭṭhito`(10.7)가 있다. uddāna는 Dukanipāta의 두 품을 함께 세어 ‘bāvīsati’(스물둘)라 하며, 이는 §1의 경 수 10+12와 맞는다. 명칭은 통일하지 않았다.
+- **Iti 49 끝 표기:** `Dutiyo vaggo`(8.3), uddāna(9.0–10.6), `Dukanipāto niṭṭhito`(10.7)가 있다. 9.1–9.4는 첫 품을 다시 간추리며 Iti 37:6.1–6.4와 낱말이 다르다. 10.1–10.6은 둘째 품을 들고 두 품을 함께 세어 ‘bāvīsati’(스물둘)라 하며, 이는 §1의 경 수 10+12와 맞는다. 명칭은 통일하지 않았다.
 
 ### §2C. Tikanipāta (Iti 50–99)
 
@@ -224,7 +223,7 @@ render_with_liquid: false
 | [Iti 50](https://suttacentral.net/iti50/pli/ms) | Mūlasutta | `〔남은 질문〕` 산문에서 Bhagavā는 세 akusalamūla, 곧 lobha·dosa·moha를 든다. 게송은 lobha·dosa·moha가 자기에게서 생겨나(attasambhūtā) pāpacetasa인 사람을 해친다(hiṁsanti)고 하며, 이를 samphala가 tacasāra를 [해치는] 것에 견준다(tacasāraṁva samphalaṁ). | |
 | [Iti 51](https://suttacentral.net/iti51/pli/ms) | Dhātusutta | `〔남은 질문〕` 산문에서 Bhagavā는 세 dhātu, 곧 rūpadhātu·arūpadhātu·nirodhadhātu를 든다. 게송은 rūpadhātu를 parijānāti하고(pariññāya) āruppa들에 머물지 않으며(asaṇṭhitā) nirodha에서 vimuccati하는 이들이 maccu를 버리는 사람들(maccuhāyino)이라고 한다. 이어 몸으로(kāyena) nirūpadhi인 amata dhātu에 닿고(phusayitvā) upadhi의 paṭinissagga를 sacchikaroti한(sacchikatvā) anāsava인 sammāsambuddha가 슬픔 없고 티끌 없는 pada를 가르친다(deseti)고 말한다. | |
 | [Iti 52](https://suttacentral.net/iti52/pli/ms) | Paṭhamavedanāsutta | 산문에서 Bhagavā는 세 vedanā, 곧 sukha·dukkha·adukkhamasukha vedanā를 든다. 게송은 samāhita·sampajāna·sata인 buddha의 sāvaka가 vedanā들과 vedanā들의 sambhava, 그것들이 nirujjhati하는 곳, khaya로 가는 magga를 pajānāti한다고 하고, vedanā들의 khaya로 bhikkhu는 nicchāta하고 parinibbuta하다고 말한다. | |
-| [Iti 53](https://suttacentral.net/iti53/pli/ms) | Dutiyavedanāsutta | `〔남은 질문〕` 산문에서 Bhagavā는 세 vedanā를 들고, sukha vedanā는 dukkha로, dukkha vedanā는 salla로, adukkhamasukha vedanā는 anicca로 보아야 한다(daṭṭhabbā)고 말한다. bhikkhu에게 셋이 각각 그렇게 보였을 때(yato … diṭṭhā hoti) 그를 ‘ariya이고 sammaddasa이며, taṇhā를 끊었고(acchecchi) saṁyojana를 vivattayi했으며, sammā mānābhisamaya로(mānābhisamayā) dukkha의 끝을 냈다(antamakāsi)’고 부른다고 한다. 게송은 sukha를 dukkha로, dukkha를 salla로, santa한 adukkhamasukha를 anicca로 본(adda·addakkhi·adakkhi) 이, 그 bhikkhu가 sammaddasa라고 하고 거기서 vimuccati함을 yato로 잇는다. abhiññāvosita하고 santa한 그 muni는 yoga를 넘어선 자(yogātiga)라고 말한다. | [[#§5A. 본문을 확인한 PD 인용\|§5]] |
+| [Iti 53](https://suttacentral.net/iti53/pli/ms) | Dutiyavedanāsutta | `〔남은 질문〕` 산문에서 Bhagavā는 세 vedanā를 들고, sukha vedanā는 dukkha로, dukkha vedanā는 salla로, adukkhamasukha vedanā는 anicca로 보아야 한다(daṭṭhabbā)고 말한다. bhikkhu에게 셋이 각각 그렇게 보였을 때(yato … diṭṭhā hoti) 그를 ‘ariya이고 sammaddasa이며, taṇhā를 끊었고(acchecchi) saṁyojana를 vivattayi했으며, sammā mānābhisamaya로(mānābhisamayā) dukkha의 끝을 냈다(antamakāsi)’고 부른다고 한다. 게송은 sukha를 dukkha로, dukkha를 salla로, `Adukkhamasukhaṁ santaṁ`(3.3)을 anicca로 본(adda·addakkhi·adakkhi) 이, 그 bhikkhu가 sammaddasa라고 하고 거기서 vimuccati함을 yato로 잇는다. abhiññāvosita하고 santa한 그 muni는 yoga를 넘어선 자(yogātiga)라고 말한다. | [[#§5A. 본문을 확인한 PD 인용\|§5]] |
 | [Iti 54](https://suttacentral.net/iti54/pli/ms) | Paṭhamaesanāsutta | 산문에서 Bhagavā는 세 esanā, 곧 kāmesanā·bhavesanā·brahmacariyesanā를 든다. 게송은 samāhita·sampajāna·sata인 buddha의 sāvaka가 esanā들과 esanā들의 sambhava, 그것들이 nirujjhati하는 곳, khaya로 가는 magga를 pajānāti한다고 하고, esanā들의 khaya로 bhikkhu는 nicchāta하고 parinibbuta하다고 말한다. | |
 | [Iti 55](https://suttacentral.net/iti55/pli/ms) | Dutiyaesanāsutta | `〔남은 질문〕` 산문에서 Bhagavā는 세 esanā, 곧 kāmesanā·bhavesanā·brahmacariyesanā를 든다. 게송은 세 esanā를 다시 들고 ‘iti saccaparāmāso, diṭṭhiṭṭhānā samussayā’로 잇는다. 모든 rāga에서 viratta하고 taṇhā의 khaya로 vimutta한 이에게는 esanā들이 paṭinissaṭṭha되었고 diṭṭhiṭṭhāna들이 samūhata되었다고 하며, esanā들의 khaya로 bhikkhu는 nirāsa하고 akathaṅkathī라고 말한다. | |
 | [Iti 56](https://suttacentral.net/iti56/pli/ms) | Paṭhamaāsavasutta | 산문에서 Bhagavā는 세 āsava, 곧 kāmāsava·bhavāsava·avijjāsava를 든다. 게송은 samāhita·sampajāna·sata인 buddha의 sāvaka가 āsava들과 āsava들의 sambhava, 그것들이 nirujjhati하는 곳, khaya로 가는 magga를 pajānāti한다고 하고, āsava들의 khaya로 bhikkhu는 nicchāta하고 parinibbuta하다고 말한다. | |
@@ -266,7 +265,7 @@ render_with_liquid: false
 - **Iti 63:** 게송은 산문의 세 addhā를 이름으로 들지 않고 `akkheyya`를 쓴다. 둘의 관계는 정하지 않았다. 3.x의 주어는 복수 sattā, 4.2 `na maññati`는 단수이며 주어가 원문에 없다. 4.3–4.4 `phuṭṭho vimokkho manasā, santipadamanuttaraṁ`은 문법 관계가 정해지지 않아 원문을 그대로 두었다. `akkheyya`·`akkhātar`·`saṅkhāya sevī`·`saṅkhyā`는 원문 꼴이다.
 - **Iti 64·65:** 산문 틀이 같다. 게송은 3.2·3.4가 같고, 3.1·3.3의 katvā/hitvā, 4.1–4.4의 kusala/akusala, duppañña/sappañña, niraya/sagga가 다르다. 65 게송도 duccarita를 들며 sucarita는 이름으로 들지 않는다. `dosasaṁhita`의 dosa는 원문 꼴로 두었다. 64:4.4는 Iti 30:4.4·32:3.6과 같은 행이다.
 - **Iti 66·67:** 산문 틀이 같다. 게송은 `āhu`(3인칭 복수, 주어 없음)로 맺으며, 66:3.4는 Iti 68:3.6과 같은 행이다. `sabbappahāyin`·`ninhātapāpaka`는 원문 꼴이다.
-- **Iti 68:** 산문은 moha, 게송은 avijjā를 쓰고, 산문은 pahīna, 게송은 virājita를 쓴다. 게송 3.2는 Iti 57:3.2와 같은 행이다. `yathākāmakaraṇīyo`는 가능 표현이 아니라 ‘원하는 대로 할 대상’으로 두었다. `tathāgataṁ`·`buddhaṁ`은 판본대로 소문자이며, 누구를 가리키는지는 정하지 않았다. `bhāvitattaññatara`·`brahmabhūta`는 원문 꼴이다.
+- **Iti 68:** 산문은 moha, 게송은 avijjā를 쓰고, 산문은 pahīna, 게송은 virājita를 쓴다. 게송 3.2는 Iti 57:3.2와 같은 행이다. `yathākāmakaraṇīyo`는 가능 표현이 아니라 ‘원하는 대로 할 대상’으로 두었다. 판본에는 `tathāgataṁ`과 행 첫머리의 `Buddhaṁ`이 쓰이며, 누구를 가리키는지는 정하지 않았다. `bhāvitattaññatara`·`brahmabhūta`는 원문 꼴이다.
 - **Iti 69:** 게송 3.1과 3.2는 Iti 68과 같은 말이다. 3.2는 판본의 첫 글자 대문자 `Avijjā`만 다르다. 산문에는 bhikkhu·bhikkhunī가 있고 게송에는 없다. `gaha`·`rakkhasa`·`saṅga`·`atthaṅgata`·`pamāṇa`·`amohayi`는 원문 꼴로 두었다. 4.4 `brūmi`의 화자는 Iti 38·46과 같이 정하지 않았다.
 - **Iti 69 끝 표기:** `Dutiyo vaggo`(5.3)와 uddāna(6.0–6.4)가 있다. uddāna는 puñña·cakkhu·indriya·addhā·carita 둘·soci·muno·rāga 둘로 열 경을 세며 §1의 경 수와 맞는다. `soci`·`muno` 등의 꼴은 원문대로 두었다.
 
@@ -287,7 +286,7 @@ render_with_liquid: false
 
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. 남은 질문은 아래의 한정된 낱말·형태·관계이며 핵심 안내의 미해소는 없다.
 
-- **Iti 70·71:** 산문의 ‘나는 보았다’ 진술(2.1–2.2)은 3.2–3.3과 4.1–4.2에서 따옴표만 다르고 글자까지 같게 되풀이된다. 3.1·3.4는 두 경에서 같다. 두 경은 duccarita/sucarita, upavādaka/anupavādaka, micchā/sammā, apāya·duggati·vinipāta·niraya/sugati·sagga 세계로 대구를 이룬다. 70:6.1 `appassutāpuññakaro`는 71:6.1 `bahussuto puññakaro`와 견주어 appassuta + apuññakara로 읽었다. 70:6.3–6.4는 Iti 64:4.3–4.4와, 71:6.3–6.4는 Iti 65:4.3–4.4와 같은 행이다. upapanna는 과거분사로 두었다.
+- **Iti 70·71:** 산문의 ‘나는 보았다’ 진술(2.1–2.2)은 3.2–3.3과 4.1–4.2에서 되풀이된다. 2.1에는 여는 따옴표가 있고 4.2는 `upapannā”ti.`로 끝난다. 3.1·3.4는 두 경에서 같다. 두 경은 duccarita/sucarita, upavādaka/anupavādaka, micchā/sammā, apāya·duggati·vinipāta·niraya/sugati·sagga 세계로 대구를 이룬다. 70:6.1 `appassutāpuññakaro`는 71:6.1 `bahussuto puññakaro`와 견주어 appassuta + apuññakara로 읽었다. 70:6.3–6.4는 Iti 64:4.3–4.4와, 71:6.3–6.4는 Iti 65:4.3–4.4와 같은 행이다. upapanna는 과거분사로 두었다.
 - **Iti 72:** 게송 4.1–4.4는 Iti 53:4.1–4.4와 글자까지 같다. `yato`의 뜻은 Iti 53과 같이 정하지 않았다. 3.4 `phusaṁ`은 현재분사로 읽었다.
 - **Iti 73:** 게송 4.3–4.4는 Iti 51:3.3–3.4와 같고, 5.2–5.6은 Iti 51:4.2–4.6과 같다. 4.1–4.2(`Ye ca rūpe pariññāya, arūpesu asaṇṭhitā`)는 Iti 51:3.1–3.2(`Rūpadhātuṁ pariññāya, āruppesu asaṇṭhitā`)와 다르고, 5.1은 `amatadhātuṁ`, Iti 51:4.1은 `amataṁ dhātuṁ`이다. 산문 `arūpā`의 범위는 정하지 않았다.
 - **Iti 74:** 셋의 차이는 부모와 아들 각각의 saraṇa·삼감·sīla 여부의 조합이다. 산문은 넷째 조합(부모와 아들 모두 그러하지 않음)을 다루지 않는다. 게송 7.1 `Ete kho puttā`가 세 부류 가운데 어느 것을 가리키는지, `virocare`의 법은 정하지 않았다. `kulagandhana`·`vadaññū`는 원문 꼴이다.
@@ -316,7 +315,7 @@ render_with_liquid: false
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. 남은 질문은 아래의 한정된 낱말·형태·관계이며 핵심 안내의 미해소는 없다.
 
 - **Iti 80:** `anavaññatti`·`parānuddayatā`·`amacca`·`puttapasu`·`vivāha`·`saṁharāni`는 원문 꼴로 두었다. 게송 첫 연의 세 묘사(anavaññatti, lābha·sakkāra, amacca들과 함께 기뻐함)가 산문의 세 vitakka와 어떻게 대응하는지는 정하지 않았다. 4.3–4.4는 Iti 79:5.3–5.4와 글자까지 같다. 가능 표현은 원문 `bhabbo`에만 썼다.
-- **Iti 81:** 산문 6.1–8.1은 2.1–4.1과 따옴표만 다르다. 5.1–5.2는 Iti 70:3.1·3.4와 같은 틀이나, 5.1 끝 부호, 5.2 머리의 사본 표기 `(…)`, `me`의 유무, `tamevāhaṁ`/`tadevāhaṁ`이 다르다. `(…)`는 사본 그대로이며 생략 범위는 확인하지 않았다. `sātatika`·`sukhumadiṭṭhivipassaka`는 원문 꼴이다.
+- **Iti 81:** 산문 6.1–8.1은 2.1–4.1을 되풀이한다. 2.1에는 여는 따옴표가 있고 8.1은 `upapannā”ti.`로 끝난다. 5.1–5.2는 Iti 70:3.1·3.4와 같은 틀이나, 5.1 끝 부호, 5.2 머리의 사본 표기 `(…)`, `me`의 유무, `tamevāhaṁ`/`tadevāhaṁ`이 다르다. `(…)`는 사본 그대로이며 생략 범위는 확인하지 않았다. `sātatika`·`sukhumadiṭṭhivipassaka`는 원문 꼴이다.
 - **Iti 82:** `sattannaṁ bodhipakkhiyānaṁ dhammānaṁ`(3.1)은 원문 꼴로 두고 일곱 항목을 풀지 않았다. 세 devasadda는 세 때(pabbajjā를 향한 ceteti, bhāvanā 몰두, 지금 여기서의 sacchikiriyā)와 세 말(ceteti, saṅgāmeti, vijitasaṅgāmo … ajjhāvasati)로 대응한다. `saṅgāmasīsa`(4.2)는 뜻을 확인하지 않아 원문 꼴로 두었다. `abhiññā sacchikatvā upasampajja`·`vītasārada`·`anāvara`·`pattamānasa`는 원문 꼴이다. 게송 7.3–7.4의 짜임은 정하지 않았다.
 - **Iti 83:** 산문의 세 말(gaccha·labha·bhavāhi)과 bhikkhu의 물음·Bhagavā의 답은 세 낱말(sugatigamana·suladdhalābha·suppatiṭṭhita)마다 대응한다. 이를 단계나 다른 목록으로 바꾸지 않았다. 게송 14.1–14.4에는 정동사가 없어 법을 정하지 않았다. 16.1–16.4는 몸·말·마음의 kusala에 각각 다른 말(16.2 `bahuṁ`, 16.4 `appamāṇaṁ nirūpadhiṁ`)이 붙으며, 16.2에는 동사가 없어 `[하고]`를 보충했다. 15.1–15.4는 Iti 65:3.1–3.4와 같은 틀이며 `dosasañhitaṁ`/`dosasaṁhitaṁ` 표기와 여는 따옴표만 다르다. 게송 15–17연의 인용이 어디서 끝나는지는 판본의 따옴표(17.4)를 따랐다. `opadhika`·`appamāṇa`·`asaṁhīra`는 원문 꼴이다.
 - **Iti 84:** 산문 2.1의 `uppajjamānā uppajjanti … -āya`는 세 사람이 세계에 나는 것이 그러한 이익이 된다는 서술로 두었고, 태어나려는 의도를 더하지 않았다. 산문 3.2는 2.4와 같고, 4.2는 `Sopi`로 시작한다. 산문 2.3의 tathāgata 호칭과 3.1의 arahant 수식어는 행에서 줄였다. 게송 5.2는 둘째 사람을 bhāvitatta로만 부르며 산문의 arahant 수식어를 쓰지 않는다. 7.1–7.4의 ‘이들’이 셋 가운데 누구인지는 정하지 않았다.
@@ -340,12 +339,12 @@ render_with_liquid: false
 | [Iti 96](https://suttacentral.net/iti96/pli/ms) | Kāmayogasutta | 산문에서 Bhagavā는 세 결합을 말한다. kāmayoga에 매이고 bhavayoga에 매인 이는 āgāmin이고 itthatta로 올 자(āgantā)이며, kāmayoga에서 벗어나고(visaṁyutto) bhavayoga에 매인 이는 anāgāmin이고 itthatta로 오지 않을 자(anāgantā)이며, kāmayoga에서 벗어나고 bhavayoga에서 벗어난 이는 arahant이고 khīṇāsava라고 한다. 게송은 kāmayoga와 bhavayoga 둘에 묶인 존재들이 jāti·maraṇa로 가는 자로서 saṁsāra를 간다고 하고, kāma들을 pajahati하고 āsava의 khaya에 이르지 않았으며 bhavayoga에 묶인 이들은 anāgāmin이라 불린다(vuccare)고 한다. 의심을 끊고 māna와 punabbhava가 다했으며 āsava의 khaya에 이른 이들은 세계에서 저편에 간 자(pāraṅgatā)라고 말한다. | |
 | [Iti 97](https://suttacentral.net/iti97/pli/ms) | Kalyāṇasīlasutta | 산문에서 Bhagavā는 kalyāṇasīla·kalyāṇadhamma·kalyāṇapañña인 bhikkhu가 이 dhammavinaya에서 ‘kevalin, vusitavant, uttamapurisa’라 불린다(vuccati)고 하고 셋을 정의한다. kalyāṇasīla는 sīlavant이고 pātimokkhasaṁvara로 단속하여 지내며 ācāragocara를 갖추고 아주 작은 vajja에서도 두려움을 보며 sikkhāpada들을 받아 지녀 sikkhati하는 것이다. kalyāṇadhamma는 sattannaṁ bodhipakkhiyānaṁ dhammānaṁ의 bhāvanā에 몰두하여 지내는 것이다. kalyāṇapañña는 āsava들의 khaya로 anāsava인 cetovimutti·paññāvimutti를 지금 여기서 스스로 abhiññā sacchikatvā upasampajja 지내는 것이다. 게송은 몸·말·마음에 dukkaṭa가 없는(natthi) hirīmana bhikkhu를 kalyāṇasīla라, sambodhi로 가는 일곱 dhamma가 subhāvita된 anussada bhikkhu를 kalyāṇadhamma라, 바로 여기서 자기 dukkha의 khaya를 pajānāti하는 anāsava bhikkhu를 kalyāṇapañña라 부른다(āhu)고 한다. 그 dhamma들을 갖추고 anīgha하며 의심을 끊고 온 세계에 asita인 이를 sabbapahāyin이라 부른다고 말한다. | |
 | [Iti 98](https://suttacentral.net/iti98/pli/ms) | Dānasutta | `〔남은 질문〕` 산문은 세 쌍을 같은 틀로 말한다. 두 dāna, 곧 āmisadāna와 dhammadāna 가운데 dhammadāna가 agga이고, 두 saṁvibhāga, 곧 āmisasaṁvibhāga와 dhammasaṁvibhāga 가운데 dhammasaṁvibhāga가 agga이며, 두 anuggaha, 곧 āmisānuggaha와 dhammānuggaha 가운데 dhammānuggaha가 agga라고 한다. 게송은 [그들이] 최상이고 위없다고 부르는(āhu) dāna, Bhagavā가 칭찬한(avaṇṇayi) saṁvibhāga를 두고, agga인 밭에 citta가 pasanna하고 아는(pajānaṁ) viññū 누가 때에 맞추어 yajati하지 않겠는가(ko na yajetha)라고 묻는다. 이어 말하는 이와 듣는 이 둘 다, sugata의 sāsana에 citta가 pasanna하고 appamatta한 이들에게 그 최상의 attha가 visujjhati한다고 말한다. | |
-| [Iti 99](https://suttacentral.net/iti99/pli/ms) | Tevijjasutta | `〔남은 질문〕` 산문에서 Bhagavā는 ‘나는’ dhamma에 따라(dhammena) tevijja brāhmaṇa를 paññāpeti하며, 다른 이를 lapitalāpanamatta로 [그렇게 하지] 않는다(nāññaṁ)고 하고 세 vijjā를 든다. 첫째는 bhikkhu가 여러 가지 pubbenivāsa, 곧 한 jāti부터 둘·셋·넷·다섯·열·스물·서른·마흔·쉰·백·천·십만 jāti, 여러 saṁvaṭṭakappa·vivaṭṭakappa·saṁvaṭṭavivaṭṭakappa를 ‘저기서 나는 이런 이름·가문·용모·음식·sukha·dukkha의 겪음·수명의 끝이었고, 거기서 죽어 저기에 났고 … 거기서 죽어 여기에 났다’라고 양상·내력과 함께(sākāraṁ sauddesaṁ) anussarati하는 것이다. 둘째는 청정하고 인간을 넘어선 dibba cakkhu로 존재들이 cavati하고 upapajjati하며 낮고 높고 아름답고 추하고 sugata·duggata인 것을 보고, 존재들이 yathākammūpaga임을 pajānāti하는 것이다. 곧 duccarita를 갖추고 ariya를 헐뜯으며 micchādiṭṭhika인 이들은 몸이 무너진 뒤 apāya…niraya에, sucarita를 갖추고 헐뜯지 않으며 sammādiṭṭhika인 이들은 sugati·sagga 세계에 upapajjati했다(upapannā)고 안다. 셋째는 āsava들의 khaya로 anāsava인 cetovimutti·paññāvimutti를 지금 여기서 스스로 abhiññā sacchikatvā upasampajja 지내는 것이다. 셋 각각에 대해 ‘이것이 그에게 얻어진 첫째(둘째·셋째) vijjā이며, avijjā가 부서지고 vijjā가 일어났으며 어둠이 부서지고 빛이 일어났다. appamatta·ātāpin·pahitatta로 지내는 이에게 그러하듯(yathā taṁ)’이라고 한다. 게송은 pubbenivāsa를 알고(veti) sagga와 apāya를 보며 jāti의 khaya에 이른 abhiññāvosita muni를 말하고, 이 세 vijjā로 brāhmaṇa는 tevijja이며 ‘나는’ 그를 tevijja라 말하고 다른 이를 lapitalāpana로 [그렇게 말하지] 않는다고 말한다. | [[#§5A. 본문을 확인한 PD 인용\|§5]] |
+| [Iti 99](https://suttacentral.net/iti99/pli/ms) | Tevijjasutta | `〔남은 질문〕` 산문에서 Bhagavā는 ‘나는’ dhamma에 따라(dhammena) tevijja brāhmaṇa를 paññāpeti하며, 다른 이를 lapitalāpanamatta로 [그렇게 하지] 않는다(nāññaṁ)고 하고 세 vijjā를 든다. 첫째는 bhikkhu가 여러 가지 pubbenivāsa, 곧 한 jāti부터 둘·셋·넷·다섯·열·스물·서른·마흔·쉰·백·천·십만 jāti, 여러 saṁvaṭṭakappa·vivaṭṭakappa·saṁvaṭṭavivaṭṭakappa를 ‘저기서 나는 이런 이름·가문·용모·음식·sukha·dukkha의 겪음·수명의 끝이었고, 거기서 죽어 저기에 났고 … 거기서 죽어 여기에 났다’라고 양상·내력과 함께(sākāraṁ sauddesaṁ) anussarati하는 것이다. 둘째는 청정하고 인간을 넘어선 dibba cakkhu로 존재들이 cavati하고 upapajjati하며 낮고 높고 아름답고 추하고 sugata·duggata인 것을 보고, 존재들이 yathākammūpaga임을 pajānāti하는 것이다. 곧 kāya·vacī·mano의 duccarita를 갖추고 ariya를 헐뜯으며 micchādiṭṭhika이고 micchādiṭṭhi의 kamma를 받아 지닌 이들은 몸이 무너져 죽은 뒤 apāya·duggati·vinipāta·niraya에, kāya·vacī·mano의 sucarita를 갖추고 ariya를 헐뜯지 않으며 sammādiṭṭhika이고 sammādiṭṭhi의 kamma를 받아 지닌 이들은 몸이 무너져 죽은 뒤 sugati·sagga 세계에 upapajjati했다(upapannā)고 안다. 셋째는 āsava들의 khaya로 anāsava인 cetovimutti·paññāvimutti를 지금 여기서 스스로 abhiññā sacchikatvā upasampajja 지내는 것이다. 셋 각각에 대해 ‘이것이 그에게 얻어진 첫째(둘째·셋째) vijjā이며, avijjā가 부서지고 vijjā가 일어났으며 어둠이 부서지고 빛이 일어났다. appamatta·ātāpin·pahitatta로 지내는 이에게 그러하듯(yathā taṁ)’이라고 한다. 게송은 pubbenivāsa를 알고(veti) sagga와 apāya를 보며 jāti의 khaya에 이른 abhiññāvosita muni를 말하고, 이 세 vijjā로 brāhmaṇa는 tevijja이며 ‘나는’ 그를 tevijja라 말하고 다른 이를 lapitalāpana로 [그렇게 말하지] 않는다고 말한다. | [[#§5A. 본문을 확인한 PD 인용\|§5]] |
 
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. 남은 질문은 아래의 한정된 낱말·형태·관계이며 핵심 안내의 미해소는 없다.
 
 - **Iti 90:** 2.3·3.1·4.1의 `yāvatā … tesaṁ`은 시간이나 가정이 아니라 열거한 것들 모두 가운데라는 범위로 썼다. 산문의 세 aggappasāda는 각각 ‘yāvatā … aggamakkhāyati’, ‘ye … pasannā, agge te pasannā’, ‘agge … aggo vipāko hoti’의 세 문장으로 되풀이된다. 둘째의 virāga 동의어 목록은 원문 순서대로 두었다. 게송 7.1 `dadataṁ`은 속격 복수 분사로 보아 ‘줄 때’로 썼고 조건문으로 바꾸지 않았다. 7.3–7.4의 동사는 7.2 `pavaḍḍhati`에서 `[자란다]`로 보충했다. `aggadhammasamāhita`는 원문 꼴이다.
-- **Iti 91:** 산문 2.8 `so ca hoti`는 직설법이며, 행에서도 조건으로 바꾸지 않았다. 2.9 `pharati`는 ‘구실을 하다’로 읽었다. `piṇḍolya`·`atthavasika`·`sāmaññattha`·`dubbhaga`·`paridhaṁsamāno`는 원문 꼴로 두었다. 게송 4.1–5.4는 Iti 48:4.1–5.4와 글자까지 같다. 2.8은 Iti 92:2.2와 낱말이 같고 부호만 다르다.
+- **Iti 91:** 산문 2.8 `so ca hoti`는 직설법이며, 행에서도 조건으로 바꾸지 않았다. 2.9 `pharati`는 ‘구실을 하다’로 읽었다. `piṇḍolya`·`atthavasika`·`sāmaññattha`·`dubbhaga`·`paridhaṁsamāno`는 원문 꼴로 두었다. 게송 4.1–5.4는 Iti 48:4.1–5.4와 글자까지 같다. 2.8은 Iti 92:2.2와 낱말이 같고 첫 글자의 대소문자와 문장부호가 다르다.
 - **Iti 92:** 두 쪽의 조건은 원문의 양보(`cepi … assa`, `cepi … vihareyya`)와 그에 이어지는 `so ca hoti`의 상태 서술이다. 행에서는 두 부분을 함께 한 가정으로 읽어 ‘-이면’으로 이었다. 두 쪽 모두 거리(뒤를 따름/백 yojana)와 상태(각각 아홉 가지 서술)를 함께 둔다. 5.1–5.2 `abhiññāya`·`aññāya`는 사전형을 정하지 않고 원문 꼴로 두었다. ‘나’는 산문의 화자다. 산문은 누구의 saṅghāṭi인지 밝히지 않는다. `ejā`·`aneja`·`vighātavant`는 원문 꼴이다.
 - **Iti 93·95:** 93:8.3–9.4는 95:5.3–6.4와 글자까지 같다. 93 게송의 끄는 수단(asubhasaññā·mettā·paññā)은 산문에 없다. `naruttamā`(7.2)가 6.1의 ‘이들’과 같은지는 정하지 않았다. `accaguṁ`은 과거다. 93:5.2 `tiracchānañca yoniyo`는 원어로 두었다. 93:9.2·95:6.2 `sammadaññāya`는 형태를 나누지 않고 원문 꼴로 두었다.
 - **Iti 94:** 산문 2.1은 원망형(`upaparikkheyya`·`na paritasseyya`)이고, 2.2는 그때 미래(āyatiṁ)의 발생이 없다(na hoti)는 서술이다. `bahiddhā`·`ajjhattaṁ`은 행에도 원문 꼴로 두고 두 서술을 따로 두었다. `anupādāya`·`paritassati`·`netti`·`sattasaṅga`(‘일곱’인지 ‘집착’인지)는 원문 꼴로 두었다.
@@ -365,7 +364,7 @@ render_with_liquid: false
 | 경 | Pāli 경명 | 내용 안내 | 해설·PD |
 |---|---|---|---|
 | [Iti 100](https://suttacentral.net/iti100/pli/ms) | Brāhmaṇadhammayāgasutta | `〔남은 질문〕` 산문에서 Bhagavā는 ‘나는’ yācayoga이고 늘 payatapāṇi인 brāhmaṇa이며 마지막 몸을 지닌 이(antimadehadhara), 위없는 bhisakka이자 sallakatta라고 하고, 그런 나의 아들인 너희(bhikkhu들)는 orasa이고 mukhato jātā이며 dhamma에서 나고(dhammaja) dhamma로 지어진(dhammanimmita) dhammadāyāda이며 āmisadāyāda가 아니라고 말한다. 이어 같은 틀로 네 쌍, 곧 dāna(āmisadāna·dhammadāna), saṁvibhāga(āmisasaṁvibhāga·dhammasaṁvibhāga), anuggaha(āmisānuggaha·dhammānuggaha), yāga(āmisayāga·dhammayāga)를 들고, 각 쌍의 둘 가운데 dhamma 쪽이 agga라고 한다. 게송은 dhammayāga를 yajati한(ayajī) amaccharin이고 모든 존재에게 anukampā하는(sabbabhūtānukampin) Tathāgata, 그러한 deva·인간 가운데 으뜸이며 bhava의 저편에 간(pāragu) 그를 존재들(sattā)이 예경한다(namassanti)고 말한다. | |
-| [Iti 101](https://suttacentral.net/iti101/pli/ms) | Sulabhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 적고(appa) 얻기 쉬우며(sulabha) anavajja한 넷을 든다. 옷 가운데 paṁsukūla, 음식 가운데 piṇḍiyālopa, 거처 가운데 rukkhamūla, 약 가운데 pūtimutta이며, 각각 적고 얻기 쉬우며 anavajja하다고 한다. bhikkhu가 적고 얻기 쉬우며 anavajja한 것으로 만족할 때(yato … tuṭṭho hoti) ‘나는’ 이것을 그의 sāmaññaṅga 가운데 하나라고 말한다고 한다. 게송은 anavajja하고 적고 얻기 쉬운 것으로 만족하는 이에게 거처·옷·마실 것과 음식을 두고 citta의 vighāta가 있지 않고(na … hoti) 방향(disā)이 막히지 않는다(nappaṭihaññati)고 하며, sāmañña에 수순하는(sāmaññassānulomika) 것으로 설해진(akkhātā) dhamma들이 만족하고 appamatta한 bhikkhu에게 얻어져 있다(adhiggahitā)고 말한다. | |
+| [Iti 101](https://suttacentral.net/iti101/pli/ms) | Sulabhasutta | `〔남은 질문〕` 산문에서 Bhagavā는 적고(appa) 얻기 쉬우며(sulabha) anavajja한 넷을 든다. 옷 가운데 paṁsukūla, 음식 가운데 piṇḍiyālopa, 거처 가운데 rukkhamūla, 약 가운데 pūtimutta이며, 각각 적고 얻기 쉬우며 anavajja하다고 한다. bhikkhu가 적고 얻기 쉬우며 anavajja한 것으로 만족할 때(yato … tuṭṭho hoti) ‘나는’ 이것을 그의 sāmaññaṅga 가운데 하나라고 말한다고 한다. 게송은 anavajja하고 적고 얻기 쉬운 것으로 만족하는 이에게 거처·옷·마실 것과 음식을 두고 citta의 vighāta가 있지 않고(na … hoti) `disā nappaṭihaññati`라고 하며, sāmañña에 수순하는(sāmaññassānulomika) 것으로 설해진(akkhātā) dhamma들이 만족하고 appamatta한 bhikkhu에게 `adhiggahitā`라고 말한다. | |
 | [Iti 102](https://suttacentral.net/iti102/pli/ms) | Āsavakkhayasutta | `〔남은 질문〕` 산문에서 Bhagavā는 ‘나는’ jānāti하고 passati하는 이에게 āsava들의 khaya를 말하며, jānāti하지 않고 passati하지 않는 이에게는 [말하지] 않는다(no ajānato no apassato)고 한다. 무엇을 jānāti하고 passati하는 이에게 āsava들의 khaya가 있는지 묻고, ‘이것이 dukkha’, ‘이것이 dukkhasamudaya’, ‘이것이 dukkhanirodha’, ‘이것이 dukkhanirodhagāminī paṭipadā’라고 jānāti하고 passati하는 이에게 각각 āsava들의 khaya가 있다(hoti)고 답한다. 게송은 곧은 길을 따르며 sikkhati하는 sekha에게 khaya에 대한 ñāṇa가 먼저, 그 뒤 곧바로(anantarā) aññā가 [있고], 그 뒤 aññāvimutta한 이에게 ‘saṁyojana들이 다했다’는 위없는 vimuttiñāṇa, 곧 khaya에 대한 ñāṇa가 일어난다(uppajjati)고 한다. 이어 모든 gantha에서 풀려남인 이 nibbāna는 kusīta한 이, 알지 못하는(avijānatā) bāla가 이를 것이 아니다(na … adhigantabbaṁ)라고 말한다. | [[#§5A. 본문을 확인한 PD 인용\|§5]] |
 | [Iti 103](https://suttacentral.net/iti103/pli/ms) | Samaṇabrāhmaṇasutta | 산문은 대구로, ‘이것이 dukkha’·‘이것이 dukkhasamudaya’·‘이것이 dukkhanirodha’·‘이것이 dukkhanirodhagāminī paṭipadā’라고 yathābhūtaṁ pajānāti하지 않는 samaṇa나 brāhmaṇa는 ‘나에게’ samaṇa들 가운데 samaṇa로, brāhmaṇa들 가운데 brāhmaṇa로 여겨지지 않고(na … sammatā), 그들은 sāmaññattha나 brahmaññattha를 지금 여기서 스스로 abhiññā sacchikatvā upasampajja 지내지 않는다고 말한다. 그 넷을 yathābhūtaṁ pajānāti하는 이들은 ‘나에게’ 그렇게 여겨지며 sāmaññattha와 brahmaññattha를 그렇게 지낸다고 한다. 게송은 dukkha와 그 sambhava, dukkha가 모두 남김없이 소멸하는(uparujjhati) 곳을 pajānāti하지 않고 dukkhūpasama로 가는 그 길을 jānāti하지 않는(na jānanti) 이들은 cetovimutti와 paññāvimutti가 결여되었고(hīnā) antakiriyā를 할 수 없으며(abhabbā) jāti·jarā로 가는 자(jātijarūpagā)라고 한다. 그 넷을 pajānāti하는 이들(길도 pajānāti)은 cetovimutti·paññāvimutti를 갖추었고 antakiriyā를 할 수 있으며(bhabbā) jāti·jarā로 가는 자가 아니라고 말한다. | |
 | [Iti 104](https://suttacentral.net/iti104/pli/ms) | Sīlasampannasutta | `〔남은 질문〕` 산문에서 Bhagavā는 sīla·samādhi·paññā·vimutti·vimuttiñāṇadassana를 갖추고(sampanna) 훈계하고(ovādaka)·알리고(viññāpaka)·보여 주고(sandassaka)·받아 지니게 하고(samādapaka)·북돋우고(samuttejaka)·기쁘게 하며(sampahaṁsaka) saddhamma를 넉넉히 설명하는(alaṁsamakkhātāro) bhikkhu들에 대해, 그들을 보는 것(dassana)·듣는 것(savana)·찾아가는 것(upasaṅkamana)·가까이 모시는 것(payirupāsana)·anussaraṇa·뒤따라 출가하는 것(anupabbajja)이 각각 많은 도움이 된다고 ‘나는’ 말한다고 한다. 그 이유로, 그런 bhikkhu들을 가까이하고 사귀고 모시는(sevato bhajato payirupāsato) 이에게 다 채워지지 않은 sīlakkhandha·samādhikkhandha·paññākkhandha·vimuttikkhandha·vimuttiñāṇadassanakkhandha도 각각 bhāvanā의 완성에 이른다(bhāvanāpāripūriṁ gacchati)고 하며, 그런 bhikkhu들은 satthar·satthavāha·raṇañjaha·tamonuda·ālokakara·obhāsakara·pajjotakara·ukkādhāra·pabhaṅkara·ariya·cakkhumant라고도 불린다고 말한다. 게송은 vijānāti하는 이들에게 이것, 곧 bhāvitatta이고 dhammajīvin인 ariya들의 [이것]이 pāmojja를 일으키는 자리(ṭhāna)라고 하고, 그들은 saddhamma를 밝히고 빛나게 하는 pabhaṅkara·ālokakaraṇa·dhīra·cakkhumant·raṇañjaha라고 한다. 이어 그들의 sāsana를 듣고 paṇḍita들이 sammadaññāya하고 jāti의 khaya를 abhijānāti하여 punabbhava에 오지 않는다(nāgacchanti)고 말한다. | |
@@ -380,9 +379,9 @@ render_with_liquid: false
 
 **덧붙임.** 이 품의 모든 행은 산문·게송 전체를 읽은 작성자의 안내이며, 다른 담당이 원문과 대조하고 수정분을 재확인했다. 남은 질문은 아래의 한정된 낱말·형태·관계이며 핵심 안내의 미해소는 없다. 아래는 작성자가 원문 꼴로 두거나 관계를 정하지 않은 곳이다.
 
-- **Iti 100:** 2.1–2.2는 1인칭 서술(`Ahamasmi`, `Tassa me`)이다. `yācayoga`·`payatapāṇi`·`bhisakka`·`sallakatta`·`orasa`·`mukhato jātā`는 원문 꼴로 두고 비유의 대응을 풀지 않았다. 3.1–5.3 세 쌍은 Iti 98:2.1–4.3과 글자까지 같고(98의 끝 `”ti`만 다르다), 6.1–6.3의 yāga 쌍이 더해졌다. 게송 7.1 `ayajī`는 과거이며, Iti 98 덧붙임과 같이 `yajati`의 뜻은 정하지 않았다. 게송에는 dāna·saṁvibhāga·anuggaha가 없다.
+- **Iti 100:** 2.1–2.2는 1인칭 서술(`Ahamasmi`, `Tassa me`)이다. `yācayoga`·`payatapāṇi`·`bhisakka`·`sallakatta`·`orasa`·`mukhato jātā`는 원문 꼴로 두고 비유의 대응을 풀지 않았다. 3.1–5.3 세 쌍은 Iti 98:2.1–4.3과 낱말이 같고(Iti 98에는 첫머리의 `“`와 끝의 `”ti`가 있다), 6.1–6.3의 yāga 쌍이 더해졌다. 게송 7.1 `ayajī`는 과거이며, Iti 98 덧붙임과 같이 `yajati`의 뜻은 정하지 않았다. 게송에는 dāna·saṁvibhāga·anuggaha가 없다.
 - **Iti 101:** 산문의 넷은 각 필수품 범주 가운데 하나씩이다. 2.8 `yato`는 ‘-할 때’로 읽었다. 게송 3.3–3.6에서 `na`가 3.5 `vighāto hoti`에 걸린다고 읽었다. 3.6 `disā nappaṭihaññati`의 주어(disā가 주어인지 처격 상당인지)와 4.3 `adhiggahitā`의 뜻은 정하지 않았다. 게송에는 약(bhesajja)이 없다.
-- **Iti 102:** 산문 2.1의 부정(`no ajānato no apassato`)은 동사가 생략되어 `[말하지]`를 보충했다. 게송 3.4 `tato aññā anantarā`는 동사가 없어 `[있고]`를 보충했다. 5.3 `na … adhigantabbaṁ`은 당위분사의 부정이며 ‘할 수 없다’로 바꾸지 않았다. `khaya`가 무엇의 khaya인지 게송은 밝히지 않는다(산문은 āsava). 5.4 `sabbaganthappamocanan`은 112:8.2 `sabbaganthappamocano`와 격만 다르다.
+- **Iti 102:** 산문 2.1의 부정(`no ajānato no apassato`)은 동사가 생략되어 `[말하지]`를 보충했다. 게송 3.4 `tato aññā anantarā`는 동사가 없어 `[있고]`를 보충했다. 5.1–5.3 `Na … adhigantabbaṁ`은 당위분사의 부정이며 ‘할 수 없다’로 바꾸지 않았다. 게송 3.3은 `khaya`의 대상을 명시하지 않는다. 4.3–4.4는 `khaye ñāṇaṁ`에 `khīṇā saṁyojanā iti`를 잇고, 산문은 āsava들의 khaya를 말한다. 5.4 `sabbaganthappamocanan”ti`는 `Nibbānaṁ`과, Iti 112:8.2 `sabbaganthappamocano`는 `Sa`와 이어진다.
 - **Iti 103:** 산문은 네 진술을 `yathābhūtaṁ (na)ppajānanti`로 되풀이한다. 게송은 넷째(길)만 4.5 `na jānanti`/6.5 `pajānanti`로 동사가 다르며, 행에 그 차이를 남겼다. 5.3·7.3의 `abhabbā`/`bhabbā`만 ‘할 수 없다/할 수 있다’로 썼다. `sammatā`·`sāmaññattha`·`brahmaññattha`는 원문 꼴이다.
 - **Iti 104:** 자격은 다섯 sampanna와 여섯 행위자 명사, `alaṁsamakkhātāro saddhammassa`다. 2.1–2.6의 여섯 관계(dassana·savana·upasaṅkamana·payirupāsana·anussaraṇa·anupabbajja)와 2.8의 세 분사(sevato·bhajato·payirupāsato)는 수가 달라 합치지 않았다. 다섯 khandha는 자격의 다섯 sampanna와 같은 순서다. 2.9의 이름은 열한 개다. 게송 3.1–3.4의 `etaṁ`과 `yadidaṁ … ariyānaṁ`(속격)의 관계는 정하지 않아 `[이것]`으로 두었다. 5.2–5.4는 Iti 93:9.2–9.4·95:6.2–6.4와 같다(5.1만 다르다). `sammadaññāya`는 앞 품과 같이 원문 꼴이다.
 - **Iti 105:** 2.6 `itibhavābhava`는 원문 꼴이다. 게송 3.1–4.4는 Iti 15:3.1–4.4와 같으나 3.4가 `saṁsaraṁ`(15는 `saṁsāraṁ`)이고, 4.2·4.4의 첫 글자 대소문자(15는 `Taṇhaṁ`·`Sato`, 105는 `taṇhaṁ`·`sato`)가 다르다. 4.3은 같다. 105의 꼴대로 3.2·3.4의 `saṁsaraṁ`을 분사로, `itthabhāvaññathābhāvaṁ`을 `nātivattati`의 목적어로 읽었다. 3.4의 차이를 오기로 정하지 않고 사본대로 읽었다. 4.4 `paribbaje`는 원망형이다.
@@ -402,7 +401,7 @@ render_with_liquid: false
 ```text
 0.1–0.4   표제     모음 이름과 경 번호 · nipāta · vagga · 경명
 1.1       도입     Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:
-2.1 이하   산문     Bhagavā의 말(따옴표 안)
+2.1 이하   산문     Bhagavā의 말(Iti 83:5.1–7.1에는 서술자의 말과 한 bhikkhu의 물음도 있다)
                    Etamatthaṁ bhagavā avoca.     산문의 끝
                    Tatthetaṁ iti vuccati:        바로 다음 구절
           게송     한 수 이상(따옴표 안)
@@ -412,7 +411,7 @@ n.2       서수     Paṭhamaṁ. · Dutiyaṁ. …
 (예외 Iti 112) 서수 14.2 → nipāta 끝 표기 14.3 → uddāna 15.0 이하. 품 끝 표기는 없다(§1)
 ```
 
-네 정형구의 원문과 현행 옮김은 다음과 같다. 옮김은 수록 해설 [[NS-Iti1_Lobha Sutta – lobha 경]]의 ‘도입’·‘산문’·‘맺음’에서 가져왔다.[^1]
+네 정형구의 원문과 현행 옮김은 다음과 같다. 옮김은 수록 해설 [[Iti 1 해설 — Lobha Sutta – lobha 경]]의 ‘도입’·‘산문’·‘맺음’에서 가져왔다.[^1]
 
 | 자리 | 원문 | 현행 옮김 | 원문에서 확인한 범위 |
 |---|---|---|---|
@@ -429,7 +428,7 @@ n.2       서수     Paṭhamaṁ. · Dutiyaṁ. …
 |---|---|---|
 | 서수 | 맺음 바로 다음(n.2) | 품 안에서 그 경의 차례. 품마다 `Paṭhamaṁ`부터 다시 센다. 가장 긴 두 품은 `Dvādasamaṁ`(Iti 49:8.2), `Terasamaṁ`(Iti 112:14.2)까지 간다 |
 | 품 끝 표기 | 품의 마지막 경, 서수 다음. Iti 112에는 없다 | `Pāṭibhogavaggo paṭhamo.`, `Dutiyo vaggo.` 등. Catukkanipāta에는 없다(§1) |
-| uddāna | 품의 마지막 경 끝, `Tassuddānaṁ`으로 시작. 대개 품 끝 표기 다음이고, Iti 27·49·99는 그 뒤 nipāta 끝 표기 앞이다. Iti 112는 nipāta 끝 표기(14.3) 다음이다(15.0) | 그 품의 경을 낱말로 간추린 게송. 경명과 다른 낱말로 부르는 곳이 있다. 예컨대 Iti 10:5.1은 Iti 1(Lobhasutta)의 자리를 `Rāga`로, Iti 20:7.2는 Iti 14(Avijjānīvaraṇasutta)의 자리를 `Vijjā`로 부른다 |
+| uddāna | 품의 마지막 경 끝, `Tassuddānaṁ`으로 시작. 대개 품 끝 표기 다음이고, Iti 27·49·99는 그 뒤 nipāta 끝 표기 앞이다. Iti 112는 nipāta 끝 표기(14.3) 다음이다(15.0) | 그 품의 경을 낱말로 간추린 게송. Iti 49는 앞 품도 함께 간추린다. 경명과 다른 낱말로 부르는 곳이 있다. 예컨대 Iti 10:5.1은 Iti 1(Lobhasutta)의 자리를 `Rāga`로, Iti 20:7.2는 Iti 14(Avijjānīvaraṇasutta)의 자리를 `Vijjā`로 부른다 |
 | nipāta 끝 표기 | 묶음의 마지막 경 | `Ekakanipāto niṭṭhito.`(Iti 27:13.5), `Dukanipāto niṭṭhito.`(Iti 49:10.7), `Tikanipāto niṭṭhito.`(Iti 99:9.5), `Catukkanipāto niṭṭhito.`(Iti 112:14.3) |
 | bhāṇavāra 표기 | 서수 다음. 품 경계가 아니다 | `Paṭhamabhāṇavāro.`(Iti 40:6.3), `Tatiyabhāṇavāraṁ.`(Iti 96:6.3) |
 | 모음의 끝 | Iti 112:16.0–17.5 | `Suttasaṅgaho`의 묶음별 수와 합계, 편찬 서술, `Itivuttakapāḷi niṭṭhitā.` |
@@ -501,23 +500,23 @@ PD의 한국어 번역 노트에서 경 번호로 찾은 아홉 경의 해당 �
 | Iti 40 | DS-35 §12 | 부분 인용 | 게송 4.1–4.4 | yato·tato·tena가 원인과 결과를 가리키는 용법의 예 |
 | Iti 44 | BD-35 §2 | 부분 인용, 구절 풀이 | 산문 3.3 | Arahant도 manāpa/amanāpa를 경험한다는 설명 |
 | Iti 44 | BD-33 §12 | 부분 인용, 경의 요약 | 두 nibbānadhātu, 산문 4.3 | 살아 있는 Arahant와 죽은 뒤의 차이, 살아 있는 Ubhatobhāgavimutta Arahant |
-| Iti 44 | TLP-46 ‘나의 추가 논평’ 2) | 경의 짜임에 대한 저자 해석 | 산문 3.1·4.1 | 살아 있는 동안의 Anupādisesa Nibbāna라는 저자 주장의 확인 |
+| Iti 44 | TLP-46 ‘나의 추가 논평’ 2) | 부분 인용, 두 물음에 대한 저자 해석 | 산문 3.1·4.1 | 살아 있는 동안의 Anupādisesa Nibbāna라는 저자 주장의 확인 |
 | Iti 53 | SI-30 §8 | 단순 연결 | 경 전체 | SN 36.5 (Daṭṭhabba Sutta)의 세 vedanā 설명에 이어 ‘비슷한 설명’으로 |
 | Iti 72 | BDA-05 §8 | 직접 설명 | 산문 2.1–2.4 | Ariya의 마음이 Nibbāna를 향해 나아감 |
 | Iti 85 | BM-16 §6 | 단순 연결 | 경 전체 | 네 anupassanā 가운데 asubhānupassanā의 참조 |
-| Iti 88 | ER-14 §1 | 부분 인용, 구절 풀이 | 게송 4.1·7.1·10.1 | jānāti와 passati의 뜻 |
+| Iti 88 | ER-14 §1 | 부분 인용, 구절 풀이 | 게송 4.1–4.2·7.1–7.2·10.1–10.2 | jānāti와 passati의 뜻 |
 | Iti 99 | MR-07 §2 | 단순 연결 | 경 전체 | 세 가지 Vedā(더 높은 앎) |
 | Iti 102 | ER-14 §5 | 부분 인용 | 산문 2.1 | 알고 보는 이에게 āsava의 khaya가 있다는 구절이 여러 경에 나온다는 예 |
 
 **Iti 20.** LD-01 §12는 산문 2.1–2.2를 인용하고, 다른 경의 예와 함께 sutta에서 citta는 Abhidhamma의 ‘인지 단위’가 아니라 일반적인 ‘마음’을 가리킨다고 설명한다.[^2] 이 문단은 Iti 20이 말하는 citta의 paduṭṭha함과 niraya의 관계(2.4–2.5)를 풀이하지 않는다.
 
-**Iti 40.** DS-35 §12는 Māluṅkyaputta에게 준 가르침의 `yato … tato … tena`를 풀이하면서 이 세 낱말이 원인과 결과를 가리키려고 되풀이해 쓰인다고 하고, 그 용법이 Iti 40 게송 4.1–4.4에서 분명하다고 한다. 그 문단은 yato를 조건·원인 쪽으로, tato와 tena를 그에 따른 이어짐과 결과로 옮긴다.[^3] 이것은 PD 저자의 읽기다. 이 글의 개관은 4.1의 `yato`를 ‘…인 데서’로 옮기고 시간·원인·장소 가운데 어느 쪽인지 정하지 않았다(§2B 덧붙임). 둘을 하나로 합치지 않는다.
+**Iti 40.** DS-35 §12는 Māluṅkyaputta에게 준 가르침의 `yato … tato … tena`를 풀이하면서 이 세 낱말이 원인과 결과를 가리키려고 되풀이해 쓰인다고 하고, 그 용법이 Iti 40 게송 4.1–4.4에서 분명하다고 한다. Māluṅkyaputta에게 준 가르침에서는 yato를 조건·원인 쪽으로, tato와 tena를 그에 따른 이어짐과 결과로 옮긴다. 다만 Iti 40의 옮김에서는 ‘많은 사악함을 만들어 내며’에 Yato를 붙였다.[^3] 이는 PD 저자의 읽기다. 사용 판본에서 `pāpaṁ pasavati`는 `Tato`로 시작하는 4.3에 있다. 이 글의 개관은 4.1의 `yato`를 ‘…인 데서’로 옮기고 시간·원인·장소 가운데 어느 쪽인지 정하지 않았다(§2B 덧붙임). 둘을 하나로 합치지 않는다.
 
 **Iti 44.** 세 문단이 이 경을 서로 다른 목적으로 든다.
 
 - BD-35 §2는 산문 3.3 `Tassa tiṭṭhanteva pañcindriyāni yesaṁ avighātattā manāpāmanāpaṁ paccanubhoti, sukhadukkhaṁ paṭisaṁvedeti`를 인용하여, Arahant도 왜곡된 saññā가 만드는 manāpa/amanāpa, 곧 좋아함/싫어함의 느낌을 경험한다고 한다. 여기의 sukhadukkha는 Arahant도 느끼는 ‘몸의 감촉’을 가리킨다고 한정한다.[^4]
 - BD-33 §12는 이 경이 살아 있는 Arahant의 마음 상태(saupādisesā)와, Arahant가 죽으면 어떤 마음 상태도 경험하도록 다시 태어나지 않는다는 것(anupādisesā)의 차이를 설명한다고 하고, 산문 4.3의 `sīti bhavissanti`를 ‘완전히 식게 될 것이다’로 옮긴다. 같은 문단 끝에서 ubhatobhāgavimutta Arahant는 살아 있는 동안에도 Anupādisesa Nibbāna를 경험할 수 있다고 덧붙인다.[^5] 그러므로 이 문단을 ‘anupādisesā는 죽은 뒤에만’이라는 설명으로 줄이지 않는다.
-- TLP-46의 ‘나의 추가 논평’ 2)는 Ubhatobhāgavimutta Arahant가 살아 있는 동안에도 Anupādisesa Nibbāna를 경험할 수 있다는 저자의 주장이 이 경에서도 확인된다고 하면서, 산문 3.1(saupādisesā의 물음)은 Paññāvimutta Arahant를, 4.1(anupādisesā의 물음)은 Ubhatobhāgavimutta Arahant를 설명한다고 대응시킨다. 두 부류의 정의는 같은 논평의 1)에 있다.[^6] 이 대응은 PD 저자의 해석이다. 원문 44에는 두 부류의 이름이 없고, 두 물음의 답은 같은 arahant 정형구(3.2·4.2)로 시작한다.
+- TLP-46의 ‘나의 추가 논평’ 2)는 Ubhatobhāgavimutta Arahant가 살아 있는 동안에도 Anupādisesa Nibbāna를 경험할 수 있다는 저자의 주장이 이 경에서도 확인된다고 하면서, 산문 3.1(saupādisesā의 물음)은 Paññāvimutta Arahant를, 4.1(anupādisesā의 물음)은 Ubhatobhāgavimutta Arahant를 설명한다고 대응시킨다. 같은 논평의 1)은 Ubhatobhāgavimutta Arahant가 nirodha samāpatti에 들어가 그 안에서 한 번에 최대 7일까지 온전한 Nibbāna를 경험할 수 있다고 한다.[^6] 이 대응은 PD 저자의 해석이다. 원문 44에는 두 부류의 이름이 없고, 두 물음의 답은 같은 arahant 정형구(3.2·4.2)로 시작한다.
 
 원문에는 시점의 물음이 남아 있다. 산문 4.3은 ‘바로 여기서’(`idheva`)와 미래형 `bhavissanti`를 함께 쓰고, 게송은 saupādisesā를 ‘여기서의 diṭṭhadhammikā’(5.3), anupādisesā를 samparāyikā(5.5)라 부른다. 산문과 게송의 시점을 어떻게 맞출지는 §2B 덧붙임에 남은 질문으로 두었다. 위 PD 문단들은 이 경에 대한 PD 저자의 설명이며, 이 글은 그 설명으로 원문의 물음을 지우지 않는다. BD-33 §12의 사후 설명과 TLP-46의 살아 있는 동안의 설명이 같은 경을 어떤 관계로 읽는지도 이 글은 판단하지 않는다.
 
@@ -527,7 +526,7 @@ PD의 한국어 번역 노트에서 경 번호로 찾은 아홉 경의 해당 �
 
 | | 원문(Iti 72:2.1–2.4) | BDA-05 §8의 설명 |
 |---|---|---|
-| 셋 | `tisso … nissaraṇiyā dhātuyo` | 벗어나야 할 세 loka. ‘dhātuyo’라 불리며 kāma dhātu, rūpa dhātu, arūpa dhātu다 |
+| 셋 | `Tisso … nissaraṇiyā dhātuyo` | 벗어나야 할 세 loka. ‘dhātuyo’라 불리며 kāma dhātu, rūpa dhātu, arūpa dhātu다 |
 | 첫째 | `Kāmānametaṁ nissaraṇaṁ yadidaṁ nekkhammaṁ` | kāma dhātu에서 벗어남은 감각적 즐거움을 버림을 통해서다 |
 | 둘째 | `rūpānametaṁ nissaraṇaṁ yadidaṁ āruppaṁ` | (sappaṭigha rūpa인) 어떤 rūpa에 대한 애착이든 버림이 rūpa dhātu에서 벗어남이다 |
 | 셋째 | `yaṁ kho pana kiñci bhūtaṁ saṅkhataṁ paṭiccasamuppannaṁ nirodho tassa nissaraṇaṁ` | Nibbāna(소멸)는 Paṭicca Samuppāda를 통해 일어날 수 있는 모든 것(dhammā·appaṭigha rūpa 포함)에서 벗어남이다 |
@@ -536,42 +535,30 @@ PD의 한국어 번역 노트에서 경 번호로 찾은 아홉 경의 해당 �
 
 **Iti 85.** BM-16 §6은 네 anupassanā를 들면서 asubhānupassanā의 참조로 대괄호 안에 Iti 85를 연결한다. 같은 연결이 영문 본문에도 있다.[^9] 이 문단은 Iti 85의 산문이나 게송을 풀이하지 않는다.
 
-**Iti 88.** ER-14 §1은 이 경이 jānato와 passato의 중요한 뜻을 설명한다고 하며, jānāti는 ‘어느 정도 듣고 이해했음’을, passati는 가르침을 이해함으로써 ‘온전한 이해’를 갖추는 것을 뜻한다고 풀이한다. 그 예로 게송 4.1·7.1·10.1의 `… atthaṁ na jānāti, … dhammaṁ na passati`를 lobha·dosa·moha 각각에 대해 인용한다.[^10] 같은 글 §2는 Snp 4.12 (Cūḷabyūha Sutta) 등을 들어 jānato가 먼저 일어나고 더 나아감에 따라 passato가 온다고 정리한다. 같은 문단은 jānāti가 때로는 세속적인 뜻으로도 쓰인다고 밝힌다.[^11] §2는 Iti 88을 다시 들지 않으므로, 이 차례의 정리는 더 깊은 이해(passato)를 말하는 문맥에서의 저자 설명이며 두 낱말의 모든 용법에 적용되는 것이 아니다. 원문 88은 luddha·duṭṭha·mūḷha인 이가 알지 못하고 보지 못한다고 부정형으로 말할 뿐, 두 앎의 차례를 말하지 않는다.
+**Iti 88.** ER-14 §1은 이 경이 jānato와 passato의 중요한 뜻을 설명한다고 하며, jānāti는 ‘어느 정도 듣고 이해했음’을, passati는 가르침을 이해함으로써 ‘온전한 이해’를 갖추는 것을 뜻한다고 풀이한다. ER-14의 표지 4.1·7.1·10.1은 각 인용의 시작을 가리킨다. §1은 게송 4.1–4.2·7.1–7.2·10.1–10.2의 `… atthaṁ na jānāti, … dhammaṁ na passati`를 lobha·dosa·moha 각각에 대해 인용한다.[^10] 같은 글 §2는 Snp 4.12 (Cūḷabyūha Sutta) 등을 들어 jānato가 먼저 일어나고 더 나아감에 따라 passato가 온다고 정리한다. 같은 문단은 더 깊은 이해에 Vipassanā가 필요하다고 하며, jānāti가 때로는 세속적인 뜻으로도 쓰인다고 밝힌다.[^11] §2는 Iti 88을 다시 들지 않는다. 이 글에서는 저자가 정리한 차례를 Iti 88의 두 부정 진술에 그대로 적용하거나 두 낱말의 모든 용법으로 넓히지 않는다. 원문 88은 luddha·duṭṭha·mūḷha인 이가 알지 못하고 보지 못한다고 부정형으로 말할 뿐, 두 앎의 차례를 말하지 않는다.
 
-**Iti 99.** MR-07 §2는 Buddha Dhamma에 세 가지 Vedā(더 높은 앎)만 있다고 하며 pubbenivāsānussati ñāṇa·sattānaṁ cutūpapāte ñāṇa·āsavānaṁ khaye ñāṇa를 들고, 그 세 유형이 Iti 99에서 논의된다고 연결한다.[^12] 원문 99는 세 앎을 `paṭhamā vijjā`·`dutiyā vijjā`·`tatiyā vijjā`(3.3·4.2·5.2)라 부르고, 그 내용을 pubbenivāsa를 anussarati함(3.2), dibba cakkhu로 존재들이 죽고 다시 태어남을 봄(4.1), āsava들의 khaya로 anāsava cetovimutti·paññāvimutti를 실현해 지냄(5.1)으로 서술한다. MR-07의 ñāṇa 이름은 저자의 용어이며 원문의 낱말과 같지 않다.
+**Iti 99.** MR-07 §2는 Buddha Dhamma에 세 가지 Vedā(더 높은 앎)만 있다고 하며 pubbenivāsānussati ñāṇa·sattānaṁ cutūpapāte ñāṇa·āsavānaṁ khaye ñāṇa를 들고, 그 세 유형이 Iti 99에서 논의된다고 연결한다.[^12] 원문 99는 세 앎을 `paṭhamā vijjā`·`dutiyā vijjā`·`tatiyā vijjā`(3.3·4.2·5.2)라 부르고, 그 내용을 pubbenivāsa를 anussarati함(3.2), dibba cakkhu로 존재들이 죽고 다시 태어남을 봄(4.1), āsava들의 khaya로 anāsava cetovimutti·paññāvimutti를 실현해 지냄(5.1)으로 서술한다. MR-07은 세 ñāṇa의 이름을 든 뒤 DN 33 (Saṅgīti Sutta)을 참조로 연결한다. 이 이름들은 Iti 99의 표현과 다르다. DN 33은 직접 확인하지 않았다.
 
-**Iti 102.** ER-14 §5는 참된 가르침을 배우는 것(jānato)으로 성스러운 길에 들어서고, 그것이 온전한 이해(passato)로 이어지면 모든 āsava를 없애고 Arahanthood를 성취한다고 설명한다. 이어 `Jānato ahaṁ, bhikkhave, passato āsavānaṁ khayaṁ vadāmi`라는 구절이 여러 경에 나온다며 Iti 102를 첫 예로 든다.[^13] 사용 판본의 Iti 102:2.1은 `Jānatohaṁ, bhikkhave, passato āsavānaṁ khayaṁ vadāmi, no ajānato no apassato.`이다. 그 문단은 같은 경 2.3이 네 가지(`Idaṁ dukkhan`ti 등)를 알고 보는 이에게 āsava들의 khaya가 있다고 하는 부분은 풀이하지 않는다.
+**Iti 102.** ER-14 §5는 참된 가르침을 배우는 것(jānato)으로 성스러운 길에 들어서고, 그것이 온전한 이해(passato)로 이어지면 모든 āsava를 없애고 Arahanthood를 성취한다고 설명한다. 이어 `Jānato ahaṁ, bhikkhave, passato āsavānaṁ khayaṁ vadāmi`라는 구절이 여러 경에 나온다며 Iti 102를 첫 예로 든다.[^13] 사용 판본의 Iti 102:2.1은 `Jānatohaṁ, bhikkhave, passato āsavānaṁ khayaṁ vadāmi, no ajānato no apassato.`이다. ER-14 §5는 2.1 뒷부분의 부정(`no ajānato no apassato`)을 인용하지 않으며, 같은 경 2.3이 네 가지(`Idaṁ dukkhanti` 등)를 알고 보는 이에게 āsava들의 khaya가 있다고 하는 부분은 풀이하지 않는다.
 
 ### §5B. 여러 편에 걸친 물음
 
-수록된 Iti 1–14의 경전해설들은 몇 가지 물음을 여러 편에 걸쳐 남겼다. 아래 표는 그 물음이 어느 해설의 어느 단락에 있고, 그 해설이 어떤 PD 자료에 기대어 어디서 판단을 유보했는지 안내한다. ‘근거와 유보’는 해당 해설 단락을 읽고 요약한 것이다. 그 해설이 인용한 PD 문단과 경전을 이 글이 다시 확인한 것은 아니다. 각 해설의 ‘PD 근거 미확인’과 잠정 판단은 그대로 유지된다.
+수록된 Iti 1–14의 경전해설들은 몇 가지 물음을 여러 편에 걸쳐 남겼다. 아래 표는 그 물음이 어느 해설의 어느 단락에 있고, 그 해설이 어떤 PD 자료에 기대어 어디서 판단을 유보했는지 안내한다. ‘근거와 유보’는 해당 해설 단락을 읽고 요약한 것이다. 그 해설이 인용한 PD 문단과 경전을 모두 다시 확인하지는 않았다. 각 해설의 ‘PD 근거 미확인’과 잠정 판단은 그대로 유지된다.
 
 | 물음 | 걸린 경 | 다룬 해설 단락 | 그 해설이 쓴 근거와 유보 |
 |---|---|---|---|
-| 산문의 주제어를 어느 범위로 읽어야 anāgāmitā와 맞는가 | Iti 1–6의 산문, Iti 9 | NS-Iti1 §4, NS-Iti9 §§7–8 | NS-Iti1 §4는 PD 자료에서 lobha가 좁은 범위(apāyagāmī 강도)와 넓은 범위(rāga까지 이어지는 cetasika)로 쓰인다고 정리하고(DE-78·DE-79·TLP-40·TS-04), 어느 읽기도 PD 근거 미확인으로 둔다. Iti 3의 moha도 같은 약속을 받으므로 한 강도 기준으로 함께 풀 근거를 찾지 못했다고 한다. NS-Iti9 §§7–8은 같은 계열의 단계 설명에 기대어 게송의 끝 행을 근거로 넓은 범위로 읽되, 그 읽기가 `imaṁ lokaṁ`의 범위에 대한 작성자 판단에 기댄다고 밝힌다 |
-| 게송 3.6의 `imaṁ lokaṁ`은 어느 범위인가 | Iti 1–6·9–13의 게송 | NS-Iti1 §6, NS-Iti9 §8 | NS-Iti1 §6은 Anāgāmī의 kāma loka 설명(DE-78 §6)과 Arahant의 31개 영역 설명(DE-78 §7)을 나란히 둔다. NS-Iti9 §8은 여기에 AN 9.12 (Saupādisesa Sutta)의 `imaṁ lokaṁ`에 대한 TLP-35의 옮김을 더해 두 읽기로 정리한다. 두 해설 모두 PD가 이 게송을 직접 풀이한 문단을 찾지 못해 범위를 PD 근거 미확인으로 둔다 |
-| 산문의 앎(abhijānāti·parijānāti)과 버림은 어느 단계를 가리키는가 | Iti 7–13 | NS-Iti7 §§4·6, NS-Iti8 §7, NS-Iti9 §§5·8 | 세 해설 모두 PD 글마다 abhijānāti를 두는 자리가 다르다는 점을 든다. ITS-05는 Arahant 단계에서 완전해진 이해로, BD-69는 Buddha나 Arahant가 지니는 가장 높은 수준으로, BD-68은 Sotāpanna(또는 더 높은 magga phala를 지닌 이)가 갖추는 것으로 적는다. 세 해설은 어느 설명을 Iti 7–13에 적용할지 택하지 않는다. NS-Iti7 §4는 MN 1 (Mūlapariyāya Sutta)에서 수련자(sekha)에게도 `abhijānāti`가 쓰인 것을 직접 확인했다고 적는다. NS-Iti7 §6은 주제어가 sabba라는 점 등에 기대어 Iti 7을 Arahant 단계로 읽되, 그 읽기를 PD 근거 미확인으로 두고 같은 틀 전체에 넓히지 않는다. NS-Iti8 §7은 같은 틀이 Anāgāmī 단계에서 제거되는 dosa에도 쓰인다는 점을 들어 Arahant 단계로 한정할 수 있는지를 남긴다 |
-| moha와 avijjā는 어떤 관계로 쓰였는가 | Iti 3·11·14 | NS-Iti11 §3, NS-Iti14 §§1·3 | NS-Iti11 §3은 PD 글마다 둘의 관계가 놓이는 조건이 다르다고 세 갈래로 정리하고(DE-78·TLP-40·PS-31), 어느 것을 Iti 11에 적용할지 정하지 않는다. NS-Iti14 §3은 DE-78에 따라 산문의 avijjā와 게송의 moha를 같은 수준의 말로 놓지 않고, 게송의 moha가 무엇을 가리키는지 PD 근거 미확인으로 둔다. NS-Iti14 §1은 다섯 nīvaraṇa에 대한 PD 설명(TLP-12·PS-32)을 avijjānīvaraṇa에 옮겨 읽는 것을 PD 근거 미확인으로 둔다 |
-| makkha는 무엇을 뜻하는가 | Iti 5·13 | NS-Iti5 §2, NS-Iti13 §§2–3 | 두 해설 모두 BDA-01의 Snp 3.2 (Padhāna Sutta) 풀이(‘지우다’, ‘도덕을 지움’)와 BM-16의 열여섯 cittassa upakkilesa 목록 속 ‘비방’을 든다. NS-Iti5 §2는 앞의 풀이에 기대어 ‘남의 덕이나 도덕을 지워 버리는 마음의 성향’으로 이해할 수 있다고 하되 PD 근거 미확인으로 두고, BM-16의 ‘비방’에 대해서는 그 풀이 괄호의 출처가 밝혀져 있지 않다고 적는다. NS-Iti13 §2는 그것을 출처 미상의 대괄호 풀이로 다루어 PD 저자의 직접 설명으로 확인되지 않는다고 하고, 두 풀이가 가리키는 일이 다르다며 어느 쪽인지 정하지 않는다. 두 해설은 MN 7 (Vattha Sutta)의 upakkilesa 목록을 원문 구절로 견준다 |
-
-## 출처·확인 안내
-
-- **판본과 주소.** Pāli 원문은 SuttaCentral의 Mahāsaṅgīti Tipiṭaka Buddhavasse 2500(`pli/ms`)이다. 모음 주소는 https://suttacentral.net/pitaka/sutta/minor/kn/iti 이고, 각 경은 `https://suttacentral.net/iti번호/pli/ms` 꼴로 연결했다. 화면에서 확인한 것은 모음 화면, 첫 품 Iti 1–10의 목록과 그 경명·주소, Iti 1의 본문 화면이다. 나머지 111경의 개별 화면은 열지 않았고 주소는 같은 꼴로 만든 것이다. 112경 모두 본문의 존재와 내용은 SuttaCentral API와 공식 저장소로 확인했다.
-- **가져온 본문.** 공식 저장소 `suttacentral/bilara-data`의 `published` 브랜치, 커밋 `700417e0ad032545f7b7bfe9e31aaedd0b6127a5`에서 `root/pli/ms/sutta/kn/iti`의 112개 파일을 2026-11-13에 받았다. 112경, 2,961구절이며 SuttaCentral API의 같은 본문과 차이가 없다. 경 번호 1–112에 빠짐과 겹침이 없다. 변이 자료와 다른 판본(bj·sya·pts), 주석서는 대조하지 않았다.
-- **집필과 원문 대조.** 빈 골격은 Claude Sonnet 5.5 낮음, 원문 독해와 본문 집필은 Claude Opus 5.5 중간이 맡았다. GPT-6.1 Sol이 자료 준비·조율·독립 대조·수정 요청·재확인을 맡았다(2026-11-13–14). §2의 112행은 각 경의 표제부터 맺음·끝 표기까지 모든 구절을 읽고 썼으며, Sol이 모든 행을 원문과 대조하고 고친 행을 재확인했다. 이 원문 대조와 아래의 PD 내용 판정은 구별한다.
-- **참고한 기존 번역·사전.** 개관을 쓸 때 기존 번역과 사전은 쓰지 않았고, 문법 판단은 작성자의 지식에 따랐다. Iti 1–14는 행을 쓴 뒤 수록 해설의 요지·한 줄 요약과 견주었다. §3의 정형구 옮김은 수록 해설 NS-Iti1의 현행 옮김이다.
-- **짜임·구절·연결의 확인.** §§1·3·4의 편제·정형구·대응은 원문 사본의 구절을 도구로 견주어 확인했다. §5A의 PD 인용은 해당 한국어 번역 노트의 문단을 직접 읽었고, Iti 85는 영문 노트의 같은 문단도 읽었다. §5B는 수록 해설의 해당 단락을 읽고 안내했다. Sol이 도입·§1·§2의 읽는 법·§§3–5·말미·각주를 모두 검토하고 실제 원문·PD 문단·기존 해설 단락과 대조했다. 공통 설명의 수정분도 재확인했다(2026-11-14). 통합 때 112행의 번호·경명·내용이 보존됐음을 확인하고, 표의 열 수·각주·내부 연결을 기계 점검했다. 기계 점검은 의미 검증을 대신하지 않는다.
-- **PD 인용을 찾은 범위.** `Sources/2/`에서 `suttas` 속성, 본문의 경 번호·Itivuttaka 표기·원문 주소, 경명으로 찾았다. 경 번호가 확인된 것은 아홉 경이다. 이 결과는 현재 저장본에 한한 것이며 PD 전체에 다른 인용이 없다는 증명이 아니다. Iti 44는 다른 PD 문단에도 언급이 있으나 대표 문단만 실었다.
-- **PD 내용 판정: 통과(2026-11-14).** GPT-6.1 Sol이 이 노트 전체의 PD 관련 핵심 서술에 대해 실제 근거·귀속·조건·한계를 확인했다. §5A의 열 한국어 PD 자료와 BM-16 §6 영문을 읽고 인용 방식과 풀이를 대조했다. §5B는 기존 해설의 지정 단락과 대조했으며, 앎의 단계에 영향을 주는 ITS-05·BD-68·BD-69의 해당 본문과 필요한 영문도 확인했다. 원문 내용·PD 저자의 설명·작성자의 해석을 구별했고, Iti 44·72 등의 차이를 하나로 맞추지 않았다. 덧붙임과 §5의 한정된 질문은 유보한 채로 남긴다. 이 판정은 기존 열네 편의 전체 번역·해설이나 그들이 인용한 모든 근거의 재검증, PD 자체의 보편적 진실성 판정이 아니다. 2026-11-14 사용자의 계속 실행 지시에 따라 이 검증 판본의 Sources 수록을 진행했다. 내용 판정과 수록·근거 보관 상태는 구별한다.
-- **수록 확인 — 2026-11-14.** Codex가 Sources 저장·색인 등재와 Obsidian 1.15.1 읽기 보기를 확인했다. 속성·도입·편제 표·묶음 이동·개관 표·정형구/각주 표시를 관측하고, 경전해설 색인의 해제 연결이 이 수록본을 여는 것을 확인했다. 근거 파일 두 개는 사용자가 장기보관소로 옮겼으며, Codex가 저장본을 재독해 이동 전 확인값과 같음을 확인했다. 수록 실행은 판정 근거 §39, 보관·연결 확인과 종료는 [[T-067 Itivuttaka 해제 작성]]의 수록 완료 기록에 둔다.
-- **인용할 때의 한계.** ‘PD 근거 미확인’으로 표시한 해석과 잠정 번역은 표시된 확인 한계를 함께 밝혀 인용한다. 이를 확인된 PD 설명이나 확정된 경전 번역으로 인용하지 않는다. PD와 다르게 읽은 작성자의 해석은 작성자의 판단으로 인용할 수 있으나, PD 저자의 설명을 확인한 근거로 대신 쓸 수 없다. 이 글에서는 다음도 지킨다. §2의 내용 안내는 번역이 아니므로 경의 말로 인용하지 않는다. `〔남은 질문〕`이 붙은 행은 덧붙임의 유보를 함께 밝혀 인용한다. §5B의 표는 기존 해설의 판단을 안내한 것이며, 그 해설의 유보를 확정된 결론으로 옮겨 인용하지 않는다.
+| 산문의 anāgāmitā와 게송의 ‘이 세계로 다시 오지 않음’에 비추어 주제어의 범위를 어떻게 읽는가 | Iti 1–6의 산문, Iti 1·9의 같은 게송 | Iti 1 해설 §4, Iti 9 해설 §§7–8 | Iti 1 해설 §4는 PD 자료의 lobha 용례를 좁은 범위(apāyagāmī 강도)와 넓은 범위(rāga까지 이어지는 cetasika)로 나누고(DE-78·DE-79·TLP-40·TS-04), 어느 읽기도 PD 근거 미확인으로 둔다. Iti 3의 moha도 같은 약속을 받으므로 한 강도 기준으로 함께 풀 근거를 찾지 못했다고 한다. Iti 9 해설 §§7–8은 `imaṁ lokaṁ`이 적어도 kāma loka 전체를 가리킨다고 가정할 때에만 게송의 lobha를 넓은 범위로 읽는다. 이 전제와 게송에 대한 적용은 PD 근거 미확인이다 |
+| 게송 3.6의 `imaṁ lokaṁ`은 어느 범위인가 | Iti 1–6·9–13의 게송 | Iti 1 해설 §6, Iti 9 해설 §8 | Iti 1 해설 §6은 Anāgāmī의 kāma loka 설명(DE-78 §6)과 Arahant의 31개 영역 설명(DE-78 §7)을 나란히 둔다. Iti 9 해설 §8은 여기에 AN 9.12 (Saupādisesa Sutta)의 `imaṁ lokaṁ`에 대한 TLP-35 §8의 옮김을 더해 두 읽기로 정리한다. TLP-35 §7에서 rūpa rāga와 arūpa rāga까지 제거해 어느 영역에도 태어나지 않는 Anāgāmī를 든다는 점도 함께 짚는다. 두 해설 모두 PD가 이 게송을 직접 풀이한 문단을 찾지 못해 범위를 PD 근거 미확인으로 둔다 |
+| 산문의 앎(abhijānāti·parijānāti)과 버림은 어느 단계를 가리키는가 | Iti 7–13 | Iti 7 해설 §§4·6, Iti 8 해설 §7, Iti 9 해설 §§5·8 | 세 해설은 PD 글마다 abhijānāti를 두는 자리가 다르다는 점을 든다. ITS-05는 Arahant 단계에서 완전해진 이해로, BD-69는 Buddha나 Arahant가 지니는 가장 높은 수준으로, BD-68은 Sotāpanna(또는 더 높은 magga phala를 지닌 이)가 갖추는 것으로 적는다. 세 해설은 어느 설명을 Iti 7–13에 적용할지 택하지 않는다. Iti 7 해설 §4는 MN 1 (Mūlapariyāya Sutta)에서 수련자(sekha)에게도 `abhijānāti`가 쓰인 것을 직접 확인했다고 적는다. Iti 7 해설 §6은 주제어가 sabba라는 점 등에 기대어 Iti 7을 Arahant 단계로 읽되, 그 읽기를 PD 근거 미확인으로 두고 같은 틀 전체에 넓히지 않는다. Iti 8 해설 §7은 같은 틀이 Anāgāmī 단계에서 제거되는 dosa에도 쓰인다는 점을 들어 Arahant 단계로 한정할 수 있는지를 남긴다 |
+| moha와 avijjā는 어떤 관계로 쓰였는가 | Iti 3·11·14 | Iti 11 해설 §3, Iti 14 해설 §§1·3 | Iti 11 해설 §3은 PD 글마다 둘의 관계가 놓이는 조건이 다르다고 세 갈래로 정리하고(DE-78·TLP-40·PS-31), 어느 것을 Iti 11에 적용할지 정하지 않는다. Iti 14 해설 §3은 게송의 moha가 산문의 avijjā보다 짙은 상태라는 읽기(DE-78)와 같은 것을 가리키거나 avijjā까지 아우를 수 있다는 읽기(PS-31)를 나란히 둔다. 어느 쪽을 적용할지는 PD 근거 미확인이다. Iti 14 해설 §1은 다섯 nīvaraṇa에 대한 PD 설명(TLP-12·PS-32)을 avijjānīvaraṇa에 옮겨 읽는 것을 PD 근거 미확인으로 둔다 |
+| makkha는 무엇을 뜻하는가 | Iti 5·13 | Iti 5 해설 §2, Iti 13 해설 §§2–3 | 두 해설 모두 BDA-01의 Snp 3.2 (Padhāna Sutta) 풀이(‘지우다’, ‘도덕을 지움’)와 BM-16의 열여섯 cittassa upakkilesa 목록 속 ‘비방’을 든다. Iti 5 해설 §2는 사전에서 떠올린 ‘남의 덕을 깎아내림’과 BDA-01의 ‘도덕을 지움’을 구별한다. BDA-01은 남의 도덕이라고 특정하지 않으며 두 풀이를 Iti 5에서 하나로 읽을 PD 근거는 미확인이다. 두 해설 모두 BM-16 §1 대괄호의 ‘비방’을 PD 저자의 직접 풀이로 확인하지 못했다. Iti 13 해설 §2는 ‘도덕을 지움’과 ‘비방’ 중 어느 쪽인지 정하지 않는다. 두 해설은 MN 7 (Vattha Sutta)의 upakkilesa 목록을 원문 구절로 견준다 |
 
 ## 참조
 
 ### 한국어 PD 자료
 
 - [[LD-01_Citta, Mano, Viññāṇa – 마음 오염의 아홉 단계]] §12 (revised 2022-08-23, rewritten 2024-08-30)
-- [[DS-35_‘Diṭṭhe Diṭṭhamattaṁ Bhavissati’ – Saññā와의 관계]] §12 (2026-07-30 판)
+- [[DS-35_‘Diṭṭhe Diṭṭhamattaṁ Bhavissati’ – Saññā와의 관계]] §12, §12 ᴱᴺ (2026-07-30 판)
 - [[BD-33_괴로움 없는(Pabhassara) 마음 드러내기]] §12 (2025-06-27 판)
 - [[BD-35_경험되는 Assāda(감각적 즐거움)는 대부분 마음이 만든 것이다]] §2 (2026-02-21 판)
 - [[TLP-46_Kalahavivāda Sutta – 싸움과 분쟁의 기원]] ‘나의 추가 논평’ 1)–2) (2026-10-23 판)
@@ -583,24 +570,24 @@ PD의 한국어 번역 노트에서 경 번호로 찾은 아홉 경의 해당 �
 
 ### 경전해설 노트
 
-모두 2026-11-13 갱신본이다.
+처음 참조한 판본은 모두 2026-11-13 갱신본이다. 2026-12-15에 아래 단락과 §2에서 언급한 잠정 번역을 다시 확인했다.
 
-- [[NS-Iti1_Lobha Sutta – lobha 경]] 원문과 번역 iti1:1.1·2.6–2.7·4.1, §§4·6
-- [[NS-Iti5_Makkha Sutta – makkha 경]] §2
-- [[NS-Iti7_Sabbapariññā Sutta – sabba의 pariññā 경]] §§4·6
-- [[NS-Iti8_Mānapariññā Sutta – māna의 pariññā 경]] §7
-- [[NS-Iti9_Lobhapariññā Sutta – lobha의 pariññā 경]] §§5·7–8
-- [[NS-Iti11_Mohapariññā Sutta – moha의 pariññā 경]] §3
-- [[NS-Iti13_Makkhapariññā Sutta – makkha의 pariññā 경]] §§2–3
-- [[NS-Iti14_Avijjānīvaraṇa Sutta – avijjā의 nīvaraṇa 경]] §§1·3
+- [[Iti 1 해설 — Lobha Sutta – lobha 경]] 원문과 번역 iti1:1.1·2.6–2.7·4.1, §§4·6
+- [[Iti 5 해설 — Makkha Sutta – makkha 경]] §2
+- [[Iti 7 해설 — Sabbapariññā Sutta – sabba의 pariññā 경]] §§4·6
+- [[Iti 8 해설 — Mānapariññā Sutta – māna의 pariññā 경]] §7
+- [[Iti 9 해설 — Lobhapariññā Sutta – lobha의 pariññā 경]] §§5·7–8
+- [[Iti 11 해설 — Mohapariññā Sutta – moha의 pariññā 경]] §3
+- [[Iti 13 해설 — Makkhapariññā Sutta – makkha의 pariññā 경]] §§2–3
+- [[Iti 14 해설 — Avijjānīvaraṇa Sutta – avijjā의 nīvaraṇa 경]] §§1·3
 
 ### 경전
 
-- Itivuttaka, SuttaCentral Mahāsaṅgīti 판본(`pli/ms`): https://suttacentral.net/pitaka/sutta/minor/kn/iti — 경별 주소는 §2의 각 행, 취득 정보는 출처·확인 안내.
+- Itivuttaka, SuttaCentral Mahāsaṅgīti 판본(`pli/ms`): https://suttacentral.net/pitaka/sutta/minor/kn/iti — 경별 주소는 §2의 각 행.
 
-[^1]: NS-Iti1 원문과 번역 iti1:1.1·2.6–2.7·4.1. 맺음의 attho를 ‘뜻’으로 옮긴 데 대해 같은 노트의 번역 각주는 SuttaCentral의 Sujato 영역 주석(PD가 아님)이 다른 읽기를 제시한다고 적는다.
+[^1]: Iti 1 해설 원문과 번역 iti1:1.1·2.6–2.7·4.1. 맺음의 attho를 ‘뜻’으로 옮긴 데 대해 같은 노트의 번역 각주는 SuttaCentral의 Sujato 영역 주석(PD가 아님)이 다른 읽기를 제시한다고 적는다.
 [^2]: LD-01 §12.
-[^3]: DS-35 §12.
+[^3]: DS-35 §12, §12 ᴱᴺ.
 [^4]: BD-35 §2. 이 문단이 몸의 감촉에 관한 상세 설명으로 가리키는 ‘§12’는 번역 노트의 역주가 §13의 내용이라고 적는다.
 [^5]: BD-33 §12.
 [^6]: TLP-46 ‘나의 추가 논평’ 1)–2). 이 논평에는 § 번호가 없다.
