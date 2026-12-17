@@ -11,14 +11,27 @@ search_section: waharaka
 </div>
 <script>
 (function () {
-  const folders = document.querySelectorAll('[data-waharaka-folders] details[data-remember-folder][id]');
+  const root = document.querySelector('[data-waharaka-folders]');
+  const folders = root.querySelectorAll('details[data-remember-folder][id]');
   const keyFor = folder => 'bahula-waharaka-folder:' + folder.id;
   function restore() {
     for (const folder of folders) {
-      try { folder.open = localStorage.getItem(keyFor(folder)) === 'open'; } catch (_) {}
+      try {
+        const saved = localStorage.getItem(keyFor(folder));
+        const hasOpenChild = Array.from(folder.querySelectorAll('details[data-remember-folder][id]')).some(child => localStorage.getItem(keyFor(child)) === 'open');
+        folder.open = saved === 'open' || (saved === null && hasOpenChild);
+      } catch (_) {}
     }
   }
+  function openFragment() {
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (!target || !root.contains(target) || !target.matches('details[data-remember-folder]')) return;
+    for (let folder = target; folder && root.contains(folder); folder = folder.parentElement.closest('details[data-remember-folder]')) folder.open = true;
+    requestAnimationFrame(() => target.scrollIntoView({ block: 'nearest' }));
+  }
   restore();
+  openFragment();
+  window.addEventListener('hashchange', openFragment);
   for (const folder of folders) {
     folder.addEventListener('toggle', function () {
       const key = keyFor(folder);
@@ -29,7 +42,7 @@ search_section: waharaka
     });
   }
   window.addEventListener('pageshow', function (event) {
-    if (event.persisted) restore();
+    if (event.persisted) { restore(); openFragment(); }
   });
 }());
 </script>

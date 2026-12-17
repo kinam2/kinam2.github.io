@@ -2,14 +2,17 @@
 {%- when 'pali' -%}
 {% include library-catalog.html only="빠알리 문법" flat=true %}
 {%- when 'waharaka' -%}
-<div class="library-topics">
-  {% for cd in site.data.hub.waharaka %}
-  <details id="{{ cd.code }}"{% if include.remember %} data-remember-folder{% elsif include.open %} open{% else %} name="hub-waharaka"{% endif %}>
-    <summary>{{ cd.code }} <span class="hub-pending">({{ cd.items.size }})</span></summary>
-    <ul>{% for item in cd.items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul>
-  </details>
+<ul class="waharaka-categories">
+  {% for category in site.data.hub.waharaka_categories %}
+  {% assign albums = site.data.hub.waharaka | where: 'category', category.id %}
+  {% assign count = 0 %}{% for cd in albums %}{% assign count = count | plus: cd.items.size %}{% endfor %}
+  {% if count > 0 %}<li><details id="{{ category.id | escape }}"{% if include.remember %} data-remember-folder{% elsif include.open %} open{% else %} name="hub-waharaka-categories"{% endif %}>
+    <summary>{{ category.name | escape }} <span class="hub-pending">({{ count }})</span></summary>
+    <ul>{% for cd in albums %}{% if cd.items.size > 0 %}<li>{% include waharaka-cd.html album=cd remember=include.remember open=include.open %}</li>{% endif %}{% endfor %}</ul>
+  </details></li>{% endif %}
   {% endfor %}
-</div>
+  {% for cd in site.data.hub.waharaka %}{% unless cd.category %}{% if cd.items.size > 0 %}<li>{% include waharaka-cd.html album=cd remember=include.remember open=include.open %}</li>{% endif %}{% endunless %}{% endfor %}
+</ul>
 {%- when 'puredhamma' -%}
 <ul>
   {%- assign pd_wait = 0 -%}

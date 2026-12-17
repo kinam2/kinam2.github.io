@@ -1,11 +1,34 @@
 # 대문·메뉴의 묶음 정의만 둡니다. 각 묶음의 글 목록은 _texts/의 본문 파일(section, group, file_id)로
 # 빌드할 때 자동으로 채워집니다(_plugins/hub_items.rb). 글 목록을 여기에 적지 않습니다.
+waharaka_categories:
+- id: waharaka-study
+  name: Ⅰ 교학
+- id: waharaka-practice
+  name: Ⅱ 수행
+- id: waharaka-in-life
+  name: Ⅲ 이해와 실천
 waharaka:
-  - code: CD001
-  - code: CD002
-  - code: CD003
-  - code: CD004
-  - code: CD005
+- code: CD001
+  title: Nibbāna로 이끄는 바른 견해와 수행
+  category: waharaka-practice
+- code: CD002
+  title: Saṃsāra가 이어지는 까닭과 벗어나는 길
+  category: waharaka-study
+- code: CD003
+  title: 삼보의 덕을 새기고 일곱 청정을 닦는 길
+  category: waharaka-practice
+- code: CD004
+  title: 몸과 Saṃsāra의 알맹이 없음을 보는 Bhāvanā
+  category: waharaka-practice
+- code: CD005
+  title: Dhamma를 가려내고 일상에서 닦는 수행
+  category: waharaka-in-life
+- code: CD016
+  title: citta의 작용과 수행
+  category: waharaka-study
+- code: CD020
+  title: Paṭicca Samuppāda의 뜻풀이
+  category: waharaka-study
 pd_parts:
   - { code: AD,  name: "Abhidhamma" }
   - { code: BC,  name: "불교 찬팅" }
